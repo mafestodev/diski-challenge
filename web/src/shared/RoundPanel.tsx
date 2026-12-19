@@ -45,18 +45,15 @@ export function RoundPanel({ game, clock, session, status, busy, commandError, o
     <section className={'card round-card' + (game.status !== 'Playing' ? ' is-complete' : '')} aria-labelledby="round-title">
       <div className="card-topline">
         <p className="eyebrow">Round {round.number} of {game.totalRounds}</p>
-        <div className="round-session-status">
-          {session.role === 'solo' && <span className="solo-score">{score} pts</span>}
-        <span className={'connection ' + (status === 'Live' ? 'is-live' : '')} role="status">{status}</span>
-        </div>
+        {session.role === 'solo' && <span className="solo-score">{score} pts</span>}
       </div>
       <div className="round-heading">
-        <h1 id="round-title">{game.status === 'Playing' ? 'Who’s the player?' : 'Round complete'}</h1>
+        <h1 id="round-title">{game.status === 'Playing' ? 'Who am I?' : 'Round complete'}</h1>
         <div className={'countdown ' + (secondsLeft <= 10 ? 'is-urgent' : '')}
           role="timer" aria-label={secondsLeft + ' seconds remaining'}>{secondsLeft}<span>s</span></div>
       </div>
       <div className="time-track" aria-hidden="true"><div style={{ width: progress + '%' }} /></div>
-      <p className="muted">Competitive club teammates.</p>
+      <p className="muted">I have played alongside these players at club level.</p>
       <ul className="clues" aria-label="Teammate clues">
         {round.clues.map((clue, index) => <li className="clue-card" key={index + ':' + clue.player + ':' + clue.club}>
           <div className="clue-topline">
