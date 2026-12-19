@@ -1,0 +1,48 @@
+@baseUrl = http://localhost:5270
+@roomCode = REPLACE_WITH_ROOM_CODE
+@hostToken = REPLACE_WITH_HOST_TOKEN
+
+### Create a room
+POST {{baseUrl}}/api/rooms
+
+### Join a room
+POST {{baseUrl}}/api/rooms/{{roomCode}}/join
+Content-Type: application/json
+
+{"nickname":"Lebo"}
+
+### Read the lobby
+GET {{baseUrl}}/api/rooms/{{roomCode}}
+Authorization: Bearer {{hostToken}}
+
+### Start the sample game (host only, after a player has joined)
+POST {{baseUrl}}/api/rooms/{{roomCode}}/start
+Authorization: Bearer {{hostToken}}
+
+### Advance after the deadline (copy the current game.round.id)
+POST {{baseUrl}}/api/rooms/{{roomCode}}/rounds/next
+Authorization: Bearer {{hostToken}}
+Content-Type: application/json
+
+{"roundId":"REPLACE_WITH_CURRENT_ROUND_ID"}
+
+### Load autocomplete players
+GET {{baseUrl}}/api/players
+
+### Submit a player guess (use the player token, a current round ID, and a fresh request UUID)
+POST {{baseUrl}}/api/rooms/{{roomCode}}/guesses
+Authorization: Bearer REPLACE_WITH_PLAYER_TOKEN
+Content-Type: application/json
+
+{
+  "roundId": "REPLACE_WITH_ROUND_ID",
+  "requestId": "REPLACE_WITH_FRESH_REQUEST_UUID",
+  "playerId": 1
+}
+
+### Play again after the final round ends (host only)
+POST {{baseUrl}}/api/rooms/{{roomCode}}/replay
+Authorization: Bearer {{hostToken}}
+Content-Type: application/json
+
+{"finishedRoundId":"REPLACE_WITH_FINISHED_FINAL_ROUND_ID"}

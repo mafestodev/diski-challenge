@@ -1,0 +1,10 @@
+.git
+.DS_Store
+**/.DS_Store
+**/bin*
+**/obj*
+**/node_modules
+web/dist
+transfermarkt-datasets
+tools
+**/*.user

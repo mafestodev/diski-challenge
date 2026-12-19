@@ -1,0 +1,763 @@
+{
+  "questions_checked": 100,
+  "clues_checked": 400,
+  "evidence_records_checked": 374,
+  "supporting_pair_match_records_checked": 24073,
+  "source_hashes_verified": true,
+  "original_output_hashes_verified": true,
+  "errors": [],
+  "questions": [
+    {
+      "number": 1,
+      "id": "tm-342229-a7f07c473ab19aa2",
+      "answer": "Kylian Mbappé",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 2,
+      "id": "tm-418560-f8528fb5cb5a8e57",
+      "answer": "Erling Haaland",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 3,
+      "id": "tm-28003-408ce7a4259ded63",
+      "answer": "Lionel Messi",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 4,
+      "id": "tm-68290-170e4a4b3ad9d521",
+      "answer": "Neymar",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 5,
+      "id": "tm-581678-c8357a9b09b4b59d",
+      "answer": "Jude Bellingham",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 6,
+      "id": "tm-134425-ad0bad6b26fc14b7",
+      "answer": "Raheem Sterling",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 7,
+      "id": "tm-125781-783de6b0acb491ec",
+      "answer": "Antoine Griezmann",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 8,
+      "id": "tm-148455-9a69f33ac7c72f26",
+      "answer": "Mohamed Salah",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 9,
+      "id": "tm-132098-cea55eb81927ff1b",
+      "answer": "Harry Kane",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 10,
+      "id": "tm-88755-57dc44141105ea67",
+      "answer": "Kevin De Bruyne",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 11,
+      "id": "tm-50202-a85ddd8115499cfd",
+      "answer": "Eden Hazard",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 12,
+      "id": "tm-80444-27813a1be52ee341",
+      "answer": "Philippe Coutinho",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 13,
+      "id": "tm-200512-8d2262469a2c6f14",
+      "answer": "Sadio Mané",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 14,
+      "id": "tm-433177-a3a1bb46d72616a4",
+      "answer": "Bukayo Saka",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 15,
+      "id": "tm-566723-94836897f8c8168e",
+      "answer": "Michael Olise",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 16,
+      "id": "tm-349066-313e84714c055089",
+      "answer": "Alexander Isak",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 17,
+      "id": "tm-487469-9bea4fd6ed22a6f4",
+      "answer": "Vitinha",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 18,
+      "id": "tm-598577-9fe66a92e254ff1a",
+      "answer": "Florian Wirtz",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 19,
+      "id": "tm-502670-fc97d65828a45aee",
+      "answer": "Khvicha Kvaratskhelia",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 20,
+      "id": "tm-670681-026f43029e054f87",
+      "answer": "João Neves",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 21,
+      "id": "tm-357565-5fa2c074bdd384d0",
+      "answer": "Rodri",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 22,
+      "id": "tm-369081-df42b010eb9e9070",
+      "answer": "Federico Valverde",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 23,
+      "id": "tm-401173-301b81c184c43353",
+      "answer": "Jadon Sancho",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 24,
+      "id": "tm-568177-a224df1b0b16eeb8",
+      "answer": "Cole Palmer",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 25,
+      "id": "tm-8198-6e5b23326294fd10",
+      "answer": "Cristiano Ronaldo",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 26,
+      "id": "tm-288230-89967ef665007370",
+      "answer": "Ousmane Dembélé",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 27,
+      "id": "tm-357662-58910794de03bda6",
+      "answer": "Declan Rice",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 28,
+      "id": "tm-401923-cb7aa01aebac5c86",
+      "answer": "Victor Osimhen",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 29,
+      "id": "tm-914562-f06a8e1555ef763c",
+      "answer": "Désiré Doué",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 30,
+      "id": "tm-206050-e11c0c2420cf751f",
+      "answer": "Paulo Dybala",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 31,
+      "id": "tm-314353-274068353908e2fc",
+      "answer": "Trent Alexander-Arnold",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 32,
+      "id": "tm-316264-b306bac6fba3adff",
+      "answer": "Martin Ødegaard",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 33,
+      "id": "tm-139208-bb57e4fe925a8104",
+      "answer": "Virgil van Dijk",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 34,
+      "id": "tm-241641-12223e590aeb8114",
+      "answer": "Bernardo Silva",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 35,
+      "id": "tm-121483-f82f70880265b28f",
+      "answer": "Jan Oblak",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 36,
+      "id": "tm-96341-43443a07f431a3c8",
+      "answer": "Romelu Lukaku",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 37,
+      "id": "tm-69633-a13e077259ebb4f5",
+      "answer": "Christian Eriksen",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 38,
+      "id": "tm-68863-6aba7c7280258ff1",
+      "answer": "Mauro Icardi",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 39,
+      "id": "tm-192565-d5dddb3426c69212",
+      "answer": "Leroy Sané",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 40,
+      "id": "tm-122153-4ccffbe293c8bbb0",
+      "answer": "Paul Pogba",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 41,
+      "id": "tm-225083-50cc42b7328365f4",
+      "answer": "N'Golo Kanté",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 42,
+      "id": "tm-413112-6a901c86355d5566",
+      "answer": "Aurélien Tchouaméni",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 43,
+      "id": "tm-640428-ceae6309be01d30a",
+      "answer": "Eduardo Camavinga",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 44,
+      "id": "tm-207929-4fb98f1d20913633",
+      "answer": "Dele Alli",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 45,
+      "id": "tm-203460-2b8b4c3f527c9bf0",
+      "answer": "Jack Grealish",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 46,
+      "id": "tm-495666-13d89030bfa38591",
+      "answer": "William Saliba",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 47,
+      "id": "tm-462250-6a1abe0aec54c85e",
+      "answer": "João Félix",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 48,
+      "id": "tm-534033-4f02cec56b06a6ba",
+      "answer": "Alexis Mac Allister",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 49,
+      "id": "tm-451276-120c4d286baaabf9",
+      "answer": "Dominik Szoboszlai",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 50,
+      "id": "tm-576024-049b88576ea4901b",
+      "answer": "Julián Alvarez",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 51,
+      "id": "tm-38253-49340a85986fc99c",
+      "answer": "Robert Lewandowski",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 52,
+      "id": "tm-240306-77f9aba0bf6cc711",
+      "answer": "Bruno Fernandes",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 53,
+      "id": "tm-91845-f4444e7ea1825d40",
+      "answer": "Heung-min Son",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 54,
+      "id": "tm-85288-a737e41dae17a47d",
+      "answer": "Isco",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 55,
+      "id": "tm-148928-a71e0e2d2dd30295",
+      "answer": "Saúl Ñíguez",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 56,
+      "id": "tm-74857-bb69586a196be370",
+      "answer": "Marc-André ter Stegen",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 57,
+      "id": "tm-131789-0c1348b8dd5fe3a5",
+      "answer": "Roberto Firmino",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 58,
+      "id": "tm-44352-08addbd36befa11b",
+      "answer": "Luis Suárez",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 59,
+      "id": "tm-296622-98bf3e81bc079cb8",
+      "answer": "Marco Asensio",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 60,
+      "id": "tm-105470-ef82348eb2a6914f",
+      "answer": "Alisson",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 61,
+      "id": "tm-159471-5dd9ba9c0e6796a8",
+      "answer": "Serge Gnabry",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 62,
+      "id": "tm-309400-63055a4411f74f58",
+      "answer": "Kai Havertz",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 63,
+      "id": "tm-411295-f26a1545824fc161",
+      "answer": "Raphinha",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 64,
+      "id": "tm-266302-72defddbefa6ad60",
+      "answer": "Sergej Milinković-Savić",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 65,
+      "id": "tm-326330-65a9407dffaa5d8d",
+      "answer": "Frenkie de Jong",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 66,
+      "id": "tm-39381-e4bcccf70974c0c7",
+      "answer": "Gareth Bale",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 67,
+      "id": "tm-357164-591fc3dccac00a70",
+      "answer": "Rafael Leão",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 68,
+      "id": "tm-478573-d51a7ada8c4f8a3c",
+      "answer": "Ryan Gravenberch",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 69,
+      "id": "tm-607223-e231aebf138a6b49",
+      "answer": "Rayan Cherki",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 70,
+      "id": "tm-648195-3f53e9cf45e591f7",
+      "answer": "Enzo Fernández",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 71,
+      "id": "tm-709726-ccc5d7c3bb7eed1d",
+      "answer": "Hugo Ekitiké",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 72,
+      "id": "tm-861410-a091fd3c40c540a7",
+      "answer": "Arda Güler",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 73,
+      "id": "tm-1390649-f324d19a52f890b3",
+      "answer": "Yan Diomande",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 74,
+      "id": "tm-258923-7a4e5a4fdbd77b5f",
+      "answer": "Marcus Rashford",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 75,
+      "id": "tm-480692-ed960d613825247f",
+      "answer": "Luis Díaz",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 76,
+      "id": "tm-357498-2bff4fd5523b7da4",
+      "answer": "Dušan Vlahović",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 77,
+      "id": "tm-655488-a49579bed297c425",
+      "answer": "Gabriel Martinelli",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 78,
+      "id": "tm-520624-de4d7e803bfb55db",
+      "answer": "Bruno Guimarães",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 79,
+      "id": "tm-31909-30057bdb7f49395c",
+      "answer": "Toni Kroos",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 80,
+      "id": "tm-16306-a826edd711275b2c",
+      "answer": "Casemiro",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 81,
+      "id": "tm-234803-92c8c3ceeacfefef",
+      "answer": "Andrew Robertson",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 82,
+      "id": "tm-170527-02b05176efc6ba26",
+      "answer": "Timo Werner",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 83,
+      "id": "tm-255942-c6abbc7f3f02429f",
+      "answer": "Nicolò Barella",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 84,
+      "id": "tm-164770-d6f90f563531a332",
+      "answer": "Raphaël Varane",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 85,
+      "id": "tm-282411-2e73c56672805a7d",
+      "answer": "Marcos Llorente",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 86,
+      "id": "tm-258004-f476119e9eb56342",
+      "answer": "Rúben Dias",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 87,
+      "id": "tm-363205-19d6ba39da0ae488",
+      "answer": "Gabriel Jesus",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 88,
+      "id": "tm-398073-76c153e3a4aad778",
+      "answer": "Achraf Hakimi",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 89,
+      "id": "tm-315853-c1f7028ae054f276",
+      "answer": "Alessandro Bastoni",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 90,
+      "id": "tm-26399-79ce8e7a933a3034",
+      "answer": "Sergio Agüero",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 91,
+      "id": "tm-344381-2be4458f04a0e1cb",
+      "answer": "Christopher Nkunku",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 92,
+      "id": "tm-88103-7f8b84dbb927e0f4",
+      "answer": "James Rodríguez",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 93,
+      "id": "tm-423440-a491270b52e54c9d",
+      "answer": "Martín Zubimendi",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 94,
+      "id": "tm-397033-c85cba181f835851",
+      "answer": "Sandro Tonali",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 95,
+      "id": "tm-487969-ba5cc58438289632",
+      "answer": "Randal Kolo Muani",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 96,
+      "id": "tm-475959-e1b8210cafaab7e6",
+      "answer": "Josko Gvardiol",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 97,
+      "id": "tm-616341-7681b899e7b930e7",
+      "answer": "Nuno Mendes",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 98,
+      "id": "tm-466810-37300a06676f1de8",
+      "answer": "Ansu Fati",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 99,
+      "id": "tm-413039-786c632ffc16bb38",
+      "answer": "Bryan Mbeumo",
+      "alternative_ids": [],
+      "errors": []
+    },
+    {
+      "number": 100,
+      "id": "tm-566931-ecebc8375fa26b84",
+      "answer": "Xavi Simons",
+      "alternative_ids": [],
+      "errors": []
+    }
+  ],
+  "review_date": "2026-12-19",
+  "reviewer": "AI assistant",
+  "status_counts": {
+    "approved": 87,
+    "needs_changes": 13
+  },
+  "suggested_difficulty_counts": {
+    "easy": 26,
+    "medium": 57,
+    "hard": 17
+  },
+  "source_files": [
+    {
+      "table": "appearances",
+      "file": "appearances.csv.gz",
+      "bytes": 45253638,
+      "sha256": "e096c2b158fc3d52c4550526c4d4850dd62f31007652f4bcae112eadb1646802"
+    },
+    {
+      "table": "clubs",
+      "file": "clubs.csv",
+      "bytes": 208374,
+      "sha256": "26dc6113d8206246145add2c7a318a657b3995fccdb0c9004d65ca6ae5e5968b"
+    },
+    {
+      "table": "games",
+      "file": "games.csv.gz",
+      "bytes": 4995595,
+      "sha256": "142561989017d379bcf9e72bad0b87e0996bae0e7b710ebb3def9255f464c741"
+    },
+    {
+      "table": "players",
+      "file": "players.csv",
+      "bytes": 19624138,
+      "sha256": "b94216cf2ff8777b5eddd4fd91402c19e757b366fbdeb4f4437580c302ff2d66"
+    }
+  ],
+  "input_pack_sha256": {
+    "manifest.json": "8cc54bdbd5230a3d727a64e0d65144cc06bad9ab6b4610b569f65f1267904d30",
+    "match-evidence.jsonl": "2e0cef68077154e610ef236f528adbf78e48a48c85fbd87e92cb80f22792c002",
+    "players.json": "f084dbe222c51bd4bf7091202bf40d8d9d95dca2f9cf71979a6b250eeeb6b6de",
+    "questions.review.json": "9278d54acd3c74e45427c1f4bf615b1c9c3729da0e0534204fa229f960ccdc36",
+    "review.csv": "7d1491c71ee79a56085ea5571b68756fa282931c12100cca812278609d189e3b"
+  },
+  "coverage": "Independent reconstruction from raw source appearances, games, players and clubs; targeted web checks only, not external verification of every match.",
+  "limitations": [
+    "Dataset uniqueness does not guarantee real-world uniqueness.",
+    "Approvals are editorial recommendations for playtesting, not user playtest results.",
+    "Difficulty estimates are untested.",
+    "The app and sample autocomplete catalogue remain unchanged.",
+    "Friendly matches and overlapping squad membership can introduce alternatives absent from the dataset."
+  ]
+}
