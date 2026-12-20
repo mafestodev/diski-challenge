@@ -2,7 +2,7 @@ namespace DiskiChallenge.Core.Rounds;
 
 public static class RoundScoring
 {
-    public static readonly TimeSpan Duration = TimeSpan.FromSeconds(GameOptions.DefaultRoundDurationSeconds);
+    public static readonly TimeSpan Duration = TimeSpan.FromSeconds(35);
 
     private const int MaximumPoints = 500;
     private const int MinimumPoints = 100;

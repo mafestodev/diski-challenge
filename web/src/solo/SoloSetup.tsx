@@ -5,7 +5,7 @@ import type { Session } from '../shared/types';
 
 export function SoloSetup({ onStart }: { onStart: (session: Session) => void }) {
   const [roundCount, setRoundCount] = useState(5);
-  const [roundDurationSeconds, setRoundDurationSeconds] = useState(35);
+  const [roundDurationSeconds, setRoundDurationSeconds] = useState(120);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
   async function start() {

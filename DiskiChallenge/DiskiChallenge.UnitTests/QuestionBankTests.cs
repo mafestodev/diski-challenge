@@ -9,23 +9,30 @@ namespace DiskiChallenge.UnitTests;
 public sealed class QuestionBankTests
 {
     [Fact]
-    public void ReviewedBankContainsOnlyThe87ApprovedQuestionsAndMatchingCatalogue()
+    public void CurrentBankContains100DistinctClubQuestionsAndMatchingCatalogue()
     {
         var bank = QuestionBanks.Current;
-        Assert.Equal(87, bank.Questions.Count);
+        Assert.Equal(100, bank.Questions.Count);
         Assert.Equal(2500, bank.Players.Count);
-        Assert.Equal(87, bank.Questions.Select(q => q.AnswerPlayerId).Distinct().Count());
-        Assert.DoesNotContain(bank.Questions, q => q.AnswerPlayerId == 28003); // Held Messi question.
-        Assert.DoesNotContain(bank.Questions, q => q.AnswerPlayerId == 418560); // Held Haaland label change.
+        Assert.Equal(100, bank.Questions.Select(q => q.AnswerPlayerId).Distinct().Count());
         Assert.All(bank.Questions, q =>
         {
             Assert.True(bank.ContainsPlayer(q.AnswerPlayerId));
             Assert.Equal(4, q.Clues.Count);
+            Assert.Equal(4, q.Clues.Select(c => c.Club).Distinct().Count());
         });
-        Assert.Equal(87, GameOptions.MaximumRounds);
+        Assert.Equal(100, GameOptions.MaximumRounds);
         Assert.Equal(5, GameOptions.DefaultRounds);
-        Assert.True(GameOptions.IsValid(87));
-        Assert.False(GameOptions.IsValid(88));
+        Assert.True(GameOptions.IsValid(100));
+        Assert.False(GameOptions.IsValid(101));
+    }
+
+    [Fact]
+    public void PreviousReviewedBankRemainsAvailableForSavedGames()
+    {
+        var bank = QuestionBanks.Get(QuestionBanks.PreviousReviewedId);
+        Assert.Equal(87, bank.Questions.Count);
+        Assert.Equal(2500, bank.Players.Count);
     }
 
     [Fact]
@@ -35,7 +42,7 @@ public sealed class QuestionBankTests
         var used = new List<string>();
         for (var n = 0; n < bank.Questions.Count; n++)
             used.Add(QuestionSelection.Choose(bank, used, used).Id);
-        Assert.Equal(87, used.Distinct().Count());
+        Assert.Equal(100, used.Distinct().Count());
         Assert.Throws<InvalidOperationException>(() => QuestionSelection.Choose(bank, used, used));
     }
 

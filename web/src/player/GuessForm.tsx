@@ -1,3 +1,4 @@
+import { ResultIndicator } from '../shared/ResultIndicator';
 import { useEffect, useMemo, useState, type FormEvent, type KeyboardEvent } from 'react';
 import { ApiError, getPlayers, submitGuess } from '../shared/api';
 import type { GuessRequest, GuessResponse, PlayerOption, PlayerRoundProgress, Session } from '../shared/types';
@@ -120,15 +121,29 @@ export function GuessForm({ session, roundId, playerCatalogId, active, progress,
     }
   }
 
+  const guessDots = (
+    <div className="guess-dots" aria-label={`${attemptsRemaining} ${attemptsRemaining === 1 ? 'guess' : 'guesses'} left`}>
+      {[0, 1, 2].map(index => {
+        const isCorrectDot = correct && index === attemptsUsed - 1;
+        const isWrongDot = index < attemptsUsed && !isCorrectDot;
+        const cls = isCorrectDot ? 'is-correct' : isWrongDot ? 'is-wrong' : 'is-remaining';
+        return <ResultIndicator key={index} className="guess-dot" state={cls}
+          label={`Attempt ${index + 1}: ${isCorrectDot ? 'correct' : isWrongDot ? 'wrong' : 'remaining'}`} />;
+      })}
+    </div>
+  );
+
   return (
     <form className="guess-form" onSubmit={send}>
-      <div className="guess-status" aria-live="polite">
-        {correct ? <p className="guess-success">Correct! +{points} points.</p> :
-         attemptsRemaining === 0 ? <p>No guesses left.</p> :
-         !active ? <p>Round ended.</p> :
-         <p>{attemptsRemaining} {attemptsRemaining === 1 ? 'guess' : 'guesses'} left</p>}
-        {result && !result.correct && active && attemptsRemaining > 0 && <p>Not quite. Try again.</p>}
-      </div>
+      {(correct || attemptsRemaining === 0 || !active || (result && !result.correct)) && (
+        <div className="guess-status" aria-live="polite">
+          {correct ? <p className="guess-success">Correct! +{points} points.</p> :
+           attemptsRemaining === 0 ? <p>No guesses left.</p> :
+           !active ? <p>Round ended.</p> :
+           result && !result.correct && <p>Not quite. Try again.</p>}
+          {locked && guessDots}
+        </div>
+      )}
       {pending ? (
         <div className="pending-guess">
           <p>Your last submission is unconfirmed. Retry to recover its result.</p>
@@ -163,6 +178,7 @@ export function GuessForm({ session, roundId, playerCatalogId, active, progress,
               </ul>
             )}
           </div>
+          {guessDots}
           {catalogError ? (
             <div role="alert"><p>Could not load the player list.</p>
               <button className="button secondary" type="button" onClick={() => setLoadVersion(value => value + 1)}>Reload players</button>

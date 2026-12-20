@@ -4,5 +4,5 @@ public sealed record Room(Guid Id, string Code, string HostTokenHash, DateTimeOf
 {
     public bool IsSinglePlayer { get; init; }
     public int RoundCount { get; set; } = 5;
-    public int RoundDurationSeconds { get; set; } = 35;
+    public int RoundDurationSeconds { get; set; } = 120;
 }

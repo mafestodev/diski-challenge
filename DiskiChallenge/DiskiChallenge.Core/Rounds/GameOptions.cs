@@ -7,9 +7,9 @@ public static class GameOptions
     public static int MaximumRounds => QuestionBanks.Current.Questions.Count;
     public static bool IsValid(int count) => count >= MinimumRounds && count <= MaximumRounds;
 
-    public const int DefaultRoundDurationSeconds = 35;
+    public const int DefaultRoundDurationSeconds = 120;
     public const int MinimumRoundDurationSeconds = 10;
-    public const int MaximumRoundDurationSeconds = 120;
+    public const int MaximumRoundDurationSeconds = 180;
     public static bool IsValidDuration(int seconds) =>
         seconds >= MinimumRoundDurationSeconds && seconds <= MaximumRoundDurationSeconds;
 }

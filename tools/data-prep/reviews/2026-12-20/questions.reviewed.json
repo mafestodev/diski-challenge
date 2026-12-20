@@ -1,0 +1,5705 @@
+{
+  "schema_version": 1,
+  "questions": [
+    {
+      "id": "tm-134425-8f0aa906aad0b62e",
+      "answer_player_id": 134425,
+      "answer_name": "Raheem Sterling",
+      "clues": [
+        {
+          "player_id": 80444,
+          "player_name": "Philippe Coutinho",
+          "club_id": 31,
+          "club_name": "Liverpool FC",
+          "shared_matches_count": 77,
+          "first_shared_match": "2013-02-11",
+          "last_shared_match": "2015-05-16",
+          "evidence_id": "pair-80444-134425-club-31"
+        },
+        {
+          "player_id": 88755,
+          "player_name": "Kevin De Bruyne",
+          "club_id": 281,
+          "club_name": "Manchester City",
+          "shared_matches_count": 241,
+          "first_shared_match": "2015-09-15",
+          "last_shared_match": "2022-05-22",
+          "evidence_id": "pair-88755-134425-club-281"
+        },
+        {
+          "player_id": 495666,
+          "player_name": "William Saliba",
+          "club_id": 11,
+          "club_name": "Arsenal FC",
+          "shared_matches_count": 19,
+          "first_shared_match": "2024-09-15",
+          "last_shared_match": "2025-05-03",
+          "evidence_id": "pair-134425-495666-club-11"
+        },
+        {
+          "player_id": 667965,
+          "player_name": "Oussama Targhalline",
+          "club_id": 234,
+          "club_name": "Feyenoord Rotterdam",
+          "shared_matches_count": 6,
+          "first_shared_match": "2026-03-08",
+          "last_shared_match": "2026-05-17",
+          "evidence_id": "pair-134425-667965-club-234"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 160000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          134425
+        ]
+      }
+    },
+    {
+      "id": "tm-148455-0e3d2e1739eb590f",
+      "answer_player_id": 148455,
+      "answer_name": "Mohamed Salah",
+      "clues": [
+        {
+          "player_id": 5878,
+          "player_name": "Alberto Gilardino",
+          "club_id": 430,
+          "club_name": "ACF Fiorentina",
+          "shared_matches_count": 12,
+          "first_shared_match": "2015-02-14",
+          "last_shared_match": "2015-05-31",
+          "evidence_id": "pair-5878-148455-club-430"
+        },
+        {
+          "player_id": 50202,
+          "player_name": "Eden Hazard",
+          "club_id": 631,
+          "club_name": "Chelsea FC",
+          "shared_matches_count": 13,
+          "first_shared_match": "2014-02-08",
+          "last_shared_match": "2015-01-24",
+          "evidence_id": "pair-50202-148455-club-631"
+        },
+        {
+          "player_id": 104752,
+          "player_name": "Konstantinos Manolas",
+          "club_id": 12,
+          "club_name": "Associazione Sportiva Roma",
+          "shared_matches_count": 76,
+          "first_shared_match": "2015-08-22",
+          "last_shared_match": "2017-05-28",
+          "evidence_id": "pair-104752-148455-club-12"
+        },
+        {
+          "player_id": 200512,
+          "player_name": "Sadio Mané",
+          "club_id": 31,
+          "club_name": "Liverpool FC",
+          "shared_matches_count": 228,
+          "first_shared_match": "2017-08-12",
+          "last_shared_match": "2022-05-28",
+          "evidence_id": "pair-148455-200512-club-31"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 150000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          148455
+        ]
+      }
+    },
+    {
+      "id": "tm-88755-d6b3e6ecb771f0bd",
+      "answer_player_id": 88755,
+      "answer_name": "Kevin De Bruyne",
+      "clues": [
+        {
+          "player_id": 41384,
+          "player_name": "Marko Arnautovic",
+          "club_id": 86,
+          "club_name": "SV Werder Bremen",
+          "shared_matches_count": 27,
+          "first_shared_match": "2012-08-19",
+          "last_shared_match": "2013-04-20",
+          "evidence_id": "pair-41384-88755-club-86"
+        },
+        {
+          "player_id": 50202,
+          "player_name": "Eden Hazard",
+          "club_id": 631,
+          "club_name": "Chelsea FC",
+          "shared_matches_count": 5,
+          "first_shared_match": "2013-08-18",
+          "last_shared_match": "2013-12-11",
+          "evidence_id": "pair-50202-88755-club-631"
+        },
+        {
+          "player_id": 406635,
+          "player_name": "Phil Foden",
+          "club_id": 281,
+          "club_name": "Manchester City",
+          "shared_matches_count": 196,
+          "first_shared_match": "2017-11-21",
+          "last_shared_match": "2025-05-25",
+          "evidence_id": "pair-88755-406635-club-281"
+        },
+        {
+          "player_id": 610442,
+          "player_name": "Rasmus Højlund",
+          "club_id": 6195,
+          "club_name": "SSC Napoli",
+          "shared_matches_count": 15,
+          "first_shared_match": "2025-09-13",
+          "last_shared_match": "2026-05-24",
+          "evidence_id": "pair-88755-610442-club-6195"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 150000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          88755
+        ]
+      }
+    },
+    {
+      "id": "tm-80444-3057cec32aa3a685",
+      "answer_player_id": 80444,
+      "answer_name": "Philippe Coutinho",
+      "clues": [
+        {
+          "player_id": 38253,
+          "player_name": "Robert Lewandowski",
+          "club_id": 27,
+          "club_name": "Bayern Munich",
+          "shared_matches_count": 34,
+          "first_shared_match": "2019-08-24",
+          "last_shared_match": "2020-08-23",
+          "evidence_id": "pair-38253-80444-club-27"
+        },
+        {
+          "player_id": 134425,
+          "player_name": "Raheem Sterling",
+          "club_id": 31,
+          "club_name": "Liverpool FC",
+          "shared_matches_count": 77,
+          "first_shared_match": "2013-02-11",
+          "last_shared_match": "2015-05-16",
+          "evidence_id": "pair-80444-134425-club-31"
+        },
+        {
+          "player_id": 413403,
+          "player_name": "Ezri Konsa",
+          "club_id": 405,
+          "club_name": "Aston Villa",
+          "shared_matches_count": 33,
+          "first_shared_match": "2022-01-15",
+          "last_shared_match": "2023-08-20",
+          "evidence_id": "pair-80444-413403-club-405"
+        },
+        {
+          "player_id": 683840,
+          "player_name": "Pedri",
+          "club_id": 131,
+          "club_name": "FC Barcelona",
+          "shared_matches_count": 16,
+          "first_shared_match": "2020-09-27",
+          "last_shared_match": "2021-09-29",
+          "evidence_id": "pair-80444-683840-club-131"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 150000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          80444
+        ]
+      }
+    },
+    {
+      "id": "tm-349066-e6f93458338c93e7",
+      "answer_player_id": 349066,
+      "answer_name": "Alexander Isak",
+      "clues": [
+        {
+          "player_id": 148455,
+          "player_name": "Mohamed Salah",
+          "club_id": 31,
+          "club_name": "Liverpool FC",
+          "shared_matches_count": 15,
+          "first_shared_match": "2025-09-17",
+          "last_shared_match": "2026-04-25",
+          "evidence_id": "pair-148455-349066-club-31"
+        },
+        {
+          "player_id": 277137,
+          "player_name": "Renato Tapia",
+          "club_id": 403,
+          "club_name": "Willem II Tilburg",
+          "shared_matches_count": 17,
+          "first_shared_match": "2019-01-27",
+          "last_shared_match": "2019-05-15",
+          "evidence_id": "pair-277137-349066-club-403"
+        },
+        {
+          "player_id": 316264,
+          "player_name": "Martin Ødegaard",
+          "club_id": 681,
+          "club_name": "Real Sociedad",
+          "shared_matches_count": 36,
+          "first_shared_match": "2019-08-17",
+          "last_shared_match": "2020-07-19",
+          "evidence_id": "pair-316264-349066-club-681"
+        },
+        {
+          "player_id": 361093,
+          "player_name": "Sven Botman",
+          "club_id": 762,
+          "club_name": "Newcastle United",
+          "shared_matches_count": 44,
+          "first_shared_match": "2022-09-03",
+          "last_shared_match": "2025-05-25",
+          "evidence_id": "pair-349066-361093-club-762"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 140000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          349066
+        ]
+      }
+    },
+    {
+      "id": "tm-502670-dae5b775d5fbf885",
+      "answer_player_id": 502670,
+      "answer_name": "Khvicha Kvaratskhelia",
+      "clues": [
+        {
+          "player_id": 59187,
+          "player_name": "Oleg Shatov",
+          "club_id": 2698,
+          "club_name": "FC Rubin Kazan",
+          "shared_matches_count": 16,
+          "first_shared_match": "2020-08-22",
+          "last_shared_match": "2021-04-18",
+          "evidence_id": "pair-59187-502670-club-2698"
+        },
+        {
+          "player_id": 255450,
+          "player_name": "Aleksey Miranchuk",
+          "club_id": 932,
+          "club_name": "Футбольный клуб \"Локомотив\" Москва",
+          "shared_matches_count": 10,
+          "first_shared_match": "2019-03-10",
+          "last_shared_match": "2019-05-26",
+          "evidence_id": "pair-255450-502670-club-932"
+        },
+        {
+          "player_id": 401923,
+          "player_name": "Victor Osimhen",
+          "club_id": 6195,
+          "club_name": "SSC Napoli",
+          "shared_matches_count": 63,
+          "first_shared_match": "2022-08-15",
+          "last_shared_match": "2024-05-26",
+          "evidence_id": "pair-401923-502670-club-6195"
+        },
+        {
+          "player_id": 670681,
+          "player_name": "João Neves",
+          "club_id": 583,
+          "club_name": "Paris Saint-Germain",
+          "shared_matches_count": 58,
+          "first_shared_match": "2025-02-07",
+          "last_shared_match": "2026-05-17",
+          "evidence_id": "pair-502670-670681-club-583"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 140000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          502670
+        ]
+      }
+    },
+    {
+      "id": "tm-401173-68983be505bf852f",
+      "answer_player_id": 401173,
+      "answer_name": "Jadon Sancho",
+      "clues": [
+        {
+          "player_id": 164770,
+          "player_name": "Raphaël Varane",
+          "club_id": 985,
+          "club_name": "Manchester United",
+          "shared_matches_count": 46,
+          "first_shared_match": "2021-08-29",
+          "last_shared_match": "2023-08-26",
+          "evidence_id": "pair-164770-401173-club-985"
+        },
+        {
+          "player_id": 447661,
+          "player_name": "Douglas Luiz",
+          "club_id": 405,
+          "club_name": "Aston Villa",
+          "shared_matches_count": 15,
+          "first_shared_match": "2026-02-01",
+          "last_shared_match": "2026-05-15",
+          "evidence_id": "pair-401173-447661-club-405"
+        },
+        {
+          "player_id": 568177,
+          "player_name": "Cole Palmer",
+          "club_id": 631,
+          "club_name": "Chelsea FC",
+          "shared_matches_count": 31,
+          "first_shared_match": "2024-09-14",
+          "last_shared_match": "2025-05-25",
+          "evidence_id": "pair-401173-568177-club-631"
+        },
+        {
+          "player_id": 581678,
+          "player_name": "Jude Bellingham",
+          "club_id": 16,
+          "club_name": "Borussia Dortmund",
+          "shared_matches_count": 33,
+          "first_shared_match": "2020-09-14",
+          "last_shared_match": "2021-05-22",
+          "evidence_id": "pair-401173-581678-club-16"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 130000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          401173
+        ]
+      }
+    },
+    {
+      "id": "tm-288230-950b34897a97af46",
+      "answer_player_id": 288230,
+      "answer_name": "Ousmane Dembélé",
+      "clues": [
+        {
+          "player_id": 18912,
+          "player_name": "Yoann Gourcuff",
+          "club_id": 273,
+          "club_name": "Stade Rennais FC",
+          "shared_matches_count": 12,
+          "first_shared_match": "2016-01-09",
+          "last_shared_match": "2016-05-14",
+          "evidence_id": "pair-18912-288230-club-273"
+        },
+        {
+          "player_id": 58864,
+          "player_name": "Pierre-Emerick Aubameyang",
+          "club_id": 16,
+          "club_name": "Borussia Dortmund",
+          "shared_matches_count": 45,
+          "first_shared_match": "2016-08-14",
+          "last_shared_match": "2017-08-05",
+          "evidence_id": "pair-58864-288230-club-16"
+        },
+        {
+          "player_id": 80444,
+          "player_name": "Philippe Coutinho",
+          "club_id": 131,
+          "club_name": "FC Barcelona",
+          "shared_matches_count": 65,
+          "first_shared_match": "2018-02-11",
+          "last_shared_match": "2021-12-12",
+          "evidence_id": "pair-80444-288230-club-131"
+        },
+        {
+          "player_id": 342229,
+          "player_name": "Kylian Mbappé",
+          "club_id": 583,
+          "club_name": "Paris Saint-Germain",
+          "shared_matches_count": 37,
+          "first_shared_match": "2023-08-19",
+          "last_shared_match": "2024-05-12",
+          "evidence_id": "pair-288230-342229-club-583"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 120000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          288230
+        ]
+      }
+    },
+    {
+      "id": "tm-401923-8a2aceacb61fca18",
+      "answer_player_id": 401923,
+      "answer_name": "Victor Osimhen",
+      "clues": [
+        {
+          "player_id": 148368,
+          "player_name": "Divock Origi",
+          "club_id": 82,
+          "club_name": "VfL Wolfsburg",
+          "shared_matches_count": 12,
+          "first_shared_match": "2017-09-30",
+          "last_shared_match": "2018-04-13",
+          "evidence_id": "pair-148368-401923-club-82"
+        },
+        {
+          "player_id": 217111,
+          "player_name": "Hakim Ziyech",
+          "club_id": 141,
+          "club_name": "Galatasaray",
+          "shared_matches_count": 6,
+          "first_shared_match": "2024-10-19",
+          "last_shared_match": "2024-12-01",
+          "evidence_id": "pair-217111-401923-club-141"
+        },
+        {
+          "player_id": 435338,
+          "player_name": "Gabriel",
+          "club_id": 1082,
+          "club_name": "LOSC Lille",
+          "shared_matches_count": 28,
+          "first_shared_match": "2019-08-28",
+          "last_shared_match": "2020-03-08",
+          "evidence_id": "pair-401923-435338-club-1082"
+        },
+        {
+          "player_id": 502670,
+          "player_name": "Khvicha Kvaratskhelia",
+          "club_id": 6195,
+          "club_name": "SSC Napoli",
+          "shared_matches_count": 63,
+          "first_shared_match": "2022-08-15",
+          "last_shared_match": "2024-05-26",
+          "evidence_id": "pair-401923-502670-club-6195"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 120000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          401923
+        ]
+      }
+    },
+    {
+      "id": "tm-316264-fe16e9a9bc2b04c8",
+      "answer_player_id": 316264,
+      "answer_name": "Martin Ødegaard",
+      "clues": [
+        {
+          "player_id": 85288,
+          "player_name": "Isco",
+          "club_id": 418,
+          "club_name": "Real Madrid",
+          "shared_matches_count": 7,
+          "first_shared_match": "2016-11-30",
+          "last_shared_match": "2020-12-01",
+          "evidence_id": "pair-85288-316264-club-418"
+        },
+        {
+          "player_id": 134425,
+          "player_name": "Raheem Sterling",
+          "club_id": 11,
+          "club_name": "Arsenal FC",
+          "shared_matches_count": 18,
+          "first_shared_match": "2024-11-23",
+          "last_shared_match": "2025-05-25",
+          "evidence_id": "pair-134425-316264-club-11"
+        },
+        {
+          "player_id": 321528,
+          "player_name": "Denzel Dumfries",
+          "club_id": 306,
+          "club_name": "SC Heerenveen",
+          "shared_matches_count": 25,
+          "first_shared_match": "2017-08-13",
+          "last_shared_match": "2018-04-01",
+          "evidence_id": "pair-316264-321528-club-306"
+        },
+        {
+          "player_id": 351478,
+          "player_name": "Mikel Oyarzabal",
+          "club_id": 681,
+          "club_name": "Real Sociedad",
+          "shared_matches_count": 35,
+          "first_shared_match": "2019-08-17",
+          "last_shared_match": "2020-07-19",
+          "evidence_id": "pair-316264-351478-club-681"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 110000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          316264
+        ]
+      }
+    },
+    {
+      "id": "tm-139208-4ea763d7385824b9",
+      "answer_player_id": 139208,
+      "answer_name": "Virgil van Dijk",
+      "clues": [
+        {
+          "player_id": 161011,
+          "player_name": "Filip Kostić",
+          "club_id": 202,
+          "club_name": "FC Groningen",
+          "shared_matches_count": 5,
+          "first_shared_match": "2012-10-21",
+          "last_shared_match": "2013-04-07",
+          "evidence_id": "pair-139208-161011-club-202"
+        },
+        {
+          "player_id": 200512,
+          "player_name": "Sadio Mané",
+          "club_id": 180,
+          "club_name": "Southampton FC",
+          "shared_matches_count": 34,
+          "first_shared_match": "2015-09-12",
+          "last_shared_match": "2016-05-15",
+          "evidence_id": "pair-139208-200512-club-180"
+        },
+        {
+          "player_id": 277114,
+          "player_name": "Jason Denayer",
+          "club_id": 371,
+          "club_name": "Celtic FC",
+          "shared_matches_count": 38,
+          "first_shared_match": "2014-08-16",
+          "last_shared_match": "2015-05-24",
+          "evidence_id": "pair-139208-277114-club-371"
+        },
+        {
+          "player_id": 598577,
+          "player_name": "Florian Wirtz",
+          "club_id": 31,
+          "club_name": "Liverpool FC",
+          "shared_matches_count": 49,
+          "first_shared_match": "2025-08-10",
+          "last_shared_match": "2026-05-24",
+          "evidence_id": "pair-139208-598577-club-31"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 100000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          139208
+        ]
+      }
+    },
+    {
+      "id": "tm-96341-68da26877283ce72",
+      "answer_player_id": 96341,
+      "answer_name": "Romelu Lukaku",
+      "clues": [
+        {
+          "player_id": 118689,
+          "player_name": "Leonardo Spinazzola",
+          "club_id": 6195,
+          "club_name": "SSC Napoli",
+          "shared_matches_count": 34,
+          "first_shared_match": "2024-08-31",
+          "last_shared_match": "2026-03-06",
+          "evidence_id": "pair-96341-118689-club-6195"
+        },
+        {
+          "player_id": 122153,
+          "player_name": "Paul Pogba",
+          "club_id": 985,
+          "club_name": "Manchester United",
+          "shared_matches_count": 71,
+          "first_shared_match": "2017-08-08",
+          "last_shared_match": "2019-04-28",
+          "evidence_id": "pair-96341-122153-club-985"
+        },
+        {
+          "player_id": 206050,
+          "player_name": "Paulo Dybala",
+          "club_id": 12,
+          "club_name": "Associazione Sportiva Roma",
+          "shared_matches_count": 35,
+          "first_shared_match": "2023-09-17",
+          "last_shared_match": "2024-05-19",
+          "evidence_id": "pair-96341-206050-club-12"
+        },
+        {
+          "player_id": 406625,
+          "player_name": "Lautaro Martínez",
+          "club_id": 46,
+          "club_name": "Inter Milan",
+          "shared_matches_count": 127,
+          "first_shared_match": "2019-08-26",
+          "last_shared_match": "2023-06-10",
+          "evidence_id": "pair-96341-406625-club-46"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 100000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          96341
+        ]
+      }
+    },
+    {
+      "id": "tm-69633-3dc34e71600e123a",
+      "answer_player_id": 69633,
+      "answer_name": "Christian Eriksen",
+      "clues": [
+        {
+          "player_id": 16306,
+          "player_name": "Casemiro",
+          "club_id": 985,
+          "club_name": "Manchester United",
+          "shared_matches_count": 76,
+          "first_shared_match": "2022-08-27",
+          "last_shared_match": "2025-05-25",
+          "evidence_id": "pair-16306-69633-club-985"
+        },
+        {
+          "player_id": 132098,
+          "player_name": "Harry Kane",
+          "club_id": 148,
+          "club_name": "Tottenham Hotspur",
+          "shared_matches_count": 231,
+          "first_shared_match": "2013-09-22",
+          "last_shared_match": "2020-01-01",
+          "evidence_id": "pair-69633-132098-club-148"
+        },
+        {
+          "player_id": 255942,
+          "player_name": "Nicolò Barella",
+          "club_id": 46,
+          "club_name": "Inter Milan",
+          "shared_matches_count": 52,
+          "first_shared_match": "2020-01-29",
+          "last_shared_match": "2021-05-15",
+          "evidence_id": "pair-69633-255942-club-46"
+        },
+        {
+          "player_id": 391004,
+          "player_name": "Jonas Wind",
+          "club_id": 82,
+          "club_name": "VfL Wolfsburg",
+          "shared_matches_count": 10,
+          "first_shared_match": "2025-09-21",
+          "last_shared_match": "2026-04-04",
+          "evidence_id": "pair-69633-391004-club-82"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 100000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          69633
+        ]
+      }
+    },
+    {
+      "id": "tm-68863-298612feeee4e3ef",
+      "answer_player_id": 68863,
+      "answer_name": "Mauro Icardi",
+      "clues": [
+        {
+          "player_id": 63186,
+          "player_name": "Roberto Soriano",
+          "club_id": 1038,
+          "club_name": "UC Sampdoria",
+          "shared_matches_count": 19,
+          "first_shared_match": "2012-09-26",
+          "last_shared_match": "2013-04-21",
+          "evidence_id": "pair-63186-68863-club-1038"
+        },
+        {
+          "player_id": 341429,
+          "player_name": "Davinson Sánchez",
+          "club_id": 141,
+          "club_name": "Galatasaray",
+          "shared_matches_count": 72,
+          "first_shared_match": "2023-09-23",
+          "last_shared_match": "2026-05-09",
+          "evidence_id": "pair-68863-341429-club-141"
+        },
+        {
+          "player_id": 342229,
+          "player_name": "Kylian Mbappé",
+          "club_id": 583,
+          "club_name": "Paris Saint-Germain",
+          "shared_matches_count": 65,
+          "first_shared_match": "2019-10-01",
+          "last_shared_match": "2022-04-17",
+          "evidence_id": "pair-68863-342229-club-583"
+        },
+        {
+          "player_id": 406625,
+          "player_name": "Lautaro Martínez",
+          "club_id": 46,
+          "club_name": "Inter Milan",
+          "shared_matches_count": 25,
+          "first_shared_match": "2018-08-19",
+          "last_shared_match": "2019-05-26",
+          "evidence_id": "pair-68863-406625-club-46"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 100000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          68863
+        ]
+      }
+    },
+    {
+      "id": "tm-192565-f511f7ea06008a01",
+      "answer_player_id": 192565,
+      "answer_name": "Leroy Sané",
+      "clues": [
+        {
+          "player_id": 68863,
+          "player_name": "Mauro Icardi",
+          "club_id": 141,
+          "club_name": "Galatasaray",
+          "shared_matches_count": 34,
+          "first_shared_match": "2025-08-15",
+          "last_shared_match": "2026-05-17",
+          "evidence_id": "pair-68863-192565-club-141"
+        },
+        {
+          "player_id": 153084,
+          "player_name": "Leon Goretzka",
+          "club_id": 33,
+          "club_name": "FC Schalke 04",
+          "shared_matches_count": 43,
+          "first_shared_match": "2014-04-20",
+          "last_shared_match": "2016-05-07",
+          "evidence_id": "pair-153084-192565-club-33"
+        },
+        {
+          "player_id": 200512,
+          "player_name": "Sadio Mané",
+          "club_id": 27,
+          "club_name": "Bayern Munich",
+          "shared_matches_count": 33,
+          "first_shared_match": "2022-07-30",
+          "last_shared_match": "2023-05-20",
+          "evidence_id": "pair-192565-200512-club-27"
+        },
+        {
+          "player_id": 406635,
+          "player_name": "Phil Foden",
+          "club_id": 281,
+          "club_name": "Manchester City",
+          "shared_matches_count": 26,
+          "first_shared_match": "2017-12-06",
+          "last_shared_match": "2020-06-22",
+          "evidence_id": "pair-192565-406635-club-281"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 100000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          192565
+        ]
+      }
+    },
+    {
+      "id": "tm-225083-ea7a52a90b9a2a24",
+      "answer_player_id": 225083,
+      "answer_name": "N'Golo Kanté",
+      "clues": [
+        {
+          "player_id": 19041,
+          "player_name": "Gökhan Inler",
+          "club_id": 1003,
+          "club_name": "Leicester City",
+          "shared_matches_count": 6,
+          "first_shared_match": "2015-08-22",
+          "last_shared_match": "2016-01-10",
+          "evidence_id": "pair-19041-225083-club-1003"
+        },
+        {
+          "player_id": 134425,
+          "player_name": "Raheem Sterling",
+          "club_id": 631,
+          "club_name": "Chelsea FC",
+          "shared_matches_count": 8,
+          "first_shared_match": "2022-08-06",
+          "last_shared_match": "2023-05-06",
+          "evidence_id": "pair-134425-225083-club-631"
+        },
+        {
+          "player_id": 205562,
+          "player_name": "Thomas Lemar",
+          "club_id": 1162,
+          "club_name": "SM Caen",
+          "shared_matches_count": 24,
+          "first_shared_match": "2014-08-09",
+          "last_shared_match": "2015-05-23",
+          "evidence_id": "pair-205562-225083-club-1162"
+        },
+        {
+          "player_id": 296622,
+          "player_name": "Marco Asensio",
+          "club_id": 36,
+          "club_name": "Fenerbahce",
+          "shared_matches_count": 11,
+          "first_shared_match": "2026-02-09",
+          "last_shared_match": "2026-05-09",
+          "evidence_id": "pair-225083-296622-club-36"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 100000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          225083
+        ]
+      }
+    },
+    {
+      "id": "tm-495666-1a302d9fa327ce2d",
+      "answer_player_id": 495666,
+      "answer_name": "William Saliba",
+      "clues": [
+        {
+          "player_id": 365108,
+          "player_name": "Dan Ndoye",
+          "club_id": 417,
+          "club_name": "OGC Nice",
+          "shared_matches_count": 14,
+          "first_shared_match": "2021-01-06",
+          "last_shared_match": "2021-05-23",
+          "evidence_id": "pair-365108-495666-club-417"
+        },
+        {
+          "player_id": 433177,
+          "player_name": "Bukayo Saka",
+          "club_id": 11,
+          "club_name": "Arsenal FC",
+          "shared_matches_count": 150,
+          "first_shared_match": "2022-08-05",
+          "last_shared_match": "2026-05-18",
+          "evidence_id": "pair-433177-495666-club-11"
+        },
+        {
+          "player_id": 465830,
+          "player_name": "Mattéo Guendouzi",
+          "club_id": 244,
+          "club_name": "Olympique Marseille",
+          "shared_matches_count": 42,
+          "first_shared_match": "2021-08-08",
+          "last_shared_match": "2022-05-14",
+          "evidence_id": "pair-465830-495666-club-244"
+        },
+        {
+          "player_id": 475411,
+          "player_name": "Wesley Fofana",
+          "club_id": 618,
+          "club_name": "AS Saint-Étienne",
+          "shared_matches_count": 9,
+          "first_shared_match": "2019-05-18",
+          "last_shared_match": "2020-03-08",
+          "evidence_id": "pair-475411-495666-club-618"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 100000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          495666
+        ]
+      }
+    },
+    {
+      "id": "tm-462250-725ce3c69d9e08ff",
+      "answer_player_id": 462250,
+      "answer_name": "João Félix",
+      "clues": [
+        {
+          "player_id": 128223,
+          "player_name": "Álvaro Morata",
+          "club_id": 13,
+          "club_name": "Atlético de Madrid",
+          "shared_matches_count": 49,
+          "first_shared_match": "2019-08-18",
+          "last_shared_match": "2023-01-08",
+          "evidence_id": "pair-128223-462250-club-13"
+        },
+        {
+          "player_id": 134425,
+          "player_name": "Raheem Sterling",
+          "club_id": 631,
+          "club_name": "Chelsea FC",
+          "shared_matches_count": 13,
+          "first_shared_match": "2023-02-18",
+          "last_shared_match": "2023-05-28",
+          "evidence_id": "pair-134425-462250-club-631"
+        },
+        {
+          "player_id": 257462,
+          "player_name": "Luka Jović",
+          "club_id": 5,
+          "club_name": "AC Milan",
+          "shared_matches_count": 11,
+          "first_shared_match": "2025-02-27",
+          "last_shared_match": "2025-05-24",
+          "evidence_id": "pair-257462-462250-club-5"
+        },
+        {
+          "player_id": 937958,
+          "player_name": "Lamine Yamal",
+          "club_id": 131,
+          "club_name": "FC Barcelona",
+          "shared_matches_count": 41,
+          "first_shared_match": "2023-09-03",
+          "last_shared_match": "2024-05-26",
+          "evidence_id": "pair-462250-937958-club-131"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 100000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          462250
+        ]
+      }
+    },
+    {
+      "id": "tm-240306-80f37ebb245a8517",
+      "answer_player_id": 240306,
+      "answer_name": "Bruno Fernandes",
+      "clues": [
+        {
+          "player_id": 126422,
+          "player_name": "Allan",
+          "club_id": 410,
+          "club_name": "Udinese Calcio",
+          "shared_matches_count": 58,
+          "first_shared_match": "2013-11-03",
+          "last_shared_match": "2015-05-24",
+          "evidence_id": "pair-126422-240306-club-410"
+        },
+        {
+          "player_id": 225873,
+          "player_name": "Karol Linetty",
+          "club_id": 1038,
+          "club_name": "UC Sampdoria",
+          "shared_matches_count": 33,
+          "first_shared_match": "2016-08-28",
+          "last_shared_match": "2017-05-28",
+          "evidence_id": "pair-225873-240306-club-1038"
+        },
+        {
+          "player_id": 401173,
+          "player_name": "Jadon Sancho",
+          "club_id": 985,
+          "club_name": "Manchester United",
+          "shared_matches_count": 77,
+          "first_shared_match": "2021-08-14",
+          "last_shared_match": "2024-08-10",
+          "evidence_id": "pair-240306-401173-club-985"
+        },
+        {
+          "player_id": 411295,
+          "player_name": "Raphinha",
+          "club_id": 336,
+          "club_name": "Sporting CP",
+          "shared_matches_count": 36,
+          "first_shared_match": "2018-08-12",
+          "last_shared_match": "2019-08-31",
+          "evidence_id": "pair-240306-411295-club-336"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 90000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          240306
+        ]
+      }
+    },
+    {
+      "id": "tm-85288-fc513700adc24bea",
+      "answer_player_id": 85288,
+      "answer_name": "Isco",
+      "clues": [
+        {
+          "player_id": 2963,
+          "player_name": "Martín Demichelis",
+          "club_id": 1084,
+          "club_name": "Málaga CF",
+          "shared_matches_count": 41,
+          "first_shared_match": "2012-08-18",
+          "last_shared_match": "2013-05-26",
+          "evidence_id": "pair-2963-85288-club-1084"
+        },
+        {
+          "player_id": 32467,
+          "player_name": "Ivan Rakitic",
+          "club_id": 368,
+          "club_name": "Sevilla FC",
+          "shared_matches_count": 16,
+          "first_shared_match": "2022-08-19",
+          "last_shared_match": "2022-11-13",
+          "evidence_id": "pair-32467-85288-club-368"
+        },
+        {
+          "player_id": 371998,
+          "player_name": "Vinicius Junior",
+          "club_id": 418,
+          "club_name": "Real Madrid",
+          "shared_matches_count": 50,
+          "first_shared_match": "2018-11-03",
+          "last_shared_match": "2022-05-20",
+          "evidence_id": "pair-85288-371998-club-418"
+        },
+        {
+          "player_id": 943837,
+          "player_name": "Vitor Roque",
+          "club_id": 150,
+          "club_name": "Real Betis Balompié",
+          "shared_matches_count": 12,
+          "first_shared_match": "2024-12-07",
+          "last_shared_match": "2025-02-23",
+          "evidence_id": "pair-85288-943837-club-150"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 90000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          85288
+        ]
+      }
+    },
+    {
+      "id": "tm-148928-4a82a77b39db2f55",
+      "answer_player_id": 148928,
+      "answer_name": "Saúl Ñíguez",
+      "clues": [
+        {
+          "player_id": 9711,
+          "player_name": "Nery Castillo",
+          "club_id": 367,
+          "club_name": "Rayo Vallecano",
+          "shared_matches_count": 12,
+          "first_shared_match": "2013-09-28",
+          "last_shared_match": "2014-01-26",
+          "evidence_id": "pair-9711-148928-club-367"
+        },
+        {
+          "player_id": 96341,
+          "player_name": "Romelu Lukaku",
+          "club_id": 631,
+          "club_name": "Chelsea FC",
+          "shared_matches_count": 11,
+          "first_shared_match": "2021-09-11",
+          "last_shared_match": "2022-05-07",
+          "evidence_id": "pair-96341-148928-club-631"
+        },
+        {
+          "player_id": 111961,
+          "player_name": "Suso",
+          "club_id": 368,
+          "club_name": "Sevilla FC",
+          "shared_matches_count": 10,
+          "first_shared_match": "2024-09-24",
+          "last_shared_match": "2025-05-13",
+          "evidence_id": "pair-111961-148928-club-368"
+        },
+        {
+          "player_id": 125781,
+          "player_name": "Antoine Griezmann",
+          "club_id": 13,
+          "club_name": "Atlético de Madrid",
+          "shared_matches_count": 267,
+          "first_shared_match": "2015-08-30",
+          "last_shared_match": "2024-05-25",
+          "evidence_id": "pair-125781-148928-club-13"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 90000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          148928
+        ]
+      }
+    },
+    {
+      "id": "tm-296622-6e783dad40d4e2fa",
+      "answer_player_id": 296622,
+      "answer_name": "Marco Asensio",
+      "clues": [
+        {
+          "player_id": 342229,
+          "player_name": "Kylian Mbappé",
+          "club_id": 583,
+          "club_name": "Paris Saint-Germain",
+          "shared_matches_count": 21,
+          "first_shared_match": "2023-08-26",
+          "last_shared_match": "2024-05-12",
+          "evidence_id": "pair-296622-342229-club-583"
+        },
+        {
+          "player_id": 371998,
+          "player_name": "Vinicius Junior",
+          "club_id": 418,
+          "club_name": "Real Madrid",
+          "shared_matches_count": 112,
+          "first_shared_match": "2018-09-29",
+          "last_shared_match": "2023-06-04",
+          "evidence_id": "pair-296622-371998-club-418"
+        },
+        {
+          "player_id": 399776,
+          "player_name": "Pau Torres",
+          "club_id": 405,
+          "club_name": "Aston Villa",
+          "shared_matches_count": 10,
+          "first_shared_match": "2025-03-12",
+          "last_shared_match": "2025-05-25",
+          "evidence_id": "pair-296622-399776-club-405"
+        },
+        {
+          "player_id": 649317,
+          "player_name": "Jhon Durán",
+          "club_id": 36,
+          "club_name": "Fenerbahce",
+          "shared_matches_count": 12,
+          "first_shared_match": "2025-10-23",
+          "last_shared_match": "2026-01-25",
+          "evidence_id": "pair-296622-649317-club-36"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 90000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          296622
+        ]
+      }
+    },
+    {
+      "id": "tm-159471-231d2cc1368d0261",
+      "answer_player_id": 159471,
+      "answer_name": "Serge Gnabry",
+      "clues": [
+        {
+          "player_id": 35664,
+          "player_name": "Mesut Özil",
+          "club_id": 11,
+          "club_name": "Arsenal FC",
+          "shared_matches_count": 12,
+          "first_shared_match": "2013-09-22",
+          "last_shared_match": "2014-03-11",
+          "evidence_id": "pair-35664-159471-club-11"
+        },
+        {
+          "player_id": 85867,
+          "player_name": "Nico Schulz",
+          "club_id": 533,
+          "club_name": "TSG 1899 Hoffenheim",
+          "shared_matches_count": 18,
+          "first_shared_match": "2017-08-12",
+          "last_shared_match": "2018-04-27",
+          "evidence_id": "pair-85867-159471-club-533"
+        },
+        {
+          "player_id": 132098,
+          "player_name": "Harry Kane",
+          "club_id": 27,
+          "club_name": "Bayern Munich",
+          "shared_matches_count": 98,
+          "first_shared_match": "2023-08-12",
+          "last_shared_match": "2026-04-15",
+          "evidence_id": "pair-132098-159471-club-27"
+        },
+        {
+          "player_id": 190284,
+          "player_name": "Maximilian Eggestein",
+          "club_id": 86,
+          "club_name": "SV Werder Bremen",
+          "shared_matches_count": 8,
+          "first_shared_match": "2017-01-28",
+          "last_shared_match": "2017-05-20",
+          "evidence_id": "pair-159471-190284-club-86"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 90000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          159471
+        ]
+      }
+    },
+    {
+      "id": "tm-411295-398e7e51c7402f98",
+      "answer_player_id": 411295,
+      "answer_name": "Raphinha",
+      "clues": [
+        {
+          "player_id": 240306,
+          "player_name": "Bruno Fernandes",
+          "club_id": 336,
+          "club_name": "Sporting CP",
+          "shared_matches_count": 36,
+          "first_shared_match": "2018-08-12",
+          "last_shared_match": "2019-08-31",
+          "evidence_id": "pair-240306-411295-club-336"
+        },
+        {
+          "player_id": 283130,
+          "player_name": "Moussa Marega",
+          "club_id": 2420,
+          "club_name": "Vitória Guimarães SC",
+          "shared_matches_count": 24,
+          "first_shared_match": "2016-08-14",
+          "last_shared_match": "2017-05-13",
+          "evidence_id": "pair-283130-411295-club-2420"
+        },
+        {
+          "player_id": 417346,
+          "player_name": "Jack Harrison",
+          "club_id": 399,
+          "club_name": "Leeds United",
+          "shared_matches_count": 63,
+          "first_shared_match": "2020-10-19",
+          "last_shared_match": "2022-05-22",
+          "evidence_id": "pair-411295-417346-club-399"
+        },
+        {
+          "player_id": 937958,
+          "player_name": "Lamine Yamal",
+          "club_id": 131,
+          "club_name": "FC Barcelona",
+          "shared_matches_count": 115,
+          "first_shared_match": "2023-04-29",
+          "last_shared_match": "2026-03-22",
+          "evidence_id": "pair-411295-937958-club-131"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 90000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          411295
+        ]
+      }
+    },
+    {
+      "id": "tm-709726-d04eaaf6821367ef",
+      "answer_player_id": 709726,
+      "answer_name": "Hugo Ekitiké",
+      "clues": [
+        {
+          "player_id": 28003,
+          "player_name": "Lionel Messi",
+          "club_id": 583,
+          "club_name": "Paris Saint-Germain",
+          "shared_matches_count": 23,
+          "first_shared_match": "2022-08-06",
+          "last_shared_match": "2023-06-03",
+          "evidence_id": "pair-28003-709726-club-583"
+        },
+        {
+          "player_id": 315145,
+          "player_name": "Azor Matusiwa",
+          "club_id": 1421,
+          "club_name": "Stade Reims",
+          "shared_matches_count": 18,
+          "first_shared_match": "2021-09-12",
+          "last_shared_match": "2022-05-21",
+          "evidence_id": "pair-315145-709726-club-1421"
+        },
+        {
+          "player_id": 598577,
+          "player_name": "Florian Wirtz",
+          "club_id": 31,
+          "club_name": "Liverpool FC",
+          "shared_matches_count": 39,
+          "first_shared_match": "2025-08-10",
+          "last_shared_match": "2026-04-14",
+          "evidence_id": "pair-598577-709726-club-31"
+        },
+        {
+          "player_id": 661171,
+          "player_name": "Willian Pacho",
+          "club_id": 24,
+          "club_name": "Eintracht Frankfurt",
+          "shared_matches_count": 13,
+          "first_shared_match": "2024-02-10",
+          "last_shared_match": "2024-05-18",
+          "evidence_id": "pair-661171-709726-club-24"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 90000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          709726
+        ]
+      }
+    },
+    {
+      "id": "tm-170527-c0917e5004d6a84d",
+      "answer_player_id": 170527,
+      "answer_name": "Timo Werner",
+      "clues": [
+        {
+          "player_id": 86202,
+          "player_name": "Antonio Rüdiger",
+          "club_id": 79,
+          "club_name": "VfB Stuttgart",
+          "shared_matches_count": 49,
+          "first_shared_match": "2013-08-01",
+          "last_shared_match": "2015-05-23",
+          "evidence_id": "pair-86202-170527-club-79"
+        },
+        {
+          "player_id": 91845,
+          "player_name": "Heung-min Son",
+          "club_id": 148,
+          "club_name": "Tottenham Hotspur",
+          "shared_matches_count": 29,
+          "first_shared_match": "2024-02-10",
+          "last_shared_match": "2025-02-26",
+          "evidence_id": "pair-91845-170527-club-148"
+        },
+        {
+          "player_id": 148928,
+          "player_name": "Saúl Ñíguez",
+          "club_id": 631,
+          "club_name": "Chelsea FC",
+          "shared_matches_count": 13,
+          "first_shared_match": "2021-09-11",
+          "last_shared_match": "2022-05-07",
+          "evidence_id": "pair-148928-170527-club-631"
+        },
+        {
+          "player_id": 451276,
+          "player_name": "Dominik Szoboszlai",
+          "club_id": 23826,
+          "club_name": "RB Leipzig",
+          "shared_matches_count": 37,
+          "first_shared_match": "2022-08-13",
+          "last_shared_match": "2023-06-03",
+          "evidence_id": "pair-170527-451276-club-23826"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 80000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          170527
+        ]
+      }
+    },
+    {
+      "id": "tm-398073-54e6210eac00a042",
+      "answer_player_id": 398073,
+      "answer_name": "Achraf Hakimi",
+      "clues": [
+        {
+          "player_id": 8198,
+          "player_name": "Cristiano Ronaldo",
+          "club_id": 418,
+          "club_name": "Real Madrid",
+          "shared_matches_count": 8,
+          "first_shared_match": "2017-10-01",
+          "last_shared_match": "2018-01-07",
+          "evidence_id": "pair-8198-398073-club-418"
+        },
+        {
+          "player_id": 28003,
+          "player_name": "Lionel Messi",
+          "club_id": 583,
+          "club_name": "Paris Saint-Germain",
+          "shared_matches_count": 60,
+          "first_shared_match": "2021-08-29",
+          "last_shared_match": "2023-06-03",
+          "evidence_id": "pair-28003-398073-club-583"
+        },
+        {
+          "player_id": 406625,
+          "player_name": "Lautaro Martínez",
+          "club_id": 46,
+          "club_name": "Inter Milan",
+          "shared_matches_count": 45,
+          "first_shared_match": "2020-09-26",
+          "last_shared_match": "2021-05-23",
+          "evidence_id": "pair-398073-406625-club-46"
+        },
+        {
+          "player_id": 418560,
+          "player_name": "Erling Haaland",
+          "club_id": 16,
+          "club_name": "Borussia Dortmund",
+          "shared_matches_count": 17,
+          "first_shared_match": "2020-01-18",
+          "last_shared_match": "2020-06-27",
+          "evidence_id": "pair-398073-418560-club-16"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 80000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          398073
+        ]
+      }
+    },
+    {
+      "id": "tm-344381-bb61f0809d165dcb",
+      "answer_player_id": 344381,
+      "answer_name": "Christopher Nkunku",
+      "clues": [
+        {
+          "player_id": 293385,
+          "player_name": "Dani Olmo",
+          "club_id": 23826,
+          "club_name": "RB Leipzig",
+          "shared_matches_count": 105,
+          "first_shared_match": "2020-02-01",
+          "last_shared_match": "2023-06-03",
+          "evidence_id": "pair-293385-344381-club-23826"
+        },
+        {
+          "player_id": 342229,
+          "player_name": "Kylian Mbappé",
+          "club_id": 583,
+          "club_name": "Paris Saint-Germain",
+          "shared_matches_count": 29,
+          "first_shared_match": "2017-09-08",
+          "last_shared_match": "2019-05-18",
+          "evidence_id": "pair-342229-344381-club-583"
+        },
+        {
+          "player_id": 357164,
+          "player_name": "Rafael Leão",
+          "club_id": 5,
+          "club_name": "AC Milan",
+          "shared_matches_count": 26,
+          "first_shared_match": "2025-10-05",
+          "last_shared_match": "2026-05-24",
+          "evidence_id": "pair-344381-357164-club-5"
+        },
+        {
+          "player_id": 401173,
+          "player_name": "Jadon Sancho",
+          "club_id": 631,
+          "club_name": "Chelsea FC",
+          "shared_matches_count": 24,
+          "first_shared_match": "2024-09-14",
+          "last_shared_match": "2025-04-13",
+          "evidence_id": "pair-344381-401173-club-631"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 80000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          344381
+        ]
+      }
+    },
+    {
+      "id": "tm-88103-82c78a30cd134602",
+      "answer_player_id": 88103,
+      "answer_name": "James Rodríguez",
+      "clues": [
+        {
+          "player_id": 44501,
+          "player_name": "Marcelo",
+          "club_id": 683,
+          "club_name": "Olympiakos Syndesmos Filathlon Peiraios",
+          "shared_matches_count": 6,
+          "first_shared_match": "2022-10-09",
+          "last_shared_match": "2023-01-08",
+          "evidence_id": "pair-44501-88103-club-683"
+        },
+        {
+          "player_id": 60444,
+          "player_name": "Thiago Alcántara",
+          "club_id": 27,
+          "club_name": "Bayern Munich",
+          "shared_matches_count": 47,
+          "first_shared_match": "2017-09-09",
+          "last_shared_match": "2019-04-28",
+          "evidence_id": "pair-60444-88103-club-27"
+        },
+        {
+          "player_id": 126710,
+          "player_name": "Layvin Kurzawa",
+          "club_id": 162,
+          "club_name": "AS Monaco",
+          "shared_matches_count": 26,
+          "first_shared_match": "2013-08-10",
+          "last_shared_match": "2014-04-12",
+          "evidence_id": "pair-88103-126710-club-162"
+        },
+        {
+          "player_id": 371998,
+          "player_name": "Vinicius Junior",
+          "club_id": 418,
+          "club_name": "Real Madrid",
+          "shared_matches_count": 10,
+          "first_shared_match": "2019-08-24",
+          "last_shared_match": "2020-06-21",
+          "evidence_id": "pair-88103-371998-club-418"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 80000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          88103
+        ]
+      }
+    },
+    {
+      "id": "tm-487969-7af51dd5207e94f8",
+      "answer_player_id": 487969,
+      "answer_name": "Randal Kolo Muani",
+      "clues": [
+        {
+          "player_id": 329145,
+          "player_name": "Diego Carlos",
+          "club_id": 995,
+          "club_name": "FC Nantes",
+          "shared_matches_count": 5,
+          "first_shared_match": "2018-11-30",
+          "last_shared_match": "2019-04-21",
+          "evidence_id": "pair-329145-487969-club-995"
+        },
+        {
+          "player_id": 342229,
+          "player_name": "Kylian Mbappé",
+          "club_id": 583,
+          "club_name": "Paris Saint-Germain",
+          "shared_matches_count": 34,
+          "first_shared_match": "2023-09-15",
+          "last_shared_match": "2024-05-01",
+          "evidence_id": "pair-342229-487969-club-583"
+        },
+        {
+          "player_id": 355915,
+          "player_name": "Cristian Romero",
+          "club_id": 148,
+          "club_name": "Tottenham Hotspur",
+          "shared_matches_count": 23,
+          "first_shared_match": "2025-09-16",
+          "last_shared_match": "2026-04-12",
+          "evidence_id": "pair-355915-487969-club-148"
+        },
+        {
+          "player_id": 845654,
+          "player_name": "Kenan Yıldız",
+          "club_id": 506,
+          "club_name": "Juventus FC",
+          "shared_matches_count": 19,
+          "first_shared_match": "2025-01-25",
+          "last_shared_match": "2025-07-01",
+          "evidence_id": "pair-487969-845654-club-506"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 80000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          487969
+        ]
+      }
+    },
+    {
+      "id": "tm-566931-4c68d9899dbaa573",
+      "answer_player_id": 566931,
+      "answer_name": "Xavi Simons",
+      "clues": [
+        {
+          "player_id": 170527,
+          "player_name": "Timo Werner",
+          "club_id": 23826,
+          "club_name": "RB Leipzig",
+          "shared_matches_count": 14,
+          "first_shared_match": "2023-08-12",
+          "last_shared_match": "2023-12-13",
+          "evidence_id": "pair-170527-566931-club-23826"
+        },
+        {
+          "player_id": 342229,
+          "player_name": "Kylian Mbappé",
+          "club_id": 583,
+          "club_name": "Paris Saint-Germain",
+          "shared_matches_count": 7,
+          "first_shared_match": "2021-04-10",
+          "last_shared_match": "2022-05-14",
+          "evidence_id": "pair-342229-566931-club-583"
+        },
+        {
+          "player_id": 557459,
+          "player_name": "Micky van de Ven",
+          "club_id": 148,
+          "club_name": "Tottenham Hotspur",
+          "shared_matches_count": 34,
+          "first_shared_match": "2025-09-13",
+          "last_shared_match": "2026-04-25",
+          "evidence_id": "pair-557459-566931-club-148"
+        },
+        {
+          "player_id": 743591,
+          "player_name": "Savinho",
+          "club_id": 383,
+          "club_name": "PSV Eindhoven",
+          "shared_matches_count": 8,
+          "first_shared_match": "2022-08-06",
+          "last_shared_match": "2022-10-13",
+          "evidence_id": "pair-566931-743591-club-383"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 80000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          566931
+        ]
+      }
+    },
+    {
+      "id": "tm-58864-8eeaca1053d6ecaf",
+      "answer_player_id": 58864,
+      "answer_name": "Pierre-Emerick Aubameyang",
+      "clues": [
+        {
+          "player_id": 65230,
+          "player_name": "Sergio Busquets",
+          "club_id": 131,
+          "club_name": "FC Barcelona",
+          "shared_matches_count": 23,
+          "first_shared_match": "2022-02-06",
+          "last_shared_match": "2022-08-13",
+          "evidence_id": "pair-58864-65230-club-131"
+        },
+        {
+          "player_id": 134425,
+          "player_name": "Raheem Sterling",
+          "club_id": 631,
+          "club_name": "Chelsea FC",
+          "shared_matches_count": 19,
+          "first_shared_match": "2022-09-06",
+          "last_shared_match": "2023-05-02",
+          "evidence_id": "pair-58864-134425-club-631"
+        },
+        {
+          "player_id": 230784,
+          "player_name": "Thomas Partey",
+          "club_id": 11,
+          "club_name": "Arsenal FC",
+          "shared_matches_count": 35,
+          "first_shared_match": "2020-10-17",
+          "last_shared_match": "2021-12-06",
+          "evidence_id": "pair-58864-230784-club-11"
+        },
+        {
+          "player_id": 349066,
+          "player_name": "Alexander Isak",
+          "club_id": 16,
+          "club_name": "Borussia Dortmund",
+          "shared_matches_count": 5,
+          "first_shared_match": "2017-08-12",
+          "last_shared_match": "2018-01-27",
+          "evidence_id": "pair-58864-349066-club-16"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 75000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          58864
+        ]
+      }
+    },
+    {
+      "id": "tm-39153-eb6fbce5a6397e0c",
+      "answer_player_id": 39153,
+      "answer_name": "Gonzalo Higuaín",
+      "clues": [
+        {
+          "player_id": 8198,
+          "player_name": "Cristiano Ronaldo",
+          "club_id": 506,
+          "club_name": "Juventus FC",
+          "shared_matches_count": 38,
+          "first_shared_match": "2019-08-24",
+          "last_shared_match": "2020-08-07",
+          "evidence_id": "pair-8198-39153-club-506"
+        },
+        {
+          "player_id": 50202,
+          "player_name": "Eden Hazard",
+          "club_id": 631,
+          "club_name": "Chelsea FC",
+          "shared_matches_count": 16,
+          "first_shared_match": "2019-01-30",
+          "last_shared_match": "2019-05-12",
+          "evidence_id": "pair-39153-50202-club-631"
+        },
+        {
+          "player_id": 102017,
+          "player_name": "Jorginho",
+          "club_id": 6195,
+          "club_name": "SSC Napoli",
+          "shared_matches_count": 83,
+          "first_shared_match": "2014-01-25",
+          "last_shared_match": "2016-05-14",
+          "evidence_id": "pair-39153-102017-club-6195"
+        },
+        {
+          "player_id": 111961,
+          "player_name": "Suso",
+          "club_id": 5,
+          "club_name": "AC Milan",
+          "shared_matches_count": 17,
+          "first_shared_match": "2018-08-25",
+          "last_shared_match": "2018-12-29",
+          "evidence_id": "pair-39153-111961-club-5"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 75000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          39153
+        ]
+      }
+    },
+    {
+      "id": "tm-326031-52d32d9577102c34",
+      "answer_player_id": 326031,
+      "answer_name": "Matthijs de Ligt",
+      "clues": [
+        {
+          "player_id": 8198,
+          "player_name": "Cristiano Ronaldo",
+          "club_id": 506,
+          "club_name": "Juventus FC",
+          "shared_matches_count": 68,
+          "first_shared_match": "2019-08-31",
+          "last_shared_match": "2021-08-22",
+          "evidence_id": "pair-8198-326031-club-506"
+        },
+        {
+          "player_id": 132098,
+          "player_name": "Harry Kane",
+          "club_id": 27,
+          "club_name": "Bayern Munich",
+          "shared_matches_count": 27,
+          "first_shared_match": "2023-08-12",
+          "last_shared_match": "2024-05-08",
+          "evidence_id": "pair-132098-326031-club-27"
+        },
+        {
+          "player_id": 177907,
+          "player_name": "Harry Maguire",
+          "club_id": 985,
+          "club_name": "Manchester United",
+          "shared_matches_count": 34,
+          "first_shared_match": "2024-08-16",
+          "last_shared_match": "2025-11-08",
+          "evidence_id": "pair-177907-326031-club-985"
+        },
+        {
+          "player_id": 341429,
+          "player_name": "Davinson Sánchez",
+          "club_id": 610,
+          "club_name": "Ajax Amsterdam",
+          "shared_matches_count": 19,
+          "first_shared_match": "2016-11-27",
+          "last_shared_match": "2017-08-02",
+          "evidence_id": "pair-326031-341429-club-610"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 75000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          326031
+        ]
+      }
+    },
+    {
+      "id": "tm-343052-02175343b1bde211",
+      "answer_player_id": 343052,
+      "answer_name": "Nicolas Pépé",
+      "clues": [
+        {
+          "player_id": 315110,
+          "player_name": "Karl Toko Ekambi",
+          "club_id": 1420,
+          "club_name": "Angers SCO",
+          "shared_matches_count": 28,
+          "first_shared_match": "2016-08-13",
+          "last_shared_match": "2017-05-20",
+          "evidence_id": "pair-315110-343052-club-1420"
+        },
+        {
+          "player_id": 316264,
+          "player_name": "Martin Ødegaard",
+          "club_id": 11,
+          "club_name": "Arsenal FC",
+          "shared_matches_count": 35,
+          "first_shared_match": "2021-01-30",
+          "last_shared_match": "2022-05-22",
+          "evidence_id": "pair-316264-343052-club-11"
+        },
+        {
+          "player_id": 357164,
+          "player_name": "Rafael Leão",
+          "club_id": 1082,
+          "club_name": "LOSC Lille",
+          "shared_matches_count": 24,
+          "first_shared_match": "2018-09-30",
+          "last_shared_match": "2019-05-05",
+          "evidence_id": "pair-343052-357164-club-1082"
+        },
+        {
+          "player_id": 416108,
+          "player_name": "Youcef Atal",
+          "club_id": 417,
+          "club_name": "OGC Nice",
+          "shared_matches_count": 10,
+          "first_shared_match": "2022-08-28",
+          "last_shared_match": "2022-11-11",
+          "evidence_id": "pair-343052-416108-club-417"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 75000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          343052
+        ]
+      }
+    },
+    {
+      "id": "tm-517894-c2a38a9b51d3ef70",
+      "answer_player_id": 517894,
+      "answer_name": "Matheus Cunha",
+      "clues": [
+        {
+          "player_id": 125781,
+          "player_name": "Antoine Griezmann",
+          "club_id": 13,
+          "club_name": "Atlético de Madrid",
+          "shared_matches_count": 42,
+          "first_shared_match": "2021-09-12",
+          "last_shared_match": "2022-11-12",
+          "evidence_id": "pair-125781-517894-club-13"
+        },
+        {
+          "player_id": 327757,
+          "player_name": "Krzysztof Piatek",
+          "club_id": 44,
+          "club_name": "Hertha BSC",
+          "shared_matches_count": 38,
+          "first_shared_match": "2020-02-15",
+          "last_shared_match": "2021-05-09",
+          "evidence_id": "pair-327757-517894-club-44"
+        },
+        {
+          "player_id": 357119,
+          "player_name": "Ibrahima Konaté",
+          "club_id": 23826,
+          "club_name": "RB Leipzig",
+          "shared_matches_count": 35,
+          "first_shared_match": "2018-07-26",
+          "last_shared_match": "2019-09-21",
+          "evidence_id": "pair-357119-517894-club-23826"
+        },
+        {
+          "player_id": 627442,
+          "player_name": "Benjamin Sesko",
+          "club_id": 985,
+          "club_name": "Manchester United",
+          "shared_matches_count": 30,
+          "first_shared_match": "2025-08-17",
+          "last_shared_match": "2026-05-03",
+          "evidence_id": "pair-517894-627442-club-985"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 75000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          517894
+        ]
+      }
+    },
+    {
+      "id": "tm-445939-2f4039d64f3433a5",
+      "answer_player_id": 445939,
+      "answer_name": "Omar Marmoush",
+      "clues": [
+        {
+          "player_id": 146310,
+          "player_name": "Wataru Endo",
+          "club_id": 79,
+          "club_name": "VfB Stuttgart",
+          "shared_matches_count": 20,
+          "first_shared_match": "2021-09-12",
+          "last_shared_match": "2022-05-14",
+          "evidence_id": "pair-146310-445939-club-79"
+        },
+        {
+          "player_id": 406640,
+          "player_name": "Felix Nmecha",
+          "club_id": 82,
+          "club_name": "VfL Wolfsburg",
+          "shared_matches_count": 31,
+          "first_shared_match": "2022-08-14",
+          "last_shared_match": "2023-05-27",
+          "evidence_id": "pair-406640-445939-club-82"
+        },
+        {
+          "player_id": 418560,
+          "player_name": "Erling Haaland",
+          "club_id": 281,
+          "club_name": "Manchester City",
+          "shared_matches_count": 45,
+          "first_shared_match": "2025-01-25",
+          "last_shared_match": "2026-05-19",
+          "evidence_id": "pair-418560-445939-club-281"
+        },
+        {
+          "player_id": 661171,
+          "player_name": "Willian Pacho",
+          "club_id": 24,
+          "club_name": "Eintracht Frankfurt",
+          "shared_matches_count": 34,
+          "first_shared_match": "2023-08-13",
+          "last_shared_match": "2024-05-18",
+          "evidence_id": "pair-445939-661171-club-24"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 75000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          445939
+        ]
+      }
+    },
+    {
+      "id": "tm-40433-5ec6c867b9a39e31",
+      "answer_player_id": 40433,
+      "answer_name": "Alexis Sánchez",
+      "clues": [
+        {
+          "player_id": 68290,
+          "player_name": "Neymar",
+          "club_id": 131,
+          "club_name": "FC Barcelona",
+          "shared_matches_count": 36,
+          "first_shared_match": "2013-08-18",
+          "last_shared_match": "2014-05-17",
+          "evidence_id": "pair-40433-68290-club-131"
+        },
+        {
+          "player_id": 122153,
+          "player_name": "Paul Pogba",
+          "club_id": 985,
+          "club_name": "Manchester United",
+          "shared_matches_count": 40,
+          "first_shared_match": "2018-01-31",
+          "last_shared_match": "2019-05-05",
+          "evidence_id": "pair-40433-122153-club-985"
+        },
+        {
+          "player_id": 255942,
+          "player_name": "Nicolò Barella",
+          "club_id": 46,
+          "club_name": "Inter Milan",
+          "shared_matches_count": 129,
+          "first_shared_match": "2019-09-14",
+          "last_shared_match": "2024-05-26",
+          "evidence_id": "pair-40433-255942-club-46"
+        },
+        {
+          "player_id": 676042,
+          "player_name": "Juanlu Sánchez",
+          "club_id": 368,
+          "club_name": "Sevilla FC",
+          "shared_matches_count": 24,
+          "first_shared_match": "2025-09-12",
+          "last_shared_match": "2026-05-17",
+          "evidence_id": "pair-40433-676042-club-368"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 70000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          40433
+        ]
+      }
+    },
+    {
+      "id": "tm-44162-a8db4ef2322cc8ae",
+      "answer_player_id": 44162,
+      "answer_name": "Miralem Pjanić",
+      "clues": [
+        {
+          "player_id": 66515,
+          "player_name": "Alex Teixeira",
+          "club_id": 114,
+          "club_name": "Beşiktaş Jimnastik Kulübü",
+          "shared_matches_count": 13,
+          "first_shared_match": "2021-09-11",
+          "last_shared_match": "2022-04-17",
+          "evidence_id": "pair-44162-66515-club-114"
+        },
+        {
+          "player_id": 125781,
+          "player_name": "Antoine Griezmann",
+          "club_id": 131,
+          "club_name": "FC Barcelona",
+          "shared_matches_count": 28,
+          "first_shared_match": "2020-09-27",
+          "last_shared_match": "2021-05-22",
+          "evidence_id": "pair-44162-125781-club-131"
+        },
+        {
+          "player_id": 148455,
+          "player_name": "Mohamed Salah",
+          "club_id": 12,
+          "club_name": "Associazione Sportiva Roma",
+          "shared_matches_count": 36,
+          "first_shared_match": "2015-08-22",
+          "last_shared_match": "2016-05-14",
+          "evidence_id": "pair-44162-148455-club-12"
+        },
+        {
+          "player_id": 326031,
+          "player_name": "Matthijs de Ligt",
+          "club_id": 506,
+          "club_name": "Juventus FC",
+          "shared_matches_count": 32,
+          "first_shared_match": "2019-08-31",
+          "last_shared_match": "2020-08-07",
+          "evidence_id": "pair-44162-326031-club-506"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 70000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          44162
+        ]
+      }
+    },
+    {
+      "id": "tm-182712-f1c629c4f0442a4c",
+      "answer_player_id": 182712,
+      "answer_name": "João Cancelo",
+      "clues": [
+        {
+          "player_id": 8198,
+          "player_name": "Cristiano Ronaldo",
+          "club_id": 506,
+          "club_name": "Juventus FC",
+          "shared_matches_count": 31,
+          "first_shared_match": "2018-08-18",
+          "last_shared_match": "2019-05-19",
+          "evidence_id": "pair-8198-182712-club-506"
+        },
+        {
+          "player_id": 54781,
+          "player_name": "Nicolás Otamendi",
+          "club_id": 1049,
+          "club_name": "Valencia CF",
+          "shared_matches_count": 10,
+          "first_shared_match": "2014-09-25",
+          "last_shared_match": "2015-04-18",
+          "evidence_id": "pair-54781-182712-club-1049"
+        },
+        {
+          "player_id": 134425,
+          "player_name": "Raheem Sterling",
+          "club_id": 281,
+          "club_name": "Manchester City",
+          "shared_matches_count": 100,
+          "first_shared_match": "2019-08-25",
+          "last_shared_match": "2022-05-22",
+          "evidence_id": "pair-134425-182712-club-281"
+        },
+        {
+          "player_id": 200512,
+          "player_name": "Sadio Mané",
+          "club_id": 27,
+          "club_name": "Bayern Munich",
+          "shared_matches_count": 14,
+          "first_shared_match": "2023-02-26",
+          "last_shared_match": "2023-05-20",
+          "evidence_id": "pair-182712-200512-club-27"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 70000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          182712
+        ]
+      }
+    },
+    {
+      "id": "tm-205562-b4748c7bdd2c95d0",
+      "answer_player_id": 205562,
+      "answer_name": "Thomas Lemar",
+      "clues": [
+        {
+          "player_id": 12282,
+          "player_name": "Daley Blind",
+          "club_id": 12321,
+          "club_name": "Girona FC",
+          "shared_matches_count": 23,
+          "first_shared_match": "2025-08-15",
+          "last_shared_match": "2026-05-01",
+          "evidence_id": "pair-12282-205562-club-12321"
+        },
+        {
+          "player_id": 125781,
+          "player_name": "Antoine Griezmann",
+          "club_id": 13,
+          "club_name": "Atlético de Madrid",
+          "shared_matches_count": 103,
+          "first_shared_match": "2018-08-15",
+          "last_shared_match": "2025-05-10",
+          "evidence_id": "pair-125781-205562-club-13"
+        },
+        {
+          "player_id": 225083,
+          "player_name": "N'Golo Kanté",
+          "club_id": 1162,
+          "club_name": "SM Caen",
+          "shared_matches_count": 24,
+          "first_shared_match": "2014-08-09",
+          "last_shared_match": "2015-05-23",
+          "evidence_id": "pair-205562-225083-club-1162"
+        },
+        {
+          "player_id": 342229,
+          "player_name": "Kylian Mbappé",
+          "club_id": 162,
+          "club_name": "AS Monaco",
+          "shared_matches_count": 50,
+          "first_shared_match": "2015-12-10",
+          "last_shared_match": "2017-08-04",
+          "evidence_id": "pair-205562-342229-club-162"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 70000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          205562
+        ]
+      }
+    },
+    {
+      "id": "tm-126540-e34ee82b39cf0d39",
+      "answer_player_id": 126540,
+      "answer_name": "Samuel Umtiti",
+      "clues": [
+        {
+          "player_id": 93720,
+          "player_name": "Alexandre Lacazette",
+          "club_id": 1041,
+          "club_name": "Olympique Lyon",
+          "shared_matches_count": 130,
+          "first_shared_match": "2012-09-20",
+          "last_shared_match": "2016-05-14",
+          "evidence_id": "pair-93720-126540-club-1041"
+        },
+        {
+          "player_id": 125781,
+          "player_name": "Antoine Griezmann",
+          "club_id": 131,
+          "club_name": "FC Barcelona",
+          "shared_matches_count": 32,
+          "first_shared_match": "2019-10-19",
+          "last_shared_match": "2021-05-22",
+          "evidence_id": "pair-125781-126540-club-131"
+        },
+        {
+          "player_id": 461496,
+          "player_name": "Morten Hjulmand",
+          "club_id": 1005,
+          "club_name": "US Lecce",
+          "shared_matches_count": 22,
+          "first_shared_match": "2022-10-09",
+          "last_shared_match": "2023-06-04",
+          "evidence_id": "pair-126540-461496-club-1005"
+        },
+        {
+          "player_id": 923831,
+          "player_name": "Leny Yoro",
+          "club_id": 1082,
+          "club_name": "LOSC Lille",
+          "shared_matches_count": 7,
+          "first_shared_match": "2023-08-31",
+          "last_shared_match": "2023-11-26",
+          "evidence_id": "pair-126540-923831-club-1082"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 70000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          126540
+        ]
+      }
+    },
+    {
+      "id": "tm-447661-725a145042e1bba0",
+      "answer_player_id": 447661,
+      "answer_name": "Douglas Luiz",
+      "clues": [
+        {
+          "player_id": 75287,
+          "player_name": "Seydou Doumbia",
+          "club_id": 12321,
+          "club_name": "Girona FC",
+          "shared_matches_count": 15,
+          "first_shared_match": "2018-09-23",
+          "last_shared_match": "2019-04-23",
+          "evidence_id": "pair-75287-447661-club-12321"
+        },
+        {
+          "player_id": 80444,
+          "player_name": "Philippe Coutinho",
+          "club_id": 405,
+          "club_name": "Aston Villa",
+          "shared_matches_count": 41,
+          "first_shared_match": "2022-01-15",
+          "last_shared_match": "2023-08-20",
+          "evidence_id": "pair-80444-447661-club-405"
+        },
+        {
+          "player_id": 357498,
+          "player_name": "Dušan Vlahović",
+          "club_id": 506,
+          "club_name": "Juventus FC",
+          "shared_matches_count": 23,
+          "first_shared_match": "2024-08-19",
+          "last_shared_match": "2025-06-19",
+          "evidence_id": "pair-357498-447661-club-506"
+        },
+        {
+          "player_id": 429014,
+          "player_name": "Morgan Gibbs-White",
+          "club_id": 703,
+          "club_name": "Nottingham Forest",
+          "shared_matches_count": 14,
+          "first_shared_match": "2025-09-17",
+          "last_shared_match": "2026-01-22",
+          "evidence_id": "pair-429014-447661-club-703"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 70000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          447661
+        ]
+      }
+    },
+    {
+      "id": "tm-362842-b06a0f416055c576",
+      "answer_player_id": 362842,
+      "answer_name": "Arthur Melo",
+      "clues": [
+        {
+          "player_id": 8198,
+          "player_name": "Cristiano Ronaldo",
+          "club_id": 506,
+          "club_name": "Juventus FC",
+          "shared_matches_count": 25,
+          "first_shared_match": "2020-09-27",
+          "last_shared_match": "2021-05-12",
+          "evidence_id": "pair-8198-362842-club-506"
+        },
+        {
+          "player_id": 28003,
+          "player_name": "Lionel Messi",
+          "club_id": 131,
+          "club_name": "FC Barcelona",
+          "shared_matches_count": 60,
+          "first_shared_match": "2018-08-12",
+          "last_shared_match": "2020-06-27",
+          "evidence_id": "pair-28003-362842-club-131"
+        },
+        {
+          "player_id": 378293,
+          "player_name": "Yangel Herrera",
+          "club_id": 12321,
+          "club_name": "Girona FC",
+          "shared_matches_count": 13,
+          "first_shared_match": "2025-02-14",
+          "last_shared_match": "2025-05-25",
+          "evidence_id": "pair-362842-378293-club-12321"
+        },
+        {
+          "player_id": 413507,
+          "player_name": "Nikola Milenković",
+          "club_id": 430,
+          "club_name": "ACF Fiorentina",
+          "shared_matches_count": 36,
+          "first_shared_match": "2023-08-19",
+          "last_shared_match": "2024-05-23",
+          "evidence_id": "pair-362842-413507-club-430"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 70000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          362842
+        ]
+      }
+    },
+    {
+      "id": "tm-128223-a5b965eb54f67207",
+      "answer_player_id": 128223,
+      "answer_name": "Álvaro Morata",
+      "clues": [
+        {
+          "player_id": 50202,
+          "player_name": "Eden Hazard",
+          "club_id": 631,
+          "club_name": "Chelsea FC",
+          "shared_matches_count": 55,
+          "first_shared_match": "2017-09-09",
+          "last_shared_match": "2019-01-05",
+          "evidence_id": "pair-50202-128223-club-631"
+        },
+        {
+          "player_id": 122153,
+          "player_name": "Paul Pogba",
+          "club_id": 506,
+          "club_name": "Juventus FC",
+          "shared_matches_count": 77,
+          "first_shared_match": "2014-09-13",
+          "last_shared_match": "2016-05-21",
+          "evidence_id": "pair-122153-128223-club-506"
+        },
+        {
+          "player_id": 125781,
+          "player_name": "Antoine Griezmann",
+          "club_id": 13,
+          "club_name": "Atlético de Madrid",
+          "shared_matches_count": 103,
+          "first_shared_match": "2019-02-03",
+          "last_shared_match": "2024-05-25",
+          "evidence_id": "pair-125781-128223-club-13"
+        },
+        {
+          "player_id": 331726,
+          "player_name": "Tammy Abraham",
+          "club_id": 5,
+          "club_name": "AC Milan",
+          "shared_matches_count": 20,
+          "first_shared_match": "2024-09-14",
+          "last_shared_match": "2025-01-29",
+          "evidence_id": "pair-128223-331726-club-5"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 65000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          128223
+        ]
+      }
+    },
+    {
+      "id": "tm-45320-ff213a124b6098b4",
+      "answer_player_id": 45320,
+      "answer_name": "Ángel Di María",
+      "clues": [
+        {
+          "player_id": 27992,
+          "player_name": "Luka Modrić",
+          "club_id": 418,
+          "club_name": "Real Madrid",
+          "shared_matches_count": 90,
+          "first_shared_match": "2012-08-29",
+          "last_shared_match": "2014-08-19",
+          "evidence_id": "pair-27992-45320-club-418"
+        },
+        {
+          "player_id": 79960,
+          "player_name": "Alex Sandro",
+          "club_id": 506,
+          "club_name": "Juventus FC",
+          "shared_matches_count": 26,
+          "first_shared_match": "2022-08-15",
+          "last_shared_match": "2023-05-22",
+          "evidence_id": "pair-45320-79960-club-506"
+        },
+        {
+          "player_id": 342229,
+          "player_name": "Kylian Mbappé",
+          "club_id": 583,
+          "club_name": "Paris Saint-Germain",
+          "shared_matches_count": 143,
+          "first_shared_match": "2017-09-27",
+          "last_shared_match": "2022-05-21",
+          "evidence_id": "pair-45320-342229-club-583"
+        },
+        {
+          "player_id": 670681,
+          "player_name": "João Neves",
+          "club_id": 294,
+          "club_name": "SL Benfica",
+          "shared_matches_count": 42,
+          "first_shared_match": "2023-08-09",
+          "last_shared_match": "2024-05-12",
+          "evidence_id": "pair-45320-670681-club-294"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 65000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          45320
+        ]
+      }
+    },
+    {
+      "id": "tm-102017-018f0b532e632fe3",
+      "answer_player_id": 102017,
+      "answer_name": "Jorginho",
+      "clues": [
+        {
+          "player_id": 50202,
+          "player_name": "Eden Hazard",
+          "club_id": 631,
+          "club_name": "Chelsea FC",
+          "shared_matches_count": 44,
+          "first_shared_match": "2018-08-11",
+          "last_shared_match": "2019-05-29",
+          "evidence_id": "pair-50202-102017-club-631"
+        },
+        {
+          "player_id": 81455,
+          "player_name": "Juan Iturbe",
+          "club_id": 276,
+          "club_name": "Hellas Verona",
+          "shared_matches_count": 14,
+          "first_shared_match": "2013-09-22",
+          "last_shared_match": "2014-01-12",
+          "evidence_id": "pair-81455-102017-club-276"
+        },
+        {
+          "player_id": 93128,
+          "player_name": "Kalidou Koulibaly",
+          "club_id": 6195,
+          "club_name": "SSC Napoli",
+          "shared_matches_count": 111,
+          "first_shared_match": "2014-08-19",
+          "last_shared_match": "2018-05-20",
+          "evidence_id": "pair-93128-102017-club-6195"
+        },
+        {
+          "player_id": 433177,
+          "player_name": "Bukayo Saka",
+          "club_id": 11,
+          "club_name": "Arsenal FC",
+          "shared_matches_count": 61,
+          "first_shared_match": "2023-02-04",
+          "last_shared_match": "2025-05-18",
+          "evidence_id": "pair-102017-433177-club-11"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 65000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          102017
+        ]
+      }
+    },
+    {
+      "id": "tm-182877-d59e65da156bb635",
+      "answer_player_id": 182877,
+      "answer_name": "Anthony Martial",
+      "clues": [
+        {
+          "player_id": 32467,
+          "player_name": "Ivan Rakitic",
+          "club_id": 368,
+          "club_name": "Sevilla FC",
+          "shared_matches_count": 11,
+          "first_shared_match": "2022-02-05",
+          "last_shared_match": "2022-05-11",
+          "evidence_id": "pair-32467-182877-club-368"
+        },
+        {
+          "player_id": 96341,
+          "player_name": "Romelu Lukaku",
+          "club_id": 985,
+          "club_name": "Manchester United",
+          "shared_matches_count": 71,
+          "first_shared_match": "2017-08-13",
+          "last_shared_match": "2019-04-24",
+          "evidence_id": "pair-96341-182877-club-985"
+        },
+        {
+          "player_id": 222209,
+          "player_name": "Thomas Strakosha",
+          "club_id": 2441,
+          "club_name": "Athlitiki Enosi Konstantinoupoleos",
+          "shared_matches_count": 16,
+          "first_shared_match": "2024-10-20",
+          "last_shared_match": "2025-07-24",
+          "evidence_id": "pair-182877-222209-club-2441"
+        },
+        {
+          "player_id": 241641,
+          "player_name": "Bernardo Silva",
+          "club_id": 162,
+          "club_name": "AS Monaco",
+          "shared_matches_count": 41,
+          "first_shared_match": "2014-09-21",
+          "last_shared_match": "2015-08-30",
+          "evidence_id": "pair-182877-241641-club-162"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 65000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          182877
+        ]
+      }
+    },
+    {
+      "id": "tm-204069-329859f47f9cfcf6",
+      "answer_player_id": 204069,
+      "answer_name": "Milan Škriniar",
+      "clues": [
+        {
+          "player_id": 225083,
+          "player_name": "N'Golo Kanté",
+          "club_id": 36,
+          "club_name": "Fenerbahce",
+          "shared_matches_count": 6,
+          "first_shared_match": "2026-02-14",
+          "last_shared_match": "2026-04-26",
+          "evidence_id": "pair-204069-225083-club-36"
+        },
+        {
+          "player_id": 242086,
+          "player_name": "Patrik Schick",
+          "club_id": 1038,
+          "club_name": "UC Sampdoria",
+          "shared_matches_count": 30,
+          "first_shared_match": "2016-09-16",
+          "last_shared_match": "2017-05-28",
+          "evidence_id": "pair-204069-242086-club-1038"
+        },
+        {
+          "player_id": 342229,
+          "player_name": "Kylian Mbappé",
+          "club_id": 583,
+          "club_name": "Paris Saint-Germain",
+          "shared_matches_count": 27,
+          "first_shared_match": "2023-08-19",
+          "last_shared_match": "2024-05-12",
+          "evidence_id": "pair-204069-342229-club-583"
+        },
+        {
+          "player_id": 398073,
+          "player_name": "Achraf Hakimi",
+          "club_id": 46,
+          "club_name": "Inter Milan",
+          "shared_matches_count": 37,
+          "first_shared_match": "2020-09-30",
+          "last_shared_match": "2021-05-15",
+          "evidence_id": "pair-204069-398073-club-46"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 65000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          204069
+        ]
+      }
+    },
+    {
+      "id": "tm-450936-95bac7f718f5a52e",
+      "answer_player_id": 450936,
+      "answer_name": "Tanguy Ndombélé",
+      "clues": [
+        {
+          "player_id": 56416,
+          "player_name": "Dries Mertens",
+          "club_id": 141,
+          "club_name": "Galatasaray",
+          "shared_matches_count": 23,
+          "first_shared_match": "2023-09-16",
+          "last_shared_match": "2024-04-15",
+          "evidence_id": "pair-56416-450936-club-141"
+        },
+        {
+          "player_id": 132098,
+          "player_name": "Harry Kane",
+          "club_id": 148,
+          "club_name": "Tottenham Hotspur",
+          "shared_matches_count": 69,
+          "first_shared_match": "2019-08-10",
+          "last_shared_match": "2022-01-09",
+          "evidence_id": "pair-132098-450936-club-148"
+        },
+        {
+          "player_id": 502670,
+          "player_name": "Khvicha Kvaratskhelia",
+          "club_id": 6195,
+          "club_name": "SSC Napoli",
+          "shared_matches_count": 34,
+          "first_shared_match": "2022-08-28",
+          "last_shared_match": "2023-05-04",
+          "evidence_id": "pair-450936-502670-club-6195"
+        },
+        {
+          "player_id": 618472,
+          "player_name": "Castello Lukeba",
+          "club_id": 1041,
+          "club_name": "Olympique Lyon",
+          "shared_matches_count": 14,
+          "first_shared_match": "2022-02-05",
+          "last_shared_match": "2022-05-21",
+          "evidence_id": "pair-450936-618472-club-1041"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 65000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          450936
+        ]
+      }
+    },
+    {
+      "id": "tm-48280-38f85dfa1ad8bd7a",
+      "answer_player_id": 48280,
+      "answer_name": "Edinson Cavani",
+      "clues": [
+        {
+          "player_id": 8198,
+          "player_name": "Cristiano Ronaldo",
+          "club_id": 985,
+          "club_name": "Manchester United",
+          "shared_matches_count": 16,
+          "first_shared_match": "2021-09-25",
+          "last_shared_match": "2022-05-07",
+          "evidence_id": "pair-8198-48280-club-985"
+        },
+        {
+          "player_id": 133964,
+          "player_name": "Lorenzo Insigne",
+          "club_id": 6195,
+          "club_name": "SSC Napoli",
+          "shared_matches_count": 38,
+          "first_shared_match": "2012-08-26",
+          "last_shared_match": "2013-05-12",
+          "evidence_id": "pair-48280-133964-club-6195"
+        },
+        {
+          "player_id": 342229,
+          "player_name": "Kylian Mbappé",
+          "club_id": 583,
+          "club_name": "Paris Saint-Germain",
+          "shared_matches_count": 69,
+          "first_shared_match": "2017-09-08",
+          "last_shared_match": "2020-03-11",
+          "evidence_id": "pair-48280-342229-club-583"
+        },
+        {
+          "player_id": 346289,
+          "player_name": "Mouctar Diakhaby",
+          "club_id": 1049,
+          "club_name": "Valencia CF",
+          "shared_matches_count": 19,
+          "first_shared_match": "2022-09-17",
+          "last_shared_match": "2023-05-28",
+          "evidence_id": "pair-48280-346289-club-1049"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 60000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          48280
+        ]
+      }
+    },
+    {
+      "id": "tm-182904-58a9286bf55aefd4",
+      "answer_player_id": 182904,
+      "answer_name": "Clément Lenglet",
+      "clues": [
+        {
+          "player_id": 80444,
+          "player_name": "Philippe Coutinho",
+          "club_id": 131,
+          "club_name": "FC Barcelona",
+          "shared_matches_count": 60,
+          "first_shared_match": "2018-08-12",
+          "last_shared_match": "2021-12-08",
+          "evidence_id": "pair-80444-182904-club-131"
+        },
+        {
+          "player_id": 132098,
+          "player_name": "Harry Kane",
+          "club_id": 148,
+          "club_name": "Tottenham Hotspur",
+          "shared_matches_count": 33,
+          "first_shared_match": "2022-08-06",
+          "last_shared_match": "2023-05-28",
+          "evidence_id": "pair-132098-182904-club-148"
+        },
+        {
+          "player_id": 282411,
+          "player_name": "Marcos Llorente",
+          "club_id": 13,
+          "club_name": "Atlético de Madrid",
+          "shared_matches_count": 47,
+          "first_shared_match": "2024-11-23",
+          "last_shared_match": "2026-05-24",
+          "evidence_id": "pair-182904-282411-club-13"
+        },
+        {
+          "player_id": 395516,
+          "player_name": "Moussa Diaby",
+          "club_id": 405,
+          "club_name": "Aston Villa",
+          "shared_matches_count": 17,
+          "first_shared_match": "2023-12-22",
+          "last_shared_match": "2024-05-19",
+          "evidence_id": "pair-182904-395516-club-405"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 60000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          182904
+        ]
+      }
+    },
+    {
+      "id": "tm-257455-6b8d25b731826853",
+      "answer_player_id": 257455,
+      "answer_name": "João Palhinha",
+      "clues": [
+        {
+          "player_id": 206040,
+          "player_name": "Raúl Jiménez",
+          "club_id": 931,
+          "club_name": "Fulham FC",
+          "shared_matches_count": 25,
+          "first_shared_match": "2023-08-19",
+          "last_shared_match": "2024-05-19",
+          "evidence_id": "pair-206040-257455-club-931"
+        },
+        {
+          "player_id": 476701,
+          "player_name": "Manuel Ugarte",
+          "club_id": 336,
+          "club_name": "Sporting CP",
+          "shared_matches_count": 23,
+          "first_shared_match": "2021-08-14",
+          "last_shared_match": "2022-05-14",
+          "evidence_id": "pair-257455-476701-club-336"
+        },
+        {
+          "player_id": 566723,
+          "player_name": "Michael Olise",
+          "club_id": 27,
+          "club_name": "Bayern Munich",
+          "shared_matches_count": 24,
+          "first_shared_match": "2024-08-16",
+          "last_shared_match": "2025-06-24",
+          "evidence_id": "pair-257455-566723-club-27"
+        },
+        {
+          "player_id": 566931,
+          "player_name": "Xavi Simons",
+          "club_id": 148,
+          "club_name": "Tottenham Hotspur",
+          "shared_matches_count": 34,
+          "first_shared_match": "2025-09-13",
+          "last_shared_match": "2026-04-25",
+          "evidence_id": "pair-257455-566931-club-148"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 60000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          257455
+        ]
+      }
+    },
+    {
+      "id": "tm-339808-346deb0a18e9cdfe",
+      "answer_player_id": 339808,
+      "answer_name": "Theo Hernández",
+      "clues": [
+        {
+          "player_id": 164770,
+          "player_name": "Raphaël Varane",
+          "club_id": 418,
+          "club_name": "Real Madrid",
+          "shared_matches_count": 10,
+          "first_shared_match": "2017-08-16",
+          "last_shared_match": "2018-03-31",
+          "evidence_id": "pair-164770-339808-club-418"
+        },
+        {
+          "player_id": 282411,
+          "player_name": "Marcos Llorente",
+          "club_id": 1108,
+          "club_name": "Deportivo Alavés",
+          "shared_matches_count": 33,
+          "first_shared_match": "2016-08-28",
+          "last_shared_match": "2017-05-27",
+          "evidence_id": "pair-282411-339808-club-1108"
+        },
+        {
+          "player_id": 351478,
+          "player_name": "Mikel Oyarzabal",
+          "club_id": 681,
+          "club_name": "Real Sociedad",
+          "shared_matches_count": 28,
+          "first_shared_match": "2018-08-18",
+          "last_shared_match": "2019-04-25",
+          "evidence_id": "pair-339808-351478-club-681"
+        },
+        {
+          "player_id": 462250,
+          "player_name": "João Félix",
+          "club_id": 5,
+          "club_name": "AC Milan",
+          "shared_matches_count": 19,
+          "first_shared_match": "2025-02-05",
+          "last_shared_match": "2025-05-14",
+          "evidence_id": "pair-339808-462250-club-5"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 60000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          339808
+        ]
+      }
+    },
+    {
+      "id": "tm-340950-98cbc94be76090fd",
+      "answer_player_id": 340950,
+      "answer_name": "Diogo Jota",
+      "clues": [
+        {
+          "player_id": 148455,
+          "player_name": "Mohamed Salah",
+          "club_id": 31,
+          "club_name": "Liverpool FC",
+          "shared_matches_count": 153,
+          "first_shared_match": "2020-09-28",
+          "last_shared_match": "2025-05-25",
+          "evidence_id": "pair-148455-340950-club-31"
+        },
+        {
+          "player_id": 178614,
+          "player_name": "Jean Michaël Seri",
+          "club_id": 2995,
+          "club_name": "FC Paços de Ferreira",
+          "shared_matches_count": 10,
+          "first_shared_match": "2015-02-20",
+          "last_shared_match": "2015-05-23",
+          "evidence_id": "pair-178614-340950-club-2995"
+        },
+        {
+          "player_id": 231289,
+          "player_name": "Otávio",
+          "club_id": 720,
+          "club_name": "FC Porto",
+          "shared_matches_count": 22,
+          "first_shared_match": "2016-09-10",
+          "last_shared_match": "2017-05-14",
+          "evidence_id": "pair-231289-340950-club-720"
+        },
+        {
+          "player_id": 429014,
+          "player_name": "Morgan Gibbs-White",
+          "club_id": 543,
+          "club_name": "Wolverhampton Wanderers",
+          "shared_matches_count": 32,
+          "first_shared_match": "2018-08-11",
+          "last_shared_match": "2020-07-04",
+          "evidence_id": "pair-340950-429014-club-543"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 60000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          340950
+        ]
+      }
+    },
+    {
+      "id": "tm-39152-39ff56a228130ea5",
+      "answer_player_id": 39152,
+      "answer_name": "Radamel Falcao",
+      "clues": [
+        {
+          "player_id": 21725,
+          "player_name": "Filipe Luís",
+          "club_id": 13,
+          "club_name": "Atlético de Madrid",
+          "shared_matches_count": 34,
+          "first_shared_match": "2012-08-27",
+          "last_shared_match": "2013-05-26",
+          "evidence_id": "pair-21725-39152-club-13"
+        },
+        {
+          "player_id": 50202,
+          "player_name": "Eden Hazard",
+          "club_id": 631,
+          "club_name": "Chelsea FC",
+          "shared_matches_count": 10,
+          "first_shared_match": "2015-08-02",
+          "last_shared_match": "2015-10-31",
+          "evidence_id": "pair-39152-50202-club-631"
+        },
+        {
+          "player_id": 341264,
+          "player_name": "Fran García",
+          "club_id": 367,
+          "club_name": "Rayo Vallecano",
+          "shared_matches_count": 51,
+          "first_shared_match": "2021-09-18",
+          "last_shared_match": "2023-06-04",
+          "evidence_id": "pair-39152-341264-club-367"
+        },
+        {
+          "player_id": 342229,
+          "player_name": "Kylian Mbappé",
+          "club_id": 162,
+          "club_name": "AS Monaco",
+          "shared_matches_count": 32,
+          "first_shared_match": "2016-10-21",
+          "last_shared_match": "2017-08-04",
+          "evidence_id": "pair-39152-342229-club-162"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 60000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          39152
+        ]
+      }
+    },
+    {
+      "id": "tm-406040-5ca19d146ffe351f",
+      "answer_player_id": 406040,
+      "answer_name": "Ademola Lookman",
+      "clues": [
+        {
+          "player_id": 91970,
+          "player_name": "Juan Cuadrado",
+          "club_id": 800,
+          "club_name": "Atalanta BC",
+          "shared_matches_count": 25,
+          "first_shared_match": "2024-09-19",
+          "last_shared_match": "2025-05-25",
+          "evidence_id": "pair-91970-406040-club-800"
+        },
+        {
+          "player_id": 125781,
+          "player_name": "Antoine Griezmann",
+          "club_id": 13,
+          "club_name": "Atlético de Madrid",
+          "shared_matches_count": 22,
+          "first_shared_match": "2026-02-05",
+          "last_shared_match": "2026-05-24",
+          "evidence_id": "pair-125781-406040-club-13"
+        },
+        {
+          "player_id": 302215,
+          "player_name": "Naby Keïta",
+          "club_id": 23826,
+          "club_name": "RB Leipzig",
+          "shared_matches_count": 9,
+          "first_shared_match": "2018-02-03",
+          "last_shared_match": "2018-05-12",
+          "evidence_id": "pair-302215-406040-club-23826"
+        },
+        {
+          "player_id": 378710,
+          "player_name": "Richarlison",
+          "club_id": 29,
+          "club_name": "Everton FC",
+          "shared_matches_count": 20,
+          "first_shared_match": "2018-10-21",
+          "last_shared_match": "2019-05-03",
+          "evidence_id": "pair-378710-406040-club-29"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 60000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          406040
+        ]
+      }
+    },
+    {
+      "id": "tm-368887-8fe38222cffd7912",
+      "answer_player_id": 368887,
+      "answer_name": "Loïs Openda",
+      "clues": [
+        {
+          "player_id": 170527,
+          "player_name": "Timo Werner",
+          "club_id": 23826,
+          "club_name": "RB Leipzig",
+          "shared_matches_count": 14,
+          "first_shared_match": "2023-08-12",
+          "last_shared_match": "2023-12-13",
+          "evidence_id": "pair-170527-368887-club-23826"
+        },
+        {
+          "player_id": 216443,
+          "player_name": "Riechedly Bazoer",
+          "club_id": 499,
+          "club_name": "Vitesse Arnhem",
+          "shared_matches_count": 62,
+          "first_shared_match": "2020-09-13",
+          "last_shared_match": "2022-05-15",
+          "evidence_id": "pair-216443-368887-club-499"
+        },
+        {
+          "player_id": 263236,
+          "player_name": "Kevin Danso",
+          "club_id": 826,
+          "club_name": "RC Lens",
+          "shared_matches_count": 37,
+          "first_shared_match": "2022-08-07",
+          "last_shared_match": "2023-06-03",
+          "evidence_id": "pair-263236-368887-club-826"
+        },
+        {
+          "player_id": 357498,
+          "player_name": "Dušan Vlahović",
+          "club_id": 506,
+          "club_name": "Juventus FC",
+          "shared_matches_count": 12,
+          "first_shared_match": "2025-09-13",
+          "last_shared_match": "2025-11-29",
+          "evidence_id": "pair-357498-368887-club-506"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 60000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          368887
+        ]
+      }
+    },
+    {
+      "id": "tm-192279-4a4c44569dbac6f2",
+      "answer_player_id": 192279,
+      "answer_name": "Kepa Arrizabalaga",
+      "clues": [
+        {
+          "player_id": 134425,
+          "player_name": "Raheem Sterling",
+          "club_id": 631,
+          "club_name": "Chelsea FC",
+          "shared_matches_count": 28,
+          "first_shared_match": "2022-09-06",
+          "last_shared_match": "2023-05-28",
+          "evidence_id": "pair-134425-192279-club-631"
+        },
+        {
+          "player_id": 371998,
+          "player_name": "Vinicius Junior",
+          "club_id": 418,
+          "club_name": "Real Madrid",
+          "shared_matches_count": 13,
+          "first_shared_match": "2023-08-25",
+          "last_shared_match": "2024-05-25",
+          "evidence_id": "pair-192279-371998-club-418"
+        },
+        {
+          "player_id": 655488,
+          "player_name": "Gabriel Martinelli",
+          "club_id": 11,
+          "club_name": "Arsenal FC",
+          "shared_matches_count": 11,
+          "first_shared_match": "2025-09-24",
+          "last_shared_match": "2026-05-24",
+          "evidence_id": "pair-192279-655488-club-11"
+        },
+        {
+          "player_id": 890290,
+          "player_name": "Dean Huijsen",
+          "club_id": 989,
+          "club_name": "AFC Bournemouth",
+          "shared_matches_count": 31,
+          "first_shared_match": "2024-08-31",
+          "last_shared_match": "2025-05-25",
+          "evidence_id": "pair-192279-890290-club-989"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 60000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          192279
+        ]
+      }
+    },
+    {
+      "id": "tm-405398-536f7a987558441e",
+      "answer_player_id": 405398,
+      "answer_name": "Takefusa Kubo",
+      "clues": [
+        {
+          "player_id": 284857,
+          "player_name": "Marc Cucurella",
+          "club_id": 3709,
+          "club_name": "Getafe CF",
+          "shared_matches_count": 17,
+          "first_shared_match": "2021-01-11",
+          "last_shared_match": "2021-05-23",
+          "evidence_id": "pair-284857-405398-club-3709"
+        },
+        {
+          "player_id": 399776,
+          "player_name": "Pau Torres",
+          "club_id": 1050,
+          "club_name": "Villarreal CF",
+          "shared_matches_count": 14,
+          "first_shared_match": "2020-09-13",
+          "last_shared_match": "2020-12-13",
+          "evidence_id": "pair-399776-405398-club-1050"
+        },
+        {
+          "player_id": 423440,
+          "player_name": "Martín Zubimendi",
+          "club_id": 681,
+          "club_name": "Real Sociedad",
+          "shared_matches_count": 120,
+          "first_shared_match": "2022-08-14",
+          "last_shared_match": "2025-05-24",
+          "evidence_id": "pair-405398-423440-club-681"
+        },
+        {
+          "player_id": 459463,
+          "player_name": "Cucho Hernández",
+          "club_id": 237,
+          "club_name": "RCD Mallorca",
+          "shared_matches_count": 22,
+          "first_shared_match": "2019-12-07",
+          "last_shared_match": "2020-07-16",
+          "evidence_id": "pair-405398-459463-club-237"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 60000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          405398
+        ]
+      }
+    },
+    {
+      "id": "tm-257462-fb8483e940599c8b",
+      "answer_player_id": 257462,
+      "answer_name": "Luka Jović",
+      "clues": [
+        {
+          "player_id": 181375,
+          "player_name": "Sébastien Haller",
+          "club_id": 24,
+          "club_name": "Eintracht Frankfurt",
+          "shared_matches_count": 62,
+          "first_shared_match": "2017-08-12",
+          "last_shared_match": "2019-05-18",
+          "evidence_id": "pair-181375-257462-club-24"
+        },
+        {
+          "player_id": 182906,
+          "player_name": "Mike Maignan",
+          "club_id": 5,
+          "club_name": "AC Milan",
+          "shared_matches_count": 41,
+          "first_shared_match": "2023-09-16",
+          "last_shared_match": "2025-05-24",
+          "evidence_id": "pair-182906-257462-club-5"
+        },
+        {
+          "player_id": 371998,
+          "player_name": "Vinicius Junior",
+          "club_id": 418,
+          "club_name": "Real Madrid",
+          "shared_matches_count": 40,
+          "first_shared_match": "2019-08-17",
+          "last_shared_match": "2022-05-12",
+          "evidence_id": "pair-257462-371998-club-418"
+        },
+        {
+          "player_id": 413507,
+          "player_name": "Nikola Milenković",
+          "club_id": 430,
+          "club_name": "ACF Fiorentina",
+          "shared_matches_count": 27,
+          "first_shared_match": "2022-08-14",
+          "last_shared_match": "2023-05-27",
+          "evidence_id": "pair-257462-413507-club-430"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 60000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          257462
+        ]
+      }
+    },
+    {
+      "id": "tm-249565-f604323624e3438e",
+      "answer_player_id": 249565,
+      "answer_name": "Youri Tielemans",
+      "clues": [
+        {
+          "player_id": 27471,
+          "player_name": "Diego Capel",
+          "club_id": 58,
+          "club_name": "RSC Anderlecht",
+          "shared_matches_count": 20,
+          "first_shared_match": "2016-08-07",
+          "last_shared_match": "2017-02-23",
+          "evidence_id": "pair-27471-249565-club-58"
+        },
+        {
+          "player_id": 225693,
+          "player_name": "Fabinho",
+          "club_id": 162,
+          "club_name": "AS Monaco",
+          "shared_matches_count": 29,
+          "first_shared_match": "2017-07-29",
+          "last_shared_match": "2018-05-19",
+          "evidence_id": "pair-225693-249565-club-162"
+        },
+        {
+          "player_id": 320141,
+          "player_name": "Çağlar Söyüncü",
+          "club_id": 1003,
+          "club_name": "Leicester City",
+          "shared_matches_count": 106,
+          "first_shared_match": "2019-04-06",
+          "last_shared_match": "2023-05-08",
+          "evidence_id": "pair-249565-320141-club-1003"
+        },
+        {
+          "player_id": 401173,
+          "player_name": "Jadon Sancho",
+          "club_id": 405,
+          "club_name": "Aston Villa",
+          "shared_matches_count": 22,
+          "first_shared_match": "2025-11-06",
+          "last_shared_match": "2026-05-15",
+          "evidence_id": "pair-249565-401173-club-405"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 55000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          249565
+        ]
+      }
+    },
+    {
+      "id": "tm-74842-037e889a45aab604",
+      "answer_player_id": 74842,
+      "answer_name": "Mario Götze",
+      "clues": [
+        {
+          "player_id": 59016,
+          "player_name": "David Alaba",
+          "club_id": 27,
+          "club_name": "Bayern Munich",
+          "shared_matches_count": 85,
+          "first_shared_match": "2013-08-24",
+          "last_shared_match": "2016-05-14",
+          "evidence_id": "pair-59016-74842-club-27"
+        },
+        {
+          "player_id": 408574,
+          "player_name": "Joey Veerman",
+          "club_id": 383,
+          "club_name": "PSV Eindhoven",
+          "shared_matches_count": 17,
+          "first_shared_match": "2022-01-16",
+          "last_shared_match": "2022-05-15",
+          "evidence_id": "pair-74842-408574-club-383"
+        },
+        {
+          "player_id": 418560,
+          "player_name": "Erling Haaland",
+          "club_id": 16,
+          "club_name": "Borussia Dortmund",
+          "shared_matches_count": 5,
+          "first_shared_match": "2020-02-08",
+          "last_shared_match": "2020-05-26",
+          "evidence_id": "pair-74842-418560-club-16"
+        },
+        {
+          "player_id": 709726,
+          "player_name": "Hugo Ekitiké",
+          "club_id": 24,
+          "club_name": "Eintracht Frankfurt",
+          "shared_matches_count": 46,
+          "first_shared_match": "2024-02-03",
+          "last_shared_match": "2025-04-17",
+          "evidence_id": "pair-74842-709726-club-24"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 55000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          74842
+        ]
+      }
+    },
+    {
+      "id": "tm-167850-cda00fc39b604673",
+      "answer_player_id": 167850,
+      "answer_name": "Memphis Depay",
+      "clues": [
+        {
+          "player_id": 59377,
+          "player_name": "David de Gea",
+          "club_id": 985,
+          "club_name": "Manchester United",
+          "shared_matches_count": 40,
+          "first_shared_match": "2015-09-12",
+          "last_shared_match": "2016-10-29",
+          "evidence_id": "pair-59377-167850-club-985"
+        },
+        {
+          "player_id": 125781,
+          "player_name": "Antoine Griezmann",
+          "club_id": 13,
+          "club_name": "Atlético de Madrid",
+          "shared_matches_count": 35,
+          "first_shared_match": "2023-01-21",
+          "last_shared_match": "2024-05-19",
+          "evidence_id": "pair-125781-167850-club-13"
+        },
+        {
+          "player_id": 288230,
+          "player_name": "Ousmane Dembélé",
+          "club_id": 131,
+          "club_name": "FC Barcelona",
+          "shared_matches_count": 25,
+          "first_shared_match": "2021-11-02",
+          "last_shared_match": "2023-01-04",
+          "evidence_id": "pair-167850-288230-club-131"
+        },
+        {
+          "player_id": 450936,
+          "player_name": "Tanguy Ndombélé",
+          "club_id": 1041,
+          "club_name": "Olympique Lyon",
+          "shared_matches_count": 81,
+          "first_shared_match": "2017-09-14",
+          "last_shared_match": "2019-05-24",
+          "evidence_id": "pair-167850-450936-club-1041"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 55000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          167850
+        ]
+      }
+    },
+    {
+      "id": "tm-318077-e72802f319e09ec2",
+      "answer_player_id": 318077,
+      "answer_name": "Lucas Torreira",
+      "clues": [
+        {
+          "player_id": 121483,
+          "player_name": "Jan Oblak",
+          "club_id": 13,
+          "club_name": "Atlético de Madrid",
+          "shared_matches_count": 24,
+          "first_shared_match": "2020-10-17",
+          "last_shared_match": "2021-04-25",
+          "evidence_id": "pair-121483-318077-club-13"
+        },
+        {
+          "player_id": 204069,
+          "player_name": "Milan Škriniar",
+          "club_id": 1038,
+          "club_name": "UC Sampdoria",
+          "shared_matches_count": 32,
+          "first_shared_match": "2016-09-11",
+          "last_shared_match": "2017-05-28",
+          "evidence_id": "pair-204069-318077-club-1038"
+        },
+        {
+          "player_id": 401923,
+          "player_name": "Victor Osimhen",
+          "club_id": 141,
+          "club_name": "Galatasaray",
+          "shared_matches_count": 64,
+          "first_shared_match": "2024-09-14",
+          "last_shared_match": "2026-05-09",
+          "evidence_id": "pair-318077-401923-club-141"
+        },
+        {
+          "player_id": 655488,
+          "player_name": "Gabriel Martinelli",
+          "club_id": 11,
+          "club_name": "Arsenal FC",
+          "shared_matches_count": 18,
+          "first_shared_match": "2019-10-03",
+          "last_shared_match": "2020-03-02",
+          "evidence_id": "pair-318077-655488-club-11"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 55000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          318077
+        ]
+      }
+    },
+    {
+      "id": "tm-145988-57cb87b8d1935db8",
+      "answer_player_id": 145988,
+      "answer_name": "Wilfried Zaha",
+      "clues": [
+        {
+          "player_id": 60889,
+          "player_name": "Gary Medel",
+          "club_id": 603,
+          "club_name": "Cardiff City",
+          "shared_matches_count": 11,
+          "first_shared_match": "2014-02-01",
+          "last_shared_match": "2014-04-27",
+          "evidence_id": "pair-60889-145988-club-603"
+        },
+        {
+          "player_id": 93720,
+          "player_name": "Alexandre Lacazette",
+          "club_id": 1041,
+          "club_name": "Olympique Lyon",
+          "shared_matches_count": 6,
+          "first_shared_match": "2024-09-26",
+          "last_shared_match": "2024-12-07",
+          "evidence_id": "pair-93720-145988-club-1041"
+        },
+        {
+          "player_id": 450936,
+          "player_name": "Tanguy Ndombélé",
+          "club_id": 141,
+          "club_name": "Galatasaray",
+          "shared_matches_count": 21,
+          "first_shared_match": "2023-09-20",
+          "last_shared_match": "2024-04-15",
+          "evidence_id": "pair-145988-450936-club-141"
+        },
+        {
+          "player_id": 566723,
+          "player_name": "Michael Olise",
+          "club_id": 873,
+          "club_name": "Crystal Palace",
+          "shared_matches_count": 52,
+          "first_shared_match": "2021-09-11",
+          "last_shared_match": "2023-05-13",
+          "evidence_id": "pair-145988-566723-club-873"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 55000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          145988
+        ]
+      }
+    },
+    {
+      "id": "tm-128220-2d722468658b27fe",
+      "answer_player_id": 128220,
+      "answer_name": "Luis Alberto",
+      "clues": [
+        {
+          "player_id": 73185,
+          "player_name": "Lucas Pérez",
+          "club_id": 897,
+          "club_name": "Deportivo de La Coruña",
+          "shared_matches_count": 28,
+          "first_shared_match": "2015-08-30",
+          "last_shared_match": "2016-05-14",
+          "evidence_id": "pair-73185-128220-club-897"
+        },
+        {
+          "player_id": 134425,
+          "player_name": "Raheem Sterling",
+          "club_id": 31,
+          "club_name": "Liverpool FC",
+          "shared_matches_count": 10,
+          "first_shared_match": "2013-09-01",
+          "last_shared_match": "2014-01-28",
+          "evidence_id": "pair-128220-134425-club-31"
+        },
+        {
+          "player_id": 142021,
+          "player_name": "Sergi Darder",
+          "club_id": 1084,
+          "club_name": "Málaga CF",
+          "shared_matches_count": 16,
+          "first_shared_match": "2014-08-23",
+          "last_shared_match": "2015-03-15",
+          "evidence_id": "pair-128220-142021-club-1084"
+        },
+        {
+          "player_id": 266302,
+          "player_name": "Sergej Milinković-Savić",
+          "club_id": 398,
+          "club_name": "Società Sportiva Lazio S.p.A.",
+          "shared_matches_count": 235,
+          "first_shared_match": "2016-09-20",
+          "last_shared_match": "2023-06-03",
+          "evidence_id": "pair-128220-266302-club-398"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 55000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          128220
+        ]
+      }
+    },
+    {
+      "id": "tm-284857-e298835fa796b243",
+      "answer_player_id": 284857,
+      "answer_name": "Marc Cucurella",
+      "clues": [
+        {
+          "player_id": 263727,
+          "player_name": "Joan Jordán",
+          "club_id": 1533,
+          "club_name": "SD Eibar",
+          "shared_matches_count": 31,
+          "first_shared_match": "2018-09-25",
+          "last_shared_match": "2019-05-19",
+          "evidence_id": "pair-263727-284857-club-1533"
+        },
+        {
+          "player_id": 401173,
+          "player_name": "Jadon Sancho",
+          "club_id": 631,
+          "club_name": "Chelsea FC",
+          "shared_matches_count": 31,
+          "first_shared_match": "2024-09-14",
+          "last_shared_match": "2025-05-25",
+          "evidence_id": "pair-284857-401173-club-631"
+        },
+        {
+          "player_id": 405398,
+          "player_name": "Takefusa Kubo",
+          "club_id": 3709,
+          "club_name": "Getafe CF",
+          "shared_matches_count": 17,
+          "first_shared_match": "2021-01-11",
+          "last_shared_match": "2021-05-23",
+          "evidence_id": "pair-284857-405398-club-3709"
+        },
+        {
+          "player_id": 534033,
+          "player_name": "Alexis Mac Allister",
+          "club_id": 1237,
+          "club_name": "Brighton & Hove Albion",
+          "shared_matches_count": 31,
+          "first_shared_match": "2021-09-11",
+          "last_shared_match": "2022-05-22",
+          "evidence_id": "pair-284857-534033-club-1237"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 55000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          284857
+        ]
+      }
+    },
+    {
+      "id": "tm-288255-bc56e7ae4de2cba2",
+      "answer_player_id": 288255,
+      "answer_name": "Donny van de Beek",
+      "clues": [
+        {
+          "player_id": 207929,
+          "player_name": "Dele Alli",
+          "club_id": 29,
+          "club_name": "Everton FC",
+          "shared_matches_count": 7,
+          "first_shared_match": "2022-02-08",
+          "last_shared_match": "2022-05-22",
+          "evidence_id": "pair-207929-288255-club-29"
+        },
+        {
+          "player_id": 341278,
+          "player_name": "Iván Martín",
+          "club_id": 12321,
+          "club_name": "Girona FC",
+          "shared_matches_count": 30,
+          "first_shared_match": "2024-08-29",
+          "last_shared_match": "2025-09-23",
+          "evidence_id": "pair-288255-341278-club-12321"
+        },
+        {
+          "player_id": 401173,
+          "player_name": "Jadon Sancho",
+          "club_id": 985,
+          "club_name": "Manchester United",
+          "shared_matches_count": 14,
+          "first_shared_match": "2021-09-11",
+          "last_shared_match": "2022-08-22",
+          "evidence_id": "pair-288255-401173-club-985"
+        },
+        {
+          "player_id": 478573,
+          "player_name": "Ryan Gravenberch",
+          "club_id": 610,
+          "club_name": "Ajax Amsterdam",
+          "shared_matches_count": 12,
+          "first_shared_match": "2019-09-25",
+          "last_shared_match": "2020-03-07",
+          "evidence_id": "pair-288255-478573-club-610"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 55000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          288255
+        ]
+      }
+    },
+    {
+      "id": "tm-543499-1a8c32cd3880452b",
+      "answer_player_id": 543499,
+      "answer_name": "Mohammed Kudus",
+      "clues": [
+        {
+          "player_id": 361914,
+          "player_name": "Nayef Aguerd",
+          "club_id": 379,
+          "club_name": "West Ham United",
+          "shared_matches_count": 25,
+          "first_shared_match": "2023-09-01",
+          "last_shared_match": "2024-04-18",
+          "evidence_id": "pair-361914-543499-club-379"
+        },
+        {
+          "player_id": 478573,
+          "player_name": "Ryan Gravenberch",
+          "club_id": 610,
+          "club_name": "Ajax Amsterdam",
+          "shared_matches_count": 36,
+          "first_shared_match": "2020-10-18",
+          "last_shared_match": "2022-04-30",
+          "evidence_id": "pair-478573-543499-club-610"
+        },
+        {
+          "player_id": 487969,
+          "player_name": "Randal Kolo Muani",
+          "club_id": 148,
+          "club_name": "Tottenham Hotspur",
+          "shared_matches_count": 17,
+          "first_shared_match": "2025-09-16",
+          "last_shared_match": "2026-01-04",
+          "evidence_id": "pair-487969-543499-club-148"
+        },
+        {
+          "player_id": 540941,
+          "player_name": "Mikkel Damsgaard",
+          "club_id": 2778,
+          "club_name": "FC Nordsjaelland",
+          "shared_matches_count": 38,
+          "first_shared_match": "2018-08-05",
+          "last_shared_match": "2020-06-07",
+          "evidence_id": "pair-540941-543499-club-2778"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 55000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          543499
+        ]
+      }
+    },
+    {
+      "id": "tm-392085-0e7a75b04e7d8102",
+      "answer_player_id": 392085,
+      "answer_name": "Nicolò Zaniolo",
+      "clues": [
+        {
+          "player_id": 206050,
+          "player_name": "Paulo Dybala",
+          "club_id": 12,
+          "club_name": "Associazione Sportiva Roma",
+          "shared_matches_count": 10,
+          "first_shared_match": "2022-08-14",
+          "last_shared_match": "2023-01-12",
+          "evidence_id": "pair-206050-392085-club-12"
+        },
+        {
+          "player_id": 318077,
+          "player_name": "Lucas Torreira",
+          "club_id": 141,
+          "club_name": "Galatasaray",
+          "shared_matches_count": 14,
+          "first_shared_match": "2023-03-11",
+          "last_shared_match": "2025-08-30",
+          "evidence_id": "pair-318077-392085-club-141"
+        },
+        {
+          "player_id": 399776,
+          "player_name": "Pau Torres",
+          "club_id": 405,
+          "club_name": "Aston Villa",
+          "shared_matches_count": 19,
+          "first_shared_match": "2023-08-27",
+          "last_shared_match": "2024-05-13",
+          "evidence_id": "pair-392085-399776-club-405"
+        },
+        {
+          "player_id": 432090,
+          "player_name": "Nicolò Fagioli",
+          "club_id": 430,
+          "club_name": "ACF Fiorentina",
+          "shared_matches_count": 9,
+          "first_shared_match": "2025-02-10",
+          "last_shared_match": "2025-05-04",
+          "evidence_id": "pair-392085-432090-club-430"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 55000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          392085
+        ]
+      }
+    },
+    {
+      "id": "tm-111455-0e3cc6b1b1966e0b",
+      "answer_player_id": 111455,
+      "answer_name": "Granit Xhaka",
+      "clues": [
+        {
+          "player_id": 74857,
+          "player_name": "Marc-André ter Stegen",
+          "club_id": 18,
+          "club_name": "Borussia Mönchengladbach",
+          "shared_matches_count": 61,
+          "first_shared_match": "2012-08-18",
+          "last_shared_match": "2014-05-10",
+          "evidence_id": "pair-74857-111455-club-18"
+        },
+        {
+          "player_id": 495666,
+          "player_name": "William Saliba",
+          "club_id": 11,
+          "club_name": "Arsenal FC",
+          "shared_matches_count": 32,
+          "first_shared_match": "2022-08-05",
+          "last_shared_match": "2023-03-16",
+          "evidence_id": "pair-111455-495666-club-11"
+        },
+        {
+          "player_id": 598577,
+          "player_name": "Florian Wirtz",
+          "club_id": 15,
+          "club_name": "Bayer 04 Leverkusen",
+          "shared_matches_count": 92,
+          "first_shared_match": "2023-08-12",
+          "last_shared_match": "2025-05-11",
+          "evidence_id": "pair-111455-598577-club-15"
+        },
+        {
+          "player_id": 658536,
+          "player_name": "Simon Adingra",
+          "club_id": 289,
+          "club_name": "Sunderland AFC",
+          "shared_matches_count": 15,
+          "first_shared_match": "2025-08-16",
+          "last_shared_match": "2026-01-10",
+          "evidence_id": "pair-111455-658536-club-289"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 50000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          111455
+        ]
+      }
+    },
+    {
+      "id": "tm-53622-8a4846379c2abe5f",
+      "answer_player_id": 53622,
+      "answer_name": "İlkay Gündoğan",
+      "clues": [
+        {
+          "player_id": 74842,
+          "player_name": "Mario Götze",
+          "club_id": 16,
+          "club_name": "Borussia Dortmund",
+          "shared_matches_count": 40,
+          "first_shared_match": "2012-08-12",
+          "last_shared_match": "2013-04-30",
+          "evidence_id": "pair-53622-74842-club-16"
+        },
+        {
+          "player_id": 401923,
+          "player_name": "Victor Osimhen",
+          "club_id": 141,
+          "club_name": "Galatasaray",
+          "shared_matches_count": 20,
+          "first_shared_match": "2025-09-26",
+          "last_shared_match": "2026-05-09",
+          "evidence_id": "pair-53622-401923-club-141"
+        },
+        {
+          "player_id": 418560,
+          "player_name": "Erling Haaland",
+          "club_id": 281,
+          "club_name": "Manchester City",
+          "shared_matches_count": 86,
+          "first_shared_match": "2022-07-30",
+          "last_shared_match": "2025-07-01",
+          "evidence_id": "pair-53622-418560-club-281"
+        },
+        {
+          "player_id": 937958,
+          "player_name": "Lamine Yamal",
+          "club_id": 131,
+          "club_name": "FC Barcelona",
+          "shared_matches_count": 48,
+          "first_shared_match": "2023-08-13",
+          "last_shared_match": "2024-05-26",
+          "evidence_id": "pair-53622-937958-club-131"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 50000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          53622
+        ]
+      }
+    },
+    {
+      "id": "tm-181136-47de866636e64d00",
+      "answer_player_id": 181136,
+      "answer_name": "Piotr Zielinski",
+      "clues": [
+        {
+          "player_id": 126422,
+          "player_name": "Allan",
+          "club_id": 410,
+          "club_name": "Udinese Calcio",
+          "shared_matches_count": 19,
+          "first_shared_match": "2012-12-02",
+          "last_shared_match": "2014-04-27",
+          "evidence_id": "pair-126422-181136-club-410"
+        },
+        {
+          "player_id": 162959,
+          "player_name": "Daniele Rugani",
+          "club_id": 749,
+          "club_name": "FC Empoli",
+          "shared_matches_count": 28,
+          "first_shared_match": "2014-09-13",
+          "last_shared_match": "2015-05-24",
+          "evidence_id": "pair-162959-181136-club-749"
+        },
+        {
+          "player_id": 318528,
+          "player_name": "Marcus Thuram",
+          "club_id": 46,
+          "club_name": "Inter Milan",
+          "shared_matches_count": 70,
+          "first_shared_match": "2024-09-15",
+          "last_shared_match": "2026-05-03",
+          "evidence_id": "pair-181136-318528-club-46"
+        },
+        {
+          "player_id": 502670,
+          "player_name": "Khvicha Kvaratskhelia",
+          "club_id": 6195,
+          "club_name": "SSC Napoli",
+          "shared_matches_count": 74,
+          "first_shared_match": "2022-08-15",
+          "last_shared_match": "2024-04-20",
+          "evidence_id": "pair-181136-502670-club-6195"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 50000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          181136
+        ]
+      }
+    },
+    {
+      "id": "tm-105521-9908a85bced7a6aa",
+      "answer_player_id": 105521,
+      "answer_name": "Ciro Immobile",
+      "clues": [
+        {
+          "player_id": 34322,
+          "player_name": "Sokratis Papastathopoulos",
+          "club_id": 16,
+          "club_name": "Borussia Dortmund",
+          "shared_matches_count": 21,
+          "first_shared_match": "2014-08-13",
+          "last_shared_match": "2015-05-16",
+          "evidence_id": "pair-34322-105521-club-16"
+        },
+        {
+          "player_id": 143424,
+          "player_name": "Alex Oxlade-Chamberlain",
+          "club_id": 114,
+          "club_name": "Beşiktaş Jimnastik Kulübü",
+          "shared_matches_count": 14,
+          "first_shared_match": "2024-12-02",
+          "last_shared_match": "2025-05-11",
+          "evidence_id": "pair-105521-143424-club-114"
+        },
+        {
+          "player_id": 266302,
+          "player_name": "Sergej Milinković-Savić",
+          "club_id": 398,
+          "club_name": "Società Sportiva Lazio S.p.A.",
+          "shared_matches_count": 268,
+          "first_shared_match": "2016-08-21",
+          "last_shared_match": "2023-06-03",
+          "evidence_id": "pair-105521-266302-club-398"
+        },
+        {
+          "player_id": 672381,
+          "player_name": "Jonathan Rowe",
+          "club_id": 1025,
+          "club_name": "Bologna Football Club 1909",
+          "shared_matches_count": 7,
+          "first_shared_match": "2025-12-04",
+          "last_shared_match": "2026-01-25",
+          "evidence_id": "pair-105521-672381-club-1025"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 50000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          105521
+        ]
+      }
+    },
+    {
+      "id": "tm-86202-b3f082b29a83693e",
+      "answer_player_id": 86202,
+      "answer_name": "Antonio Rüdiger",
+      "clues": [
+        {
+          "player_id": 50202,
+          "player_name": "Eden Hazard",
+          "club_id": 631,
+          "club_name": "Chelsea FC",
+          "shared_matches_count": 67,
+          "first_shared_match": "2017-09-09",
+          "last_shared_match": "2019-04-28",
+          "evidence_id": "pair-50202-86202-club-631"
+        },
+        {
+          "player_id": 148455,
+          "player_name": "Mohamed Salah",
+          "club_id": 12,
+          "club_name": "Associazione Sportiva Roma",
+          "shared_matches_count": 58,
+          "first_shared_match": "2015-09-12",
+          "last_shared_match": "2017-05-28",
+          "evidence_id": "pair-86202-148455-club-12"
+        },
+        {
+          "player_id": 161011,
+          "player_name": "Filip Kostić",
+          "club_id": 79,
+          "club_name": "VfB Stuttgart",
+          "shared_matches_count": 18,
+          "first_shared_match": "2014-08-16",
+          "last_shared_match": "2015-05-23",
+          "evidence_id": "pair-86202-161011-club-79"
+        },
+        {
+          "player_id": 581678,
+          "player_name": "Jude Bellingham",
+          "club_id": 418,
+          "club_name": "Real Madrid",
+          "shared_matches_count": 103,
+          "first_shared_match": "2023-08-12",
+          "last_shared_match": "2026-05-17",
+          "evidence_id": "pair-86202-581678-club-418"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 50000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          86202
+        ]
+      }
+    },
+    {
+      "id": "tm-95424-ed621bbe8eb6c9f1",
+      "answer_player_id": 95424,
+      "answer_name": "Kyle Walker",
+      "clues": [
+        {
+          "player_id": 39381,
+          "player_name": "Gareth Bale",
+          "club_id": 148,
+          "club_name": "Tottenham Hotspur",
+          "shared_matches_count": 39,
+          "first_shared_match": "2012-08-18",
+          "last_shared_match": "2013-05-19",
+          "evidence_id": "pair-39381-95424-club-148"
+        },
+        {
+          "player_id": 357164,
+          "player_name": "Rafael Leão",
+          "club_id": 5,
+          "club_name": "AC Milan",
+          "shared_matches_count": 15,
+          "first_shared_match": "2025-02-02",
+          "last_shared_match": "2025-05-14",
+          "evidence_id": "pair-95424-357164-club-5"
+        },
+        {
+          "player_id": 418560,
+          "player_name": "Erling Haaland",
+          "club_id": 281,
+          "club_name": "Manchester City",
+          "shared_matches_count": 90,
+          "first_shared_match": "2022-07-30",
+          "last_shared_match": "2025-01-04",
+          "evidence_id": "pair-95424-418560-club-281"
+        },
+        {
+          "player_id": 684210,
+          "player_name": "Jaidon Anthony",
+          "club_id": 1132,
+          "club_name": "Burnley FC",
+          "shared_matches_count": 35,
+          "first_shared_match": "2025-08-16",
+          "last_shared_match": "2026-05-24",
+          "evidence_id": "pair-95424-684210-club-1132"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 50000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          95424
+        ]
+      }
+    },
+    {
+      "id": "tm-52769-f5ff96b761124746",
+      "answer_player_id": 52769,
+      "answer_name": "Willian",
+      "clues": [
+        {
+          "player_id": 4257,
+          "player_name": "Samuel Eto'o",
+          "club_id": 2700,
+          "club_name": "Anzhi Makhachkala ( -2022)",
+          "shared_matches_count": 16,
+          "first_shared_match": "2013-02-14",
+          "last_shared_match": "2013-08-02",
+          "evidence_id": "pair-4257-52769-club-2700"
+        },
+        {
+          "player_id": 55735,
+          "player_name": "Henrikh Mkhitaryan",
+          "club_id": 660,
+          "club_name": "FC Shakhtar Donetsk",
+          "shared_matches_count": 21,
+          "first_shared_match": "2012-08-06",
+          "last_shared_match": "2012-12-05",
+          "evidence_id": "pair-52769-55735-club-660"
+        },
+        {
+          "player_id": 225083,
+          "player_name": "N'Golo Kanté",
+          "club_id": 631,
+          "club_name": "Chelsea FC",
+          "shared_matches_count": 145,
+          "first_shared_match": "2016-08-15",
+          "last_shared_match": "2020-07-04",
+          "evidence_id": "pair-52769-225083-club-631"
+        },
+        {
+          "player_id": 433177,
+          "player_name": "Bukayo Saka",
+          "club_id": 11,
+          "club_name": "Arsenal FC",
+          "shared_matches_count": 29,
+          "first_shared_match": "2020-09-19",
+          "last_shared_match": "2021-05-09",
+          "evidence_id": "pair-52769-433177-club-11"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 50000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          52769
+        ]
+      }
+    },
+    {
+      "id": "tm-182913-27f68ff162a393e5",
+      "answer_player_id": 182913,
+      "answer_name": "Adrien Rabiot",
+      "clues": [
+        {
+          "player_id": 167799,
+          "player_name": "Pierre-Emile Højbjerg",
+          "club_id": 244,
+          "club_name": "Olympique Marseille",
+          "shared_matches_count": 26,
+          "first_shared_match": "2024-09-29",
+          "last_shared_match": "2025-08-15",
+          "evidence_id": "pair-167799-182913-club-244"
+        },
+        {
+          "player_id": 342229,
+          "player_name": "Kylian Mbappé",
+          "club_id": 583,
+          "club_name": "Paris Saint-Germain",
+          "shared_matches_count": 46,
+          "first_shared_match": "2017-09-08",
+          "last_shared_match": "2018-12-11",
+          "evidence_id": "pair-182913-342229-club-583"
+        },
+        {
+          "player_id": 344381,
+          "player_name": "Christopher Nkunku",
+          "club_id": 5,
+          "club_name": "AC Milan",
+          "shared_matches_count": 29,
+          "first_shared_match": "2025-09-14",
+          "last_shared_match": "2026-05-24",
+          "evidence_id": "pair-182913-344381-club-5"
+        },
+        {
+          "player_id": 845654,
+          "player_name": "Kenan Yıldız",
+          "club_id": 506,
+          "club_name": "Juventus FC",
+          "shared_matches_count": 25,
+          "first_shared_match": "2023-08-20",
+          "last_shared_match": "2024-05-20",
+          "evidence_id": "pair-182913-845654-club-506"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 50000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          182913
+        ]
+      }
+    },
+    {
+      "id": "tm-197747-cee501ca4a230125",
+      "answer_player_id": 197747,
+      "answer_name": "Alessio Romagnoli",
+      "clues": [
+        {
+          "player_id": 41982,
+          "player_name": "Radja Nainggolan",
+          "club_id": 12,
+          "club_name": "Associazione Sportiva Roma",
+          "shared_matches_count": 10,
+          "first_shared_match": "2014-02-16",
+          "last_shared_match": "2014-04-12",
+          "evidence_id": "pair-41982-197747-club-12"
+        },
+        {
+          "player_id": 119228,
+          "player_name": "Luis Muriel",
+          "club_id": 1038,
+          "club_name": "UC Sampdoria",
+          "shared_matches_count": 15,
+          "first_shared_match": "2015-02-15",
+          "last_shared_match": "2015-05-31",
+          "evidence_id": "pair-119228-197747-club-1038"
+        },
+        {
+          "player_id": 266302,
+          "player_name": "Sergej Milinković-Savić",
+          "club_id": 398,
+          "club_name": "Società Sportiva Lazio S.p.A.",
+          "shared_matches_count": 39,
+          "first_shared_match": "2022-08-14",
+          "last_shared_match": "2023-06-03",
+          "evidence_id": "pair-197747-266302-club-398"
+        },
+        {
+          "player_id": 397033,
+          "player_name": "Sandro Tonali",
+          "club_id": 5,
+          "club_name": "AC Milan",
+          "shared_matches_count": 47,
+          "first_shared_match": "2020-10-17",
+          "last_shared_match": "2022-05-22",
+          "evidence_id": "pair-197747-397033-club-5"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 50000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          197747
+        ]
+      }
+    },
+    {
+      "id": "tm-49499-d3bc0d94467f408e",
+      "answer_player_id": 49499,
+      "answer_name": "Georginio Wijnaldum",
+      "clues": [
+        {
+          "player_id": 28003,
+          "player_name": "Lionel Messi",
+          "club_id": 583,
+          "club_name": "Paris Saint-Germain",
+          "shared_matches_count": 24,
+          "first_shared_match": "2021-08-29",
+          "last_shared_match": "2022-05-21",
+          "evidence_id": "pair-28003-49499-club-583"
+        },
+        {
+          "player_id": 33952,
+          "player_name": "Papiss Cissé",
+          "club_id": 762,
+          "club_name": "Newcastle United",
+          "shared_matches_count": 21,
+          "first_shared_match": "2015-08-09",
+          "last_shared_match": "2016-05-07",
+          "evidence_id": "pair-33952-49499-club-762"
+        },
+        {
+          "player_id": 80444,
+          "player_name": "Philippe Coutinho",
+          "club_id": 31,
+          "club_name": "Liverpool FC",
+          "shared_matches_count": 46,
+          "first_shared_match": "2016-08-14",
+          "last_shared_match": "2017-12-30",
+          "evidence_id": "pair-49499-80444-club-31"
+        },
+        {
+          "player_id": 206050,
+          "player_name": "Paulo Dybala",
+          "club_id": 12,
+          "club_name": "Associazione Sportiva Roma",
+          "shared_matches_count": 17,
+          "first_shared_match": "2022-08-14",
+          "last_shared_match": "2023-06-04",
+          "evidence_id": "pair-49499-206050-club-12"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 50000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          49499
+        ]
+      }
+    },
+    {
+      "id": "tm-189441-81c64454177f2b8f",
+      "answer_player_id": 189441,
+      "answer_name": "Lucas Ocampos",
+      "clues": [
+        {
+          "player_id": 32467,
+          "player_name": "Ivan Rakitic",
+          "club_id": 368,
+          "club_name": "Sevilla FC",
+          "shared_matches_count": 134,
+          "first_shared_match": "2020-09-24",
+          "last_shared_match": "2024-01-25",
+          "evidence_id": "pair-32467-189441-club-368"
+        },
+        {
+          "player_id": 241641,
+          "player_name": "Bernardo Silva",
+          "club_id": 162,
+          "club_name": "AS Monaco",
+          "shared_matches_count": 14,
+          "first_shared_match": "2014-08-17",
+          "last_shared_match": "2015-01-24",
+          "evidence_id": "pair-189441-241641-club-162"
+        },
+        {
+          "player_id": 282388,
+          "player_name": "Giovanni Simeone",
+          "club_id": 252,
+          "club_name": "Genoa CFC",
+          "shared_matches_count": 13,
+          "first_shared_match": "2016-09-18",
+          "last_shared_match": "2017-01-22",
+          "evidence_id": "pair-189441-282388-club-252"
+        },
+        {
+          "player_id": 315858,
+          "player_name": "Gianluigi Donnarumma",
+          "club_id": 5,
+          "club_name": "AC Milan",
+          "shared_matches_count": 12,
+          "first_shared_match": "2017-02-05",
+          "last_shared_match": "2017-05-28",
+          "evidence_id": "pair-189441-315858-club-5"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 50000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          189441
+        ]
+      }
+    },
+    {
+      "id": "tm-217111-805f25e4ad0aa34c",
+      "answer_player_id": 217111,
+      "answer_name": "Hakim Ziyech",
+      "clues": [
+        {
+          "player_id": 134425,
+          "player_name": "Raheem Sterling",
+          "club_id": 631,
+          "club_name": "Chelsea FC",
+          "shared_matches_count": 14,
+          "first_shared_match": "2022-08-21",
+          "last_shared_match": "2023-05-13",
+          "evidence_id": "pair-134425-217111-club-631"
+        },
+        {
+          "player_id": 277137,
+          "player_name": "Renato Tapia",
+          "club_id": 317,
+          "club_name": "FC Twente Enschede",
+          "shared_matches_count": 33,
+          "first_shared_match": "2014-11-23",
+          "last_shared_match": "2016-01-24",
+          "evidence_id": "pair-217111-277137-club-317"
+        },
+        {
+          "player_id": 326330,
+          "player_name": "Frenkie de Jong",
+          "club_id": 610,
+          "club_name": "Ajax Amsterdam",
+          "shared_matches_count": 77,
+          "first_shared_match": "2016-09-21",
+          "last_shared_match": "2019-05-15",
+          "evidence_id": "pair-217111-326330-club-610"
+        },
+        {
+          "player_id": 401923,
+          "player_name": "Victor Osimhen",
+          "club_id": 141,
+          "club_name": "Galatasaray",
+          "shared_matches_count": 6,
+          "first_shared_match": "2024-10-19",
+          "last_shared_match": "2024-12-01",
+          "evidence_id": "pair-217111-401923-club-141"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 50000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          217111
+        ]
+      }
+    },
+    {
+      "id": "tm-184892-1280ed872b0d1c82",
+      "answer_player_id": 184892,
+      "answer_name": "Florian Thauvin",
+      "clues": [
+        {
+          "player_id": 40433,
+          "player_name": "Alexis Sánchez",
+          "club_id": 410,
+          "club_name": "Udinese Calcio",
+          "shared_matches_count": 8,
+          "first_shared_match": "2024-12-29",
+          "last_shared_match": "2025-02-21",
+          "evidence_id": "pair-40433-184892-club-410"
+        },
+        {
+          "player_id": 49499,
+          "player_name": "Georginio Wijnaldum",
+          "club_id": 762,
+          "club_name": "Newcastle United",
+          "shared_matches_count": 14,
+          "first_shared_match": "2015-08-22",
+          "last_shared_match": "2016-01-09",
+          "evidence_id": "pair-49499-184892-club-762"
+        },
+        {
+          "player_id": 179184,
+          "player_name": "Michy Batshuayi",
+          "club_id": 244,
+          "club_name": "Olympique Marseille",
+          "shared_matches_count": 41,
+          "first_shared_match": "2014-08-09",
+          "last_shared_match": "2016-05-07",
+          "evidence_id": "pair-179184-184892-club-244"
+        },
+        {
+          "player_id": 272642,
+          "player_name": "Allan Saint-Maximin",
+          "club_id": 826,
+          "club_name": "RC Lens",
+          "shared_matches_count": 10,
+          "first_shared_match": "2026-02-07",
+          "last_shared_match": "2026-05-13",
+          "evidence_id": "pair-184892-272642-club-826"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 50000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          184892
+        ]
+      }
+    },
+    {
+      "id": "tm-111961-0b6d96d983eab2cb",
+      "answer_player_id": 111961,
+      "answer_name": "Suso",
+      "clues": [
+        {
+          "player_id": 39153,
+          "player_name": "Gonzalo Higuaín",
+          "club_id": 5,
+          "club_name": "AC Milan",
+          "shared_matches_count": 17,
+          "first_shared_match": "2018-08-25",
+          "last_shared_match": "2018-12-29",
+          "evidence_id": "pair-39153-111961-club-5"
+        },
+        {
+          "player_id": 110923,
+          "player_name": "Mattia Perin",
+          "club_id": 252,
+          "club_name": "Genoa CFC",
+          "shared_matches_count": 14,
+          "first_shared_match": "2016-01-05",
+          "last_shared_match": "2016-04-09",
+          "evidence_id": "pair-110923-111961-club-252"
+        },
+        {
+          "player_id": 134425,
+          "player_name": "Raheem Sterling",
+          "club_id": 31,
+          "club_name": "Liverpool FC",
+          "shared_matches_count": 15,
+          "first_shared_match": "2012-09-20",
+          "last_shared_match": "2013-01-02",
+          "evidence_id": "pair-111961-134425-club-31"
+        },
+        {
+          "player_id": 148928,
+          "player_name": "Saúl Ñíguez",
+          "club_id": 368,
+          "club_name": "Sevilla FC",
+          "shared_matches_count": 10,
+          "first_shared_match": "2024-09-24",
+          "last_shared_match": "2025-05-13",
+          "evidence_id": "pair-111961-148928-club-368"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 50000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          111961
+        ]
+      }
+    },
+    {
+      "id": "tm-353366-95911cc09f0d3a20",
+      "answer_player_id": 353366,
+      "answer_name": "Benjamin Pavard",
+      "clues": [
+        {
+          "player_id": 54659,
+          "player_name": "Holger Badstuber",
+          "club_id": 79,
+          "club_name": "VfB Stuttgart",
+          "shared_matches_count": 38,
+          "first_shared_match": "2017-08-19",
+          "last_shared_match": "2019-05-18",
+          "evidence_id": "pair-54659-353366-club-79"
+        },
+        {
+          "player_id": 167799,
+          "player_name": "Pierre-Emile Højbjerg",
+          "club_id": 244,
+          "club_name": "Olympique Marseille",
+          "shared_matches_count": 32,
+          "first_shared_match": "2025-09-12",
+          "last_shared_match": "2026-05-17",
+          "evidence_id": "pair-167799-353366-club-244"
+        },
+        {
+          "player_id": 406625,
+          "player_name": "Lautaro Martínez",
+          "club_id": 46,
+          "club_name": "Inter Milan",
+          "shared_matches_count": 63,
+          "first_shared_match": "2023-09-20",
+          "last_shared_match": "2025-08-25",
+          "evidence_id": "pair-353366-406625-club-46"
+        },
+        {
+          "player_id": 580195,
+          "player_name": "Jamal Musiala",
+          "club_id": 27,
+          "club_name": "Bayern Munich",
+          "shared_matches_count": 100,
+          "first_shared_match": "2020-06-20",
+          "last_shared_match": "2023-08-12",
+          "evidence_id": "pair-353366-580195-club-27"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 50000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          353366
+        ]
+      }
+    },
+    {
+      "id": "tm-338424-66c0d78f542e0736",
+      "answer_player_id": 338424,
+      "answer_name": "Mikel Merino",
+      "clues": [
+        {
+          "player_id": 134425,
+          "player_name": "Raheem Sterling",
+          "club_id": 11,
+          "club_name": "Arsenal FC",
+          "shared_matches_count": 18,
+          "first_shared_match": "2024-10-05",
+          "last_shared_match": "2025-05-25",
+          "evidence_id": "pair-134425-338424-club-11"
+        },
+        {
+          "player_id": 203348,
+          "player_name": "Chancel Mbemba",
+          "club_id": 762,
+          "club_name": "Newcastle United",
+          "shared_matches_count": 8,
+          "first_shared_match": "2017-08-13",
+          "last_shared_match": "2017-12-27",
+          "evidence_id": "pair-203348-338424-club-762"
+        },
+        {
+          "player_id": 288230,
+          "player_name": "Ousmane Dembélé",
+          "club_id": 16,
+          "club_name": "Borussia Dortmund",
+          "shared_matches_count": 8,
+          "first_shared_match": "2016-10-14",
+          "last_shared_match": "2017-04-22",
+          "evidence_id": "pair-288230-338424-club-16"
+        },
+        {
+          "player_id": 423440,
+          "player_name": "Martín Zubimendi",
+          "club_id": 681,
+          "club_name": "Real Sociedad",
+          "shared_matches_count": 156,
+          "first_shared_match": "2019-04-28",
+          "last_shared_match": "2024-04-26",
+          "evidence_id": "pair-338424-423440-club-681"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 50000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          338424
+        ]
+      }
+    },
+    {
+      "id": "tm-329145-80debb2a83415036",
+      "answer_player_id": 329145,
+      "answer_name": "Diego Carlos",
+      "clues": [
+        {
+          "player_id": 32467,
+          "player_name": "Ivan Rakitic",
+          "club_id": 368,
+          "club_name": "Sevilla FC",
+          "shared_matches_count": 84,
+          "first_shared_match": "2020-09-24",
+          "last_shared_match": "2022-05-22",
+          "evidence_id": "pair-32467-329145-club-368"
+        },
+        {
+          "player_id": 487969,
+          "player_name": "Randal Kolo Muani",
+          "club_id": 995,
+          "club_name": "FC Nantes",
+          "shared_matches_count": 5,
+          "first_shared_match": "2018-11-30",
+          "last_shared_match": "2019-04-21",
+          "evidence_id": "pair-329145-487969-club-995"
+        },
+        {
+          "player_id": 503743,
+          "player_name": "Morgan Rogers",
+          "club_id": 405,
+          "club_name": "Aston Villa",
+          "shared_matches_count": 24,
+          "first_shared_match": "2024-02-03",
+          "last_shared_match": "2024-12-30",
+          "evidence_id": "pair-329145-503743-club-405"
+        },
+        {
+          "player_id": 1190411,
+          "player_name": "Jesús Rodríguez",
+          "club_id": 1047,
+          "club_name": "Como 1907",
+          "shared_matches_count": 23,
+          "first_shared_match": "2025-09-21",
+          "last_shared_match": "2026-05-17",
+          "evidence_id": "pair-329145-1190411-club-1047"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 50000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          329145
+        ]
+      }
+    },
+    {
+      "id": "tm-242086-460593ed32136916",
+      "answer_player_id": 242086,
+      "answer_name": "Patrik Schick",
+      "clues": [
+        {
+          "player_id": 105470,
+          "player_name": "Alisson",
+          "club_id": 12,
+          "club_name": "Associazione Sportiva Roma",
+          "shared_matches_count": 24,
+          "first_shared_match": "2017-09-16",
+          "last_shared_match": "2018-05-13",
+          "evidence_id": "pair-105470-242086-club-12"
+        },
+        {
+          "player_id": 215599,
+          "player_name": "Lukas Klostermann",
+          "club_id": 23826,
+          "club_name": "RB Leipzig",
+          "shared_matches_count": 27,
+          "first_shared_match": "2019-10-05",
+          "last_shared_match": "2020-08-18",
+          "evidence_id": "pair-215599-242086-club-23826"
+        },
+        {
+          "player_id": 240306,
+          "player_name": "Bruno Fernandes",
+          "club_id": 1038,
+          "club_name": "UC Sampdoria",
+          "shared_matches_count": 30,
+          "first_shared_match": "2016-09-16",
+          "last_shared_match": "2017-05-28",
+          "evidence_id": "pair-240306-242086-club-1038"
+        },
+        {
+          "player_id": 598577,
+          "player_name": "Florian Wirtz",
+          "club_id": 15,
+          "club_name": "Bayer 04 Leverkusen",
+          "shared_matches_count": 127,
+          "first_shared_match": "2020-09-13",
+          "last_shared_match": "2025-05-17",
+          "evidence_id": "pair-242086-598577-club-15"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 50000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          242086
+        ]
+      }
+    },
+    {
+      "id": "tm-465830-790f9bf7a2f67bee",
+      "answer_player_id": 465830,
+      "answer_name": "Mattéo Guendouzi",
+      "clues": [
+        {
+          "player_id": 127181,
+          "player_name": "Benjamin Lecomte",
+          "club_id": 1158,
+          "club_name": "FC Lorient",
+          "shared_matches_count": 5,
+          "first_shared_match": "2016-10-15",
+          "last_shared_match": "2017-03-05",
+          "evidence_id": "pair-127181-465830-club-1158"
+        },
+        {
+          "player_id": 225083,
+          "player_name": "N'Golo Kanté",
+          "club_id": 36,
+          "club_name": "Fenerbahce",
+          "shared_matches_count": 14,
+          "first_shared_match": "2026-02-09",
+          "last_shared_match": "2026-05-09",
+          "evidence_id": "pair-225083-465830-club-36"
+        },
+        {
+          "player_id": 394327,
+          "player_name": "Boubacar Kamara",
+          "club_id": 244,
+          "club_name": "Olympique Marseille",
+          "shared_matches_count": 39,
+          "first_shared_match": "2021-08-08",
+          "last_shared_match": "2022-05-21",
+          "evidence_id": "pair-394327-465830-club-244"
+        },
+        {
+          "player_id": 433177,
+          "player_name": "Bukayo Saka",
+          "club_id": 11,
+          "club_name": "Arsenal FC",
+          "shared_matches_count": 23,
+          "first_shared_match": "2019-01-01",
+          "last_shared_match": "2020-06-20",
+          "evidence_id": "pair-433177-465830-club-11"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 50000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          465830
+        ]
+      }
+    },
+    {
+      "id": "tm-372246-4629dffcd9d72fa8",
+      "answer_player_id": 372246,
+      "answer_name": "Carlos Soler",
+      "clues": [
+        {
+          "player_id": 68290,
+          "player_name": "Neymar",
+          "club_id": 583,
+          "club_name": "Paris Saint-Germain",
+          "shared_matches_count": 17,
+          "first_shared_match": "2022-09-06",
+          "last_shared_match": "2023-02-19",
+          "evidence_id": "pair-68290-372246-club-583"
+        },
+        {
+          "player_id": 182712,
+          "player_name": "João Cancelo",
+          "club_id": 1049,
+          "club_name": "Valencia CF",
+          "shared_matches_count": 24,
+          "first_shared_match": "2016-12-10",
+          "last_shared_match": "2017-08-18",
+          "evidence_id": "pair-182712-372246-club-1049"
+        },
+        {
+          "player_id": 351478,
+          "player_name": "Mikel Oyarzabal",
+          "club_id": 681,
+          "club_name": "Real Sociedad",
+          "shared_matches_count": 35,
+          "first_shared_match": "2025-09-13",
+          "last_shared_match": "2026-05-23",
+          "evidence_id": "pair-351478-372246-club-681"
+        },
+        {
+          "player_id": 648046,
+          "player_name": "Evan Ferguson",
+          "club_id": 379,
+          "club_name": "West Ham United",
+          "shared_matches_count": 8,
+          "first_shared_match": "2025-02-15",
+          "last_shared_match": "2025-05-04",
+          "evidence_id": "pair-372246-648046-club-379"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 50000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          372246
+        ]
+      }
+    },
+    {
+      "id": "tm-331726-f5d26a9f776ade81",
+      "answer_player_id": 331726,
+      "answer_name": "Tammy Abraham",
+      "clues": [
+        {
+          "player_id": 102017,
+          "player_name": "Jorginho",
+          "club_id": 631,
+          "club_name": "Chelsea FC",
+          "shared_matches_count": 58,
+          "first_shared_match": "2018-08-05",
+          "last_shared_match": "2021-04-24",
+          "evidence_id": "pair-102017-331726-club-631"
+        },
+        {
+          "player_id": 392085,
+          "player_name": "Nicolò Zaniolo",
+          "club_id": 12,
+          "club_name": "Associazione Sportiva Roma",
+          "shared_matches_count": 47,
+          "first_shared_match": "2021-08-22",
+          "last_shared_match": "2023-01-12",
+          "evidence_id": "pair-331726-392085-club-12"
+        },
+        {
+          "player_id": 401173,
+          "player_name": "Jadon Sancho",
+          "club_id": 405,
+          "club_name": "Aston Villa",
+          "shared_matches_count": 14,
+          "first_shared_match": "2026-02-01",
+          "last_shared_match": "2026-05-03",
+          "evidence_id": "pair-331726-401173-club-405"
+        },
+        {
+          "player_id": 460939,
+          "player_name": "Tijjani Reijnders",
+          "club_id": 5,
+          "club_name": "AC Milan",
+          "shared_matches_count": 44,
+          "first_shared_match": "2024-08-31",
+          "last_shared_match": "2025-05-14",
+          "evidence_id": "pair-331726-460939-club-5"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 50000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          331726
+        ]
+      }
+    },
+    {
+      "id": "tm-348795-d0a9720b2fd58bd3",
+      "answer_player_id": 348795,
+      "answer_name": "Giovani Lo Celso",
+      "clues": [
+        {
+          "player_id": 59561,
+          "player_name": "Dani Parejo",
+          "club_id": 1050,
+          "club_name": "Villarreal CF",
+          "shared_matches_count": 44,
+          "first_shared_match": "2022-02-06",
+          "last_shared_match": "2023-06-04",
+          "evidence_id": "pair-59561-348795-club-1050"
+        },
+        {
+          "player_id": 85288,
+          "player_name": "Isco",
+          "club_id": 150,
+          "club_name": "Real Betis Balompié",
+          "shared_matches_count": 23,
+          "first_shared_match": "2024-12-07",
+          "last_shared_match": "2026-05-23",
+          "evidence_id": "pair-85288-348795-club-150"
+        },
+        {
+          "player_id": 91845,
+          "player_name": "Heung-min Son",
+          "club_id": 148,
+          "club_name": "Tottenham Hotspur",
+          "shared_matches_count": 83,
+          "first_shared_match": "2019-08-25",
+          "last_shared_match": "2024-05-14",
+          "evidence_id": "pair-91845-348795-club-148"
+        },
+        {
+          "player_id": 342229,
+          "player_name": "Kylian Mbappé",
+          "club_id": 583,
+          "club_name": "Paris Saint-Germain",
+          "shared_matches_count": 33,
+          "first_shared_match": "2017-09-08",
+          "last_shared_match": "2018-08-18",
+          "evidence_id": "pair-342229-348795-club-583"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 50000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          348795
+        ]
+      }
+    },
+    {
+      "id": "tm-126716-a5d3cd173b406361",
+      "answer_player_id": 126716,
+      "answer_name": "Paco Alcácer",
+      "clues": [
+        {
+          "player_id": 28003,
+          "player_name": "Lionel Messi",
+          "club_id": 131,
+          "club_name": "FC Barcelona",
+          "shared_matches_count": 40,
+          "first_shared_match": "2016-09-10",
+          "last_shared_match": "2018-05-20",
+          "evidence_id": "pair-28003-126716-club-131"
+        },
+        {
+          "player_id": 221025,
+          "player_name": "André Gomes",
+          "club_id": 1049,
+          "club_name": "Valencia CF",
+          "shared_matches_count": 33,
+          "first_shared_match": "2015-09-12",
+          "last_shared_match": "2016-05-13",
+          "evidence_id": "pair-126716-221025-club-1049"
+        },
+        {
+          "player_id": 401173,
+          "player_name": "Jadon Sancho",
+          "club_id": 16,
+          "club_name": "Borussia Dortmund",
+          "shared_matches_count": 44,
+          "first_shared_match": "2018-09-14",
+          "last_shared_match": "2019-12-20",
+          "evidence_id": "pair-126716-401173-club-16"
+        },
+        {
+          "player_id": 568157,
+          "player_name": "Yéremy Pino",
+          "club_id": 1050,
+          "club_name": "Villarreal CF",
+          "shared_matches_count": 37,
+          "first_shared_match": "2020-10-22",
+          "last_shared_match": "2022-04-16",
+          "evidence_id": "pair-126716-568157-club-1050"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 50000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          126716
+        ]
+      }
+    },
+    {
+      "id": "tm-364135-017b754495241154",
+      "answer_player_id": 364135,
+      "answer_name": "Moise Kean",
+      "clues": [
+        {
+          "player_id": 8198,
+          "player_name": "Cristiano Ronaldo",
+          "club_id": 506,
+          "club_name": "Juventus FC",
+          "shared_matches_count": 9,
+          "first_shared_match": "2018-12-01",
+          "last_shared_match": "2019-05-19",
+          "evidence_id": "pair-8198-364135-club-506"
+        },
+        {
+          "player_id": 68290,
+          "player_name": "Neymar",
+          "club_id": 583,
+          "club_name": "Paris Saint-Germain",
+          "shared_matches_count": 19,
+          "first_shared_match": "2020-10-20",
+          "last_shared_match": "2021-05-16",
+          "evidence_id": "pair-68290-364135-club-583"
+        },
+        {
+          "player_id": 130164,
+          "player_name": "Jordan Pickford",
+          "club_id": 29,
+          "club_name": "Everton FC",
+          "shared_matches_count": 33,
+          "first_shared_match": "2019-08-10",
+          "last_shared_match": "2021-08-21",
+          "evidence_id": "pair-130164-364135-club-29"
+        },
+        {
+          "player_id": 401529,
+          "player_name": "Dodô",
+          "club_id": 430,
+          "club_name": "ACF Fiorentina",
+          "shared_matches_count": 58,
+          "first_shared_match": "2024-08-17",
+          "last_shared_match": "2026-03-22",
+          "evidence_id": "pair-364135-401529-club-430"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 50000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          364135
+        ]
+      }
+    },
+    {
+      "id": "tm-316125-e2fc6f528e3ac050",
+      "answer_player_id": 316125,
+      "answer_name": "Ben Chilwell",
+      "clues": [
+        {
+          "player_id": 134425,
+          "player_name": "Raheem Sterling",
+          "club_id": 631,
+          "club_name": "Chelsea FC",
+          "shared_matches_count": 45,
+          "first_shared_match": "2022-08-06",
+          "last_shared_match": "2024-04-20",
+          "evidence_id": "pair-134425-316125-club-631"
+        },
+        {
+          "player_id": 294057,
+          "player_name": "James Maddison",
+          "club_id": 1003,
+          "club_name": "Leicester City",
+          "shared_matches_count": 60,
+          "first_shared_match": "2018-08-10",
+          "last_shared_match": "2020-07-01",
+          "evidence_id": "pair-294057-316125-club-1003"
+        },
+        {
+          "player_id": 392757,
+          "player_name": "Marc Guéhi",
+          "club_id": 873,
+          "club_name": "Crystal Palace",
+          "shared_matches_count": 9,
+          "first_shared_match": "2025-02-10",
+          "last_shared_match": "2025-05-11",
+          "evidence_id": "pair-316125-392757-club-873"
+        },
+        {
+          "player_id": 559328,
+          "player_name": "Emmanuel Emegha",
+          "club_id": 667,
+          "club_name": "RC Strasbourg Alsace",
+          "shared_matches_count": 6,
+          "first_shared_match": "2025-09-21",
+          "last_shared_match": "2026-04-04",
+          "evidence_id": "pair-316125-559328-club-667"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 50000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          316125
+        ]
+      }
+    },
+    {
+      "id": "tm-418659-df232248e053bc2f",
+      "answer_player_id": 418659,
+      "answer_name": "Amine Gouiri",
+      "clues": [
+        {
+          "player_id": 167799,
+          "player_name": "Pierre-Emile Højbjerg",
+          "club_id": 244,
+          "club_name": "Olympique Marseille",
+          "shared_matches_count": 38,
+          "first_shared_match": "2025-02-02",
+          "last_shared_match": "2026-05-17",
+          "evidence_id": "pair-167799-418659-club-244"
+        },
+        {
+          "player_id": 167850,
+          "player_name": "Memphis Depay",
+          "club_id": 1041,
+          "club_name": "Olympique Lyon",
+          "shared_matches_count": 7,
+          "first_shared_match": "2017-11-19",
+          "last_shared_match": "2018-04-08",
+          "evidence_id": "pair-167850-418659-club-1041"
+        },
+        {
+          "player_id": 495666,
+          "player_name": "William Saliba",
+          "club_id": 417,
+          "club_name": "OGC Nice",
+          "shared_matches_count": 17,
+          "first_shared_match": "2021-01-06",
+          "last_shared_match": "2021-05-23",
+          "evidence_id": "pair-418659-495666-club-417"
+        },
+        {
+          "player_id": 914562,
+          "player_name": "Désiré Doué",
+          "club_id": 273,
+          "club_name": "Stade Rennais FC",
+          "shared_matches_count": 62,
+          "first_shared_match": "2022-09-04",
+          "last_shared_match": "2024-05-19",
+          "evidence_id": "pair-418659-914562-club-273"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 50000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          418659
+        ]
+      }
+    },
+    {
+      "id": "tm-488362-31ac3d3fdec2bedd",
+      "answer_player_id": 488362,
+      "answer_name": "Conor Gallagher",
+      "clues": [
+        {
+          "player_id": 36827,
+          "player_name": "Branislav Ivanovic",
+          "club_id": 984,
+          "club_name": "West Bromwich Albion",
+          "shared_matches_count": 13,
+          "first_shared_match": "2020-10-19",
+          "last_shared_match": "2021-02-27",
+          "evidence_id": "pair-36827-488362-club-984"
+        },
+        {
+          "player_id": 125781,
+          "player_name": "Antoine Griezmann",
+          "club_id": 13,
+          "club_name": "Atlético de Madrid",
+          "shared_matches_count": 75,
+          "first_shared_match": "2024-08-25",
+          "last_shared_match": "2026-01-08",
+          "evidence_id": "pair-125781-488362-club-13"
+        },
+        {
+          "player_id": 134425,
+          "player_name": "Raheem Sterling",
+          "club_id": 631,
+          "club_name": "Chelsea FC",
+          "shared_matches_count": 75,
+          "first_shared_match": "2022-08-06",
+          "last_shared_match": "2024-05-19",
+          "evidence_id": "pair-134425-488362-club-631"
+        },
+        {
+          "player_id": 487969,
+          "player_name": "Randal Kolo Muani",
+          "club_id": 148,
+          "club_name": "Tottenham Hotspur",
+          "shared_matches_count": 17,
+          "first_shared_match": "2026-01-17",
+          "last_shared_match": "2026-05-24",
+          "evidence_id": "pair-487969-488362-club-148"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 50000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          488362
+        ]
+      }
+    },
+    {
+      "id": "tm-355861-f1779fa7a53c46e8",
+      "answer_player_id": 355861,
+      "answer_name": "Arnaut Danjuma",
+      "clues": [
+        {
+          "player_id": 132098,
+          "player_name": "Harry Kane",
+          "club_id": 148,
+          "club_name": "Tottenham Hotspur",
+          "shared_matches_count": 11,
+          "first_shared_match": "2023-02-11",
+          "last_shared_match": "2023-05-20",
+          "evidence_id": "pair-132098-355861-club-148"
+        },
+        {
+          "player_id": 295313,
+          "player_name": "Taiwo Awoniyi",
+          "club_id": 467,
+          "club_name": "NEC Nijmegen",
+          "shared_matches_count": 5,
+          "first_shared_match": "2016-09-10",
+          "last_shared_match": "2017-05-14",
+          "evidence_id": "pair-295313-355861-club-467"
+        },
+        {
+          "player_id": 381362,
+          "player_name": "Wesley Moraes",
+          "club_id": 2282,
+          "club_name": "Club Brugge KV",
+          "shared_matches_count": 13,
+          "first_shared_match": "2018-07-22",
+          "last_shared_match": "2019-03-17",
+          "evidence_id": "pair-355861-381362-club-2282"
+        },
+        {
+          "player_id": 626913,
+          "player_name": "Boulaye Dia",
+          "club_id": 1050,
+          "club_name": "Villarreal CF",
+          "shared_matches_count": 21,
+          "first_shared_match": "2021-08-21",
+          "last_shared_match": "2022-04-27",
+          "evidence_id": "pair-355861-626913-club-1050"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 50000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          355861
+        ]
+      }
+    },
+    {
+      "id": "tm-435648-19f265381f86523c",
+      "answer_player_id": 435648,
+      "answer_name": "Joshua Zirkzee",
+      "clues": [
+        {
+          "player_id": 80444,
+          "player_name": "Philippe Coutinho",
+          "club_id": 27,
+          "club_name": "Bayern Munich",
+          "shared_matches_count": 8,
+          "first_shared_match": "2019-12-11",
+          "last_shared_match": "2020-03-08",
+          "evidence_id": "pair-80444-435648-club-27"
+        },
+        {
+          "player_id": 240306,
+          "player_name": "Bruno Fernandes",
+          "club_id": 985,
+          "club_name": "Manchester United",
+          "shared_matches_count": 67,
+          "first_shared_match": "2024-08-16",
+          "last_shared_match": "2026-05-24",
+          "evidence_id": "pair-240306-435648-club-985"
+        },
+        {
+          "player_id": 347900,
+          "player_name": "Jerdy Schouten",
+          "club_id": 1025,
+          "club_name": "Bologna Football Club 1909",
+          "shared_matches_count": 18,
+          "first_shared_match": "2022-09-04",
+          "last_shared_match": "2023-05-28",
+          "evidence_id": "pair-347900-435648-club-1025"
+        },
+        {
+          "player_id": 366930,
+          "player_name": "Sergio Gómez",
+          "club_id": 58,
+          "club_name": "RSC Anderlecht",
+          "shared_matches_count": 35,
+          "first_shared_match": "2021-08-05",
+          "last_shared_match": "2022-04-10",
+          "evidence_id": "pair-366930-435648-club-58"
+        }
+      ],
+      "review_status": "approved",
+      "review_notes": "Four distinct clubs rule",
+      "difficulty": null,
+      "selection": {
+        "answer_peak_market_value_eur": 50000000,
+        "distinct_clubs": 4,
+        "observed_matching_answer_ids": [
+          435648
+        ]
+      }
+    }
+  ]
+}

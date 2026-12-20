@@ -1,12 +1,12 @@
 import { useEffect, useId, useState } from 'react';
 import { getGameOptions } from './api';
 
-const DURATION_PRESETS = [15, 20, 25, 30, 35, 45, 60, 90, 120];
+const DURATION_PRESETS = [15, 20, 25, 30, 35, 45, 60, 90, 120, 150, 180];
 
 export function RoundCountPicker({
   value,
   onChange,
-  durationSeconds = 35,
+  durationSeconds = 120,
   onDurationChange,
   disabled = false,
 }: {

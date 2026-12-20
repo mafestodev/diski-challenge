@@ -36,6 +36,7 @@ export type GameView = {
   gameNumber: number;
   playerCatalogId: string;
   myProgress: PlayerRoundProgress | null;
+  myRoundResults?: { number: number; correct: boolean }[] | null;
   round: {
     id: string;
     number: number;

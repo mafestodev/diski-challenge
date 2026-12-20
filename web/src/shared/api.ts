@@ -36,7 +36,7 @@ export const getGameOptions = (signal: AbortSignal) => request<{
   maximumRoundDurationSeconds: number;
 }>('/api/game-options', { signal });
 
-export const createRoom = (roundCount = 5, roundDurationSeconds = 35) =>
+export const createRoom = (roundCount = 5, roundDurationSeconds = 120) =>
   request<CreatedRoom>('/api/rooms', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
@@ -98,7 +98,7 @@ export const replayGame = (session: Session, finishedRoundId: string, roundCount
     body: JSON.stringify({ finishedRoundId, roundCount, roundDurationSeconds }),
   });
 
-export const startSoloGame = (roundCount = 5, roundDurationSeconds = 35) => request<{
+export const startSoloGame = (roundCount = 5, roundDurationSeconds = 120) => request<{
   roomId: string; code: string; hostToken: string; playerToken: string; playerId: string; lobby: Lobby;
 }>('/api/solo-games', {
   method: 'POST',

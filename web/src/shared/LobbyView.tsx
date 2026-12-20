@@ -5,6 +5,8 @@ import { useLobby } from './useLobby';
 import { startGame, nextRound, replayGame } from './api';
 import { RoundPanel } from './RoundPanel';
 import { ResultsScreen } from './ResultsScreen';
+import { roundIndicator } from './roundIndicators';
+import { ResultIndicator } from './ResultIndicator';
 import type { Session } from './types';
 
 export function LobbyView({ session, onExit }: { session: Session; onExit: () => void }) {
@@ -62,34 +64,69 @@ export function LobbyView({ session, onExit }: { session: Session; onExit: () =>
     }
   }
 
-  const exitControls = (
-    <div className="exit-area">
-        <button className="text-button" onClick={() => setConfirmExit(!confirmExit)}>Exit on this device</button>
-        {confirmExit && <div className="exit-confirm">
-          <p>{session.role === 'solo' ? 'End this single-player session on this device?' : 'Your nickname stays in this room.'}</p>
-          <button className="button secondary" onClick={onExit}>Exit to home</button>
-          <button className="text-button" onClick={() => setConfirmExit(false)}>Stay here</button>
-        </div>}
+  const game = lobby?.game;
+  const masthead = (
+    <header className="masthead">
+      <span className="brand">DISKI<span>CHALLENGE</span></span>
+      {game && (
+        <div className="masthead-status">
+          <div className="round-dots" aria-label={`Round ${game.round.number} of ${game.totalRounds}`}>
+            {game.totalRounds <= 12 ? (
+              Array.from({ length: game.totalRounds }, (_, index) => {
+                const step = index + 1;
+                const indicator = roundIndicator(game, step);
+                return <ResultIndicator key={step} className="round-dot" state={indicator.className} label={indicator.label} />;
+              })
+            ) : (
+              <span className="round-fraction">Round {game.round.number}/{game.totalRounds}</span>
+            )}
+          </div>
+          {me && (
+            <div className="masthead-score" aria-label={`Score: ${me.score} points`}>
+              <strong>{me.score}</strong><span>pts</span>
+            </div>
+          )}
+        </div>
+      )}
+      <div className="masthead-actions">
+        <button type="button" className="leave-button" onClick={() => setConfirmExit(value => !value)}>
+          Leave game
+        </button>
+        {confirmExit && (
+          <div className="leave-confirm" role="dialog" aria-label="Leave game confirmation">
+            <span>Are you sure?</span>
+            <button type="button" className="button primary leave-confirm-yes" onClick={onExit}>Leave</button>
+            <button type="button" className="text-button" onClick={() => setConfirmExit(false)}>Stay</button>
+          </div>
+        )}
       </div>
+    </header>
   );
 
   if (lobby?.game?.status === 'Finished') {
-    return <div className={"lobby-layout" + (session.role === 'solo' ? " solo-layout" : "")}>
-      <ResultsScreen game={lobby.game} players={lobby.players} session={session}
-        status={status} busy={starting} error={commandError} onReplay={replay}
-        roundCount={lobby.roundCount} roundDurationSeconds={lobby.roundDurationSeconds} />
-      {error && <p className="error connection-error" role="alert">{error}</p>}
-      {exitControls}
-    </div>;
+    return <>
+      {masthead}
+      <main>
+        <div className={"lobby-layout" + (session.role === 'solo' ? " solo-layout" : "")}>
+          <ResultsScreen game={lobby.game} players={lobby.players} session={session}
+            status={status} busy={starting} error={commandError} onReplay={replay}
+            roundCount={lobby.roundCount} roundDurationSeconds={lobby.roundDurationSeconds} />
+          {error && <p className="error connection-error" role="alert">{error}</p>}
+        </div>
+      </main>
+    </>;
   }
 
   return (
-    <div className={"lobby-layout" + (session.role === 'solo' ? " solo-layout" : "")}>
-      {lobby?.game ? <RoundPanel
-        key={lobby.game.round.id} game={lobby.game} clock={clock} session={session}
-        status={status} busy={starting} commandError={commandError}
-        onNext={begin} refresh={refresh} score={me?.score ?? 0}
-      /> : <section className="card invite-card" aria-labelledby="lobby-title">
+    <>
+      {masthead}
+      <main>
+        <div className={"lobby-layout" + (session.role === 'solo' ? " solo-layout" : "")}>
+          {lobby?.game ? <RoundPanel
+            key={lobby.game.round.id} game={lobby.game} clock={clock} session={session}
+            status={status} busy={starting} commandError={commandError}
+            onNext={begin} refresh={refresh}
+          /> : <section className="card invite-card" aria-labelledby="lobby-title">
         <div className="card-topline">
           <p className="eyebrow">{session.role === 'host' ? 'Hosting' : 'Joined'}</p>
           <span className={'connection ' + (status === 'Live' ? 'is-live' : '')} role="status">{status}</span>
@@ -152,7 +189,8 @@ export function LobbyView({ session, onExit }: { session: Session; onExit: () =>
         </p>
         </div>
       </section>}
-      {exitControls}
-    </div>
+        </div>
+      </main>
+    </>
   );
 }

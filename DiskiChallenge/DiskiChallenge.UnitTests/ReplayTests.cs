@@ -41,7 +41,7 @@ public sealed class ReplayTests
 
     [Theory]
     [InlineData(0)]
-    [InlineData(88)]
+    [InlineData(101)]
     public async Task InvalidReplayCountDoesNotReachPersistenceOrNotify(int count)
     {
         var repository = new ReplayRepositoryStub(new(ReplayStatus.Started, Guid.NewGuid()));

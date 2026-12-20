@@ -101,9 +101,19 @@ public sealed class RoomRepository(QuizDbContext database, TimeProvider clock) :
         if (game is not null && me is not null)
         {
             var mine = attempts.Where(guess => guess.PlayerId == me.Id).ToArray();
-            game = game with { MyProgress = new PlayerRoundProgress(
-                mine.Length, GuessRepository.MaximumAttempts - mine.Length,
-                mine.Any(guess => guess.Correct), mine.Sum(guess => guess.Points)) };
+            var results = await database.Rounds.AsNoTracking()
+                .Where(value => value.RoomId == room.Id && value.GameNumber == gameNumber &&
+                    (value.CompletedAt != null || value.EndsAt <= now))
+                .OrderBy(value => value.Number)
+                .Select(value => new PlayerRoundResult(value.Number,
+                    database.Guesses.Any(guess => guess.RoundId == value.Id && guess.PlayerId == me.Id && guess.Correct)))
+                .ToArrayAsync(cancellationToken);
+            game = game with
+            {
+                MyProgress = new PlayerRoundProgress(mine.Length, GuessRepository.MaximumAttempts - mine.Length,
+                    mine.Any(guess => guess.Correct), mine.Sum(guess => guess.Points)),
+                MyRoundResults = results
+            };
         }
 
         var ended = round is not null && round.HasEnded(now);

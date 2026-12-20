@@ -18,12 +18,15 @@ class GeneratorTests(unittest.TestCase):
         tables = {
             'players': ([ 'player_id', 'name', 'highest_market_value_in_eur'],
                         [[i, f'Player {i}', 10000 - i] for i in range(1, 7)]),
-            'clubs': (['club_id', 'name'], [[10, 'Club A']]),
+            'clubs': (['club_id', 'name'], [[10, 'Club A'], [20, 'Club B'], [30, 'Club C'], [40, 'Club D']]),
             'games': (['game_id', 'date', 'competition_id', 'competition_type', 'home_club_id', 'away_club_id'],
-                      [[i, f'2020-01-0{i}', 'L1', 'domestic_league', 10, 20] for i in range(1, 6)] +
-                      [[6, '2020-01-06', 'INT', 'national_team_competition', 10, 20]]),
+                      [[i + (c // 10 - 1) * 5, f'2020-0{c // 10}-0{i}', 'L1', 'domestic_league', c, 99]
+                       for c in (10, 20, 30, 40) for i in range(1, 6)] +
+                      [[99, '2020-05-06', 'INT', 'national_team_competition', 10, 20]]),
             'appearances': (['game_id', 'date', 'player_club_id', 'player_id', 'minutes_played'],
-                            [[i, f'2020-01-0{i}', 10, p, 90] for i in range(1, 7) for p in range(1, 6)] +
+                            [[i + (c // 10 - 1) * 5, f'2020-0{c // 10}-0{i}', c, p, 90]
+                             for c in (10, 20, 30, 40) for i in range(1, 6) for p in range(1, 6)] +
+                            [[99, '2020-05-06', 10, p, 90] for p in range(1, 6)] +
                             [[1, '2020-01-01', 10, 1, 90], [1, '2020-01-01', 10, 6, 0]])
         }
         for table, (headers, rows) in tables.items():
@@ -41,6 +44,7 @@ class GeneratorTests(unittest.TestCase):
             evidence = {e['id']: e for e in map(json.loads, (root/'one/match-evidence.jsonl').read_text().splitlines())}
             for q in questions:
                 self.assertEqual(4, len({c['player_id'] for c in q['clues']}))
+                self.assertEqual(4, len({c['club_id'] for c in q['clues']}))
                 self.assertEqual([q['answer_player_id']], q['selection']['observed_matching_answer_ids'])
                 self.assertEqual('pending', q['review_status'])
                 for c in q['clues']:
@@ -58,10 +62,16 @@ class GeneratorTests(unittest.TestCase):
 
     def test_one_observed_match_can_make_five_match_clues_ambiguous(self):
         players={i: g.Player(i, str(i), 100-i, '', '', '') for i in range(1, 7)}
-        relationships={(clue, 10): Counter({1: 5, 6: 1}) for clue in range(2, 6)}
+        relationships={(clue, clue * 10): Counter({1: 5, 6: 1}) for clue in range(2, 6)}
         with self.assertRaisesRegex(ValueError, 'Found 0'):
             g.choose_questions(players, [1,2,3,4,5], relationships, 1, 42, 150, 5)
         self.assertEqual({1,6}, g.matching_answers(list(relationships), {k: set(v) for k,v in relationships.items()}))
+
+    def test_same_club_clues_are_rejected(self):
+        players={i: g.Player(i, str(i), 100-i, '', '', '') for i in range(1, 6)}
+        relationships={(clue, 10): Counter({1: 5}) for clue in range(2, 6)}
+        with self.assertRaisesRegex(ValueError, 'Found 0'):
+            g.choose_questions(players, [1,2,3,4,5], relationships, 1, 42, 150, 5)
 
     def test_conflicting_duplicate_minutes_fail_instead_of_inflating_evidence(self):
         with tempfile.TemporaryDirectory() as temp:

@@ -13,10 +13,15 @@ type Props = {
   commandError: string;
   onNext: () => void;
   refresh: () => Promise<void>;
-  score?: number;
 };
 
-export function RoundPanel({ game, clock, session, status, busy, commandError, onNext, refresh, score = 0 }: Props) {
+function formatTime(totalSeconds: number): string {
+  const minutes = Math.floor(totalSeconds / 60);
+  const seconds = totalSeconds % 60;
+  return `${minutes}:${String(seconds).padStart(2, '0')}`;
+}
+
+export function RoundPanel({ game, clock, session, status, busy, commandError, onNext, refresh }: Props) {
   const [tick, setTick] = useState(performance.now());
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -32,6 +37,10 @@ export function RoundPanel({ game, clock, session, status, busy, commandError, o
   const expired = millisecondsLeft === 0;
   const duration = Date.parse(round.endsAt) - Date.parse(round.startsAt);
   const progress = duration > 0 ? Math.min(100, millisecondsLeft / duration * 100) : 0;
+  const warningAt = Math.min(30, Math.ceil((duration / 1000) * 0.25));
+  const timerState = game.status !== 'Playing' ? '' :
+    secondsLeft <= 10 ? 'is-critical' :
+    secondsLeft <= warningAt ? 'is-warning' : '';
 
   useEffect(() => {
     if (!expired || game.status !== 'Playing') return;
@@ -43,21 +52,22 @@ export function RoundPanel({ game, clock, session, status, busy, commandError, o
 
   return (
     <section className={'card round-card' + (game.status !== 'Playing' ? ' is-complete' : '')} aria-labelledby="round-title">
-      <div className="card-topline">
-        <p className="eyebrow">Round {round.number} of {game.totalRounds}</p>
-        {session.role === 'solo' && <span className="solo-score">{score} pts</span>}
-      </div>
       <div className="round-heading">
-        <h1 id="round-title">{game.status === 'Playing' ? 'Who am I?' : 'Round complete'}</h1>
-        <div className={'countdown ' + (secondsLeft <= 10 ? 'is-urgent' : '')}
-          role="timer" aria-label={secondsLeft + ' seconds remaining'}>{secondsLeft}<span>s</span></div>
+        <div className="round-question">
+          <h1 id="round-title">{game.status === 'Playing' ? 'Who am I?' : 'Round complete'}</h1>
+          <p className="round-prompt">I have played alongside these players at club level.</p>
+        </div>
       </div>
-      <div className="time-track" aria-hidden="true"><div style={{ width: progress + '%' }} /></div>
-      <p className="muted">I have played alongside these players at club level.</p>
+      <div className={'timer-bar-row ' + timerState}>
+        <div className="time-track" aria-hidden="true"><div style={{ width: progress + '%' }} /></div>
+        <div className="countdown" role="timer" aria-label={secondsLeft + ' seconds remaining'}>
+          {formatTime(secondsLeft)}
+        </div>
+      </div>
       <ul className="clues" aria-label="Teammate clues">
         {round.clues.map((clue, index) => <li className="clue-card" key={index + ':' + clue.player + ':' + clue.club}>
           <div className="clue-topline">
-            <span>Clue {String(index + 1).padStart(2, '0')}</span>
+            <span>Player {String(index + 1).padStart(2, '0')}</span>
             <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.4">
               <circle cx="12" cy="12" r="9" /><path d="m12 7 5 4-2 6H9l-2-6 5-4ZM12 3v4M21 10l-4 1M18 20l-3-3M6 20l3-3M3 10l4 1" />
             </svg>
@@ -77,15 +87,17 @@ export function RoundPanel({ game, clock, session, status, busy, commandError, o
         active={game.status === 'Playing' && !expired}
         progress={game.myProgress} refresh={refresh} />}
       <div className="round-resolution">
-      {round.answer && <div className="round-answer" role="status">
-        <p className="eyebrow">The answer</p><h2>{round.answer}</h2>
-      </div>}
-      {game.status === 'Playing' && expired && <p role="status">Checking the round result…</p>}
-      {game.status === 'BetweenRounds' && (canControlGame(session)
-        ? <button className="button primary next-round" disabled={busy || status === 'Unavailable'} onClick={onNext}>
-            {busy ? 'Starting…' : 'Next round'}
-          </button>
-        : <p className="muted">Waiting for the host.</p>)}
+        {round.answer && <div className="round-answer">
+          <div className="round-answer-copy" role="status">
+            <p className="eyebrow">The answer</p><h2>{round.answer}</h2>
+          </div>
+          {game.status === 'BetweenRounds' && (canControlGame(session)
+            ? <button className="button primary next-round" disabled={busy || status === 'Unavailable'} onClick={onNext}>
+                {busy ? 'Starting…' : 'Next round'}
+              </button>
+            : <p className="muted">Waiting for the host.</p>)}
+        </div>}
+        {game.status === 'Playing' && expired && <p role="status">Checking the round result…</p>}
       </div>
       {commandError && <p className="error" role="alert">{commandError}</p>}
     </section>

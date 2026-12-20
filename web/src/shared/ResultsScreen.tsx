@@ -35,9 +35,7 @@ export function ResultsScreen({ game, players, session, status, busy, error, onR
   return (
     <section className="card results-screen" aria-labelledby="results-title">
       <div className="card-topline">
-        <p className="eyebrow">{solo ? `Single player · Game ${game.gameNumber}` : `Room ${session.code} · Game ${game.gameNumber}`}</p>
-        <span className={'connection ' + (status === 'Live' ? 'is-live' : '')} role="status">{status}</span>
-      </div>
+        <p className="eyebrow">{solo ? `Single player - Game ${game.gameNumber}` : `Room ${session.code} · Game ${game.gameNumber}`}</p>      </div>
       <h1 id="results-title">{solo ? 'Game complete' : 'Results'}</h1>
       {solo ? <div className="solo-results">
         <p>Your score</p><strong>{myScore}<span>points</span></strong>

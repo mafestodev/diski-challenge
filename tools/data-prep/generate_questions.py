@@ -176,26 +176,27 @@ def choose_questions(players, ranked, relationships, count, seed, draws, minimum
         by_club = defaultdict(list)
         for key in eligible:
             by_club[key[1]].append(key)
-        shortlist = set(eligible[:40])
-        for values in by_club.values():
-            shortlist.update(values[:2])
-        shortlist = sorted(shortlist)
+        if len(by_club) < 4:
+            diagnostics["answers_without_four_clubs"] += 1
+            continue
+        clubs = sorted(by_club)
         rng = random.Random(f"{seed}:{answer_id}")
         combinations = set()
         # Tiny fixtures and short careers can be searched exhaustively.
-        if len(shortlist) <= 10:
-            combinations.update(itertools.combinations(shortlist, 4))
+        if len(eligible) <= 12:
+            combinations.update(itertools.combinations(eligible, 4))
         else:
             for _ in range(draws):
-                combinations.add(tuple(sorted(rng.sample(shortlist, 4))))
+                picked_clubs = rng.sample(clubs, 4)
+                combo = tuple(sorted(rng.choice(by_club[cid][:12]) for cid in picked_clubs))
+                combinations.add(combo)
 
         best = None
         best_score = None
         for keys in sorted(combinations):
             if len({pid for pid, _ in keys}) != 4:
                 continue
-            club_count = len({cid for _, cid in keys})
-            if len(by_club) > 1 and club_count < 2:
+            if len({cid for _, cid in keys}) != 4:
                 continue
             diagnostics["candidate_combinations_checked"] += 1
             # Use every observed match for ambiguity; the five-match threshold only selects clues.
@@ -203,7 +204,7 @@ def choose_questions(players, ranked, relationships, count, seed, draws, minimum
                 diagnostics["ambiguous_combinations_rejected"] += 1
                 continue
             diagnostics["unique_combinations_found"] += 1
-            score = (min(club_count, 3), sum(players[pid].peak_value for pid, _ in keys),
+            score = (sum(players[pid].peak_value for pid, _ in keys),
                      min(min(relationships[key][answer_id], 30) for key in keys), keys)
             if best_score is None or score > best_score:
                 best, best_score = keys, score

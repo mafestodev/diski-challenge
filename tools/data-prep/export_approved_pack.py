@@ -40,6 +40,8 @@ def export(review_dir, source_dir, destination, bank_id='transfermarkt-reviewed-
         clues = q['clues']
         if len(clues) != 4 or len({c['player_id'] for c in clues}) != 4:
             raise ValueError('A question needs four distinct clue players')
+        if len({c['club_id'] for c in clues}) != 4:
+            raise ValueError('A question needs four distinct clubs')
         for c in clues:
             e = evidence[c['evidence_id']]
             if (c['player_id'] not in player_ids or c['player_id'] == q['answer_player_id'] or

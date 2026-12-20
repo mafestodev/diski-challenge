@@ -38,7 +38,7 @@ public sealed class QuestionBank
     public bool ContainsPlayer(int playerId) => _players.ContainsKey(playerId);
     public string AnswerFor(QuizQuestion question) => _players[question.AnswerPlayerId].DisplayLabel;
 
-    public static QuestionBank Load(Stream stream, string expectedId)
+    public static QuestionBank Load(Stream stream, string expectedId, bool requireDistinctClubs = false)
     {
         var document = JsonSerializer.Deserialize<BankDocument>(stream, JsonSerializerOptions.Web)
             ?? throw new InvalidDataException("Question bank is empty.");
@@ -52,6 +52,8 @@ public sealed class QuestionBank
                 question.Clues.Any(c => c.PlayerId == question.AnswerPlayerId || !catalogueIds.Contains(c.PlayerId) ||
                     c.ClubId <= 0 || string.IsNullOrWhiteSpace(c.EvidenceId)))
                 throw new InvalidDataException("A reviewed question has invalid clue identities or evidence references.");
+            if (requireDistinctClubs && question.Clues.Select(c => c.ClubId).Distinct().Count() != 4)
+                throw new InvalidDataException("A question must have four distinct clubs.");
         }
         return new QuestionBank(document.Id,
             document.Questions.Select(q => new QuizQuestion(q.Id, q.AnswerPlayerId,

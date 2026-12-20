@@ -175,7 +175,7 @@ namespace DiskiChallenge.Core.Persistence.Migrations
                     b.Property<int>("RoundDurationSeconds")
                         .ValueGeneratedOnAdd()
                         .HasColumnType("integer")
-                        .HasDefaultValue(35);
+                        .HasDefaultValue(120);
 
                     b.HasKey("Id");
 

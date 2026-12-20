@@ -11,7 +11,7 @@ public sealed class RoundConfigurationTests
     [InlineData(1)]
     [InlineData(2)]
     [InlineData(5)]
-    [InlineData(87)]
+    [InlineData(100)]
     public async Task HostSelectionIsSavedWithTheRoom(int count)
     {
         var repository = new InMemoryRoomRepository(TimeProvider.System);
@@ -30,7 +30,7 @@ public sealed class RoundConfigurationTests
     [Theory]
     [InlineData(0)]
     [InlineData(-1)]
-    [InlineData(88)]
+    [InlineData(101)]
     public async Task UnsupportedCountsAreRejected(int count)
     {
         await Assert.ThrowsAsync<ArgumentOutOfRangeException>(() =>
@@ -65,8 +65,8 @@ public sealed class RoundConfigurationTests
     [Theory]
     [InlineData(10)]
     [InlineData(35)]
-    [InlineData(60)]
     [InlineData(120)]
+    [InlineData(180)]
     public async Task HostRoundDurationIsSavedWithTheRoom(int durationSeconds)
     {
         var repository = new InMemoryRoomRepository(TimeProvider.System);
@@ -77,10 +77,18 @@ public sealed class RoundConfigurationTests
         Assert.Equal(durationSeconds, lobby!.RoundDurationSeconds);
     }
 
+    [Fact]
+    public async Task NewRoomsDefaultTo120SecondRounds()
+    {
+        var room = await new CreateRoom(new InMemoryRoomRepository(TimeProvider.System), TimeProvider.System)
+            .ExecuteAsync(default);
+        Assert.Equal(120, room!.RoundDurationSeconds);
+    }
+
     [Theory]
     [InlineData(9)]
     [InlineData(0)]
-    [InlineData(121)]
+    [InlineData(181)]
     public async Task UnsupportedDurationsAreRejected(int durationSeconds)
     {
         await Assert.ThrowsAsync<ArgumentOutOfRangeException>(() =>

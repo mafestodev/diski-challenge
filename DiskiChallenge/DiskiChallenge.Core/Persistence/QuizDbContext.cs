@@ -35,7 +35,7 @@ public sealed class QuizDbContext(DbContextOptions<QuizDbContext> options) : DbC
         room.HasKey(value => value.Id);
         room.Property(value => value.IsSinglePlayer).HasDefaultValue(false);
         room.Property(value => value.RoundCount).HasDefaultValue(5);
-        room.Property(value => value.RoundDurationSeconds).HasDefaultValue(35);
+        room.Property(value => value.RoundDurationSeconds).HasDefaultValue(120);
         room.Property(value => value.Code).HasMaxLength(6).IsRequired();
         room.HasIndex(value => value.Code).IsUnique();
         room.Property(value => value.HostTokenHash).HasMaxLength(64).IsRequired();

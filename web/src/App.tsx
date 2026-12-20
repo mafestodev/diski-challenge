@@ -24,9 +24,8 @@ export default function App() {
     window.history.replaceState(null, '', '/');
   }
   return <div className="app-shell">
-    <header className="masthead"><span className="brand">DISKI<span>CHALLENGE</span></span></header>
-    <main>
-      {session ? <LobbyView key={session.token} session={session} onExit={exit} /> : <>
+    {!session && <header className="masthead"><span className="brand">DISKI<span>CHALLENGE</span></span></header>}
+    {session ? <LobbyView key={session.token} session={session} onExit={exit} /> : <main>
         <div className="intro">
           {page && <button className="text-button back-to-modes" onClick={() => setPage(null)}>Return to Game modes</button>}
           <h1>{page === 'multiplayer' ? 'Multiplayer' : page === 'solo' ? 'Play solo' : <>Know your <em>football?</em></>}</h1>
@@ -48,7 +47,6 @@ export default function App() {
           </div>
           <div className="entry-layout" data-mode={entryMode}><HostCard onHost={enter} /><JoinForm invite={invite} onJoin={enter} /></div>
         </>}
-      </>}
-    </main>
+    </main>}
   </div>;
 }

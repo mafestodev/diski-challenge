@@ -31,8 +31,27 @@ h2 { font-size: 1.65rem; line-height: 1.2; margin-bottom: 12px; }
 h3 { font-size: 1.15rem; }
 p { line-height: 1.6; }
 a { color: var(--blue); }
-.app-shell { max-width: 1320px; margin: auto; padding: 0 48px; }
-.masthead { display: flex; align-items: center; min-height: 88px; border-bottom: 1px solid var(--line); }
+.app-shell { width: 100%; max-width: none; margin: auto; padding: 0 48px; }
+.masthead { display: flex; align-items: center; justify-content: space-between; gap: 16px; position: relative; min-height: 88px; border-bottom: 1px solid var(--line); }
+.masthead-status { display: flex; align-items: center; gap: 20px; margin-left: auto; }
+.round-dots { display: flex; align-items: center; gap: 8px; }
+.result-indicator { width: 22px; height: 22px; flex-shrink: 0; border-radius: 50%; border: 2px solid #b9cae3; background: transparent; display: grid; place-items: center; font-size: .75rem; font-weight: 700; line-height: 1; transition: background .15s, border-color .15s; }
+.result-indicator.is-correct { background: #e8f7ee; border-color: var(--green); color: var(--green); }
+.result-indicator.is-wrong { background: #fbe9eb; border-color: #dc868f; color: #b52d38; }
+.result-indicator.is-current, .result-indicator.is-remaining { background: var(--blue); border-color: var(--blue); box-shadow: inset 0 0 0 3px #fff; }
+.result-indicator.is-done { background: #d4deec; border-color: #a4b6ce; }
+.round-dots { max-width: min(280px, 26vw); flex-wrap: wrap; justify-content: center; gap: 6px; }
+.round-fraction { font-size: .85rem; font-weight: 600; color: var(--muted); }
+.masthead-score { display: flex; align-items: baseline; gap: 5px; background: #edf3ff; border: 1px solid #d4e2fc; border-radius: 10px; padding: 5px 12px; }
+.masthead-score strong { font: 700 1.6rem/1 'Barlow Condensed', sans-serif; color: var(--blue); font-variant-numeric: tabular-nums; }
+.masthead-score span { font-size: .8rem; font-weight: 600; color: #36568a; }
+.masthead-actions { position: relative; display: flex; align-items: center; }
+.leave-button { border: 1px solid var(--line); background: #fff; color: var(--muted); border-radius: 8px; padding: 7px 12px; font-size: .82rem; font-weight: 600; transition: color .15s, border-color .15s, background .15s; }
+.leave-button:hover { color: #b52d38; border-color: #ebc2c6; background: #fff7f8; }
+.leave-confirm { position: absolute; top: calc(100% + 8px); right: 0; z-index: 20; display: flex; align-items: center; gap: 10px; white-space: nowrap; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; box-shadow: 0 10px 28px #2134551f; }
+.leave-confirm span { font-size: .85rem; font-weight: 600; color: #18273f; }
+.leave-confirm-yes { min-height: 34px; padding: 6px 12px; font-size: .82rem; background: #c92a2a; }
+.leave-confirm-yes:hover:not(:disabled) { background: #a61e1e; }
 .brand { font: 700 27px/1 'Barlow Condensed', sans-serif; letter-spacing: .045em; display: flex; gap: 5px; }
 .brand > span { color: var(--blue); }
 main { padding: 32px 0 44px; min-height: calc(100vh - 88px); }
@@ -99,11 +118,14 @@ input:disabled, select:disabled { background: #f4f6fa; }
 .round-card .card-topline { margin-bottom: 16px; }
 .round-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .round-heading h1 { font-size: clamp(1.8rem, 3.3vw, 2.45rem); margin-bottom: 0; }
-.countdown { font: 700 2.8rem/1 'Barlow Condensed', sans-serif; color: var(--blue); font-variant-numeric: tabular-nums; white-space: nowrap; }
-.countdown span { font-size: 1.25rem; margin-left: 3px; }
-.countdown.is-urgent { color: #a94d08; }
-.time-track { height: 5px; border-radius: 5px; background: #eaf0f8; margin: 22px 0 18px; overflow: hidden; }
-.time-track > div { height: 100%; background: #4a83df; border-radius: inherit; }
+.timer-bar-row { display: flex; align-items: center; gap: 14px; flex-shrink: 0; margin: 14px 0 0; }
+.timer-bar-row .time-track { flex: 1; height: 8px; border-radius: 6px; background: #eaf0f8; overflow: hidden; margin: 0; }
+.timer-bar-row .time-track > div { height: 100%; background: #4a83df; border-radius: inherit; transition: background-color .2s; }
+.countdown { font: 700 2rem/1 'Barlow Condensed', sans-serif; color: var(--blue); font-variant-numeric: tabular-nums; white-space: nowrap; min-width: 52px; text-align: right; transition: color .2s; }
+.timer-bar-row.is-warning .time-track > div { background: #d96b0b; }
+.timer-bar-row.is-warning .countdown { color: #d96b0b; }
+.timer-bar-row.is-critical .time-track > div { background: #c92a2a; }
+.timer-bar-row.is-critical .countdown { color: #c92a2a; }
 .round-card > .muted { font-size: .875rem; margin-bottom: 0; }
 .clues { list-style: none; padding: 0; margin: 24px 0 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
 .clue-card { min-width: 0; padding: 15px 13px 17px; border: 1px solid #dce8fb; border-radius: 13px; background: #edf3fd; display: flex; flex-direction: column; }
@@ -114,13 +136,15 @@ input:disabled, select:disabled { background: #f4f6fa; }
 .clue-initials { position: absolute; top: 48%; left: 50%; transform: translate(-50%, -50%); font-size: 1.3rem; font-weight: 600; color: #fff; letter-spacing: -.04em; }
 .clue-caption { margin-top: auto; }
 .clue-caption strong { display: block; font-size: .95rem; font-weight: 600; line-height: 1.35; overflow-wrap: anywhere; }
-.clue-caption > span { display: block; color: #516984; font-size: .75rem; line-height: 1.5; margin-top: 6px; overflow-wrap: anywhere; }
+.clue-caption > span { display: block; color: #1f3656; font-size: .9rem; font-weight: 500; line-height: 1.45; margin-top: 6px; overflow-wrap: anywhere; }
 .round-answer { background: #eff9f2; border: 1px solid #d1e9d9; padding: 20px; border-radius: 12px; margin-top: 20px; }
 .round-answer .eyebrow { color: var(--green); margin-bottom: 8px; }
 .round-answer h2 { margin-bottom: 0; font-size: 1.6rem; }
 .next-round { margin-top: 24px; }
 .connection-error { grid-column: 1 / -1; margin: 0; }
-.guess-form { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--line); grid-template-columns: minmax(0, 1fr) auto; align-items: end; column-gap: 12px; }
+.guess-form { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--line); grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; column-gap: 12px; }
+.guess-status { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.guess-dots { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
 .guess-status, .guess-form > label, .guess-form > .error, .guess-form > [role="alert"], .pending-guess { grid-column: 1 / -1; }
 .guess-status p { margin-bottom: 8px; font-size: .875rem; line-height: 1.6; color: var(--muted); }
 .guess-status .guess-success { color: var(--green); font-weight: 600; }
@@ -216,24 +240,25 @@ input:disabled, select:disabled { background: #f4f6fa; }
 .masthead { min-height: 60px; flex: 0 0 60px; }
 main { min-height: 0; flex: 1; padding: 16px 0; display: flex; flex-direction: column; overflow: auto; }
 .card { padding: 20px; }
-.lobby-layout { flex: 1; min-height: 0; height: 100%; width: 100%; position: relative; gap: 12px 20px; grid-template-columns: minmax(0, 1fr) 270px; grid-template-rows: minmax(0, 1fr) auto; }
+.lobby-layout { flex: 1; min-height: 0; height: 100%; width: 100%; position: relative; gap: 12px 20px; grid-template-columns: minmax(0, 1fr) 270px; grid-template-rows: minmax(0, 1fr); }
 .lobby-layout .card { padding: 20px; }
 .card-topline, .round-card .card-topline { margin-bottom: 10px; flex-shrink: 0; }
 .round-card { height: 100%; min-height: 0; display: flex; flex-direction: column; }
-.round-heading { flex-shrink: 0; }
-.round-heading h1 { font-size: clamp(1.45rem, 2.6vw, 2rem); }
-.countdown { font-size: 2.4rem; }
-.time-track { flex-shrink: 0; margin: 12px 0; }
-.round-card > .muted { flex-shrink: 0; font-size: .8rem; }
-.clues { flex: 1; min-height: 0; margin: 14px 0 0; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: minmax(0, 1fr); gap: 10px; }
+.round-heading { flex-shrink: 0; align-items: flex-start; }
+.round-question { min-width: 0; flex: 1; }
+.round-heading h1 { font-size: clamp(1.7rem, 3vw, 2.25rem); font-weight: 700; line-height: 1.15; letter-spacing: -.02em; }
+.countdown { font-size: 1.9rem; }
+.timer-bar-row { flex-shrink: 0; margin: 12px 0 0; }
+.round-prompt { margin: 8px 0 0; padding: 8px 12px; border-left: 3px solid var(--blue); border-radius: 8px; background: #f4f8ff; color: #18273f; font-size: .95rem; font-weight: 500; line-height: 1.4; }
+.clues { flex: 1; min-height: 0; margin: 14px 0 16px; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: minmax(0, 1fr); gap: 10px; }
 .clue-card { min-height: 0; padding: 12px; }
 .clue-art { flex: 1; min-height: 0; height: auto; max-height: 100px; margin: 6px 0 10px; }
 .clue-art > svg { width: 100%; height: 100%; max-width: 90px; max-height: 90px; }
 .clue-initials { font-size: 1.1rem; }
 .clue-caption { flex-shrink: 0; }
-.clue-caption strong { font-size: .875rem; }
-.clue-caption > span { font-size: .75rem; margin-top: 4px; }
-.guess-form { flex-shrink: 0; margin-top: 14px; padding-top: 12px; gap: 6px 10px; grid-template-columns: minmax(0, 1fr) auto; }
+.clue-caption strong { font-size: .95rem; }
+.clue-caption > span { font-size: .9rem; margin-top: 4px; }
+.guess-form { flex-shrink: 0; margin-top: 14px; padding-top: 12px; gap: 6px 10px; grid-template-columns: minmax(0, 1fr) auto auto; }
 .guess-status p { margin: 0; line-height: 1.4; }
 .guess-form label { margin: 0; }
 .guess-form input, .guess-form > .button { min-height: 44px; }
@@ -316,21 +341,29 @@ main { min-height: 0; flex: 1; padding: 16px 0; display: flex; flex-direction: c
   .entry-layout[data-mode="host"] .join-card, .entry-layout[data-mode="join"] .host-card { display: none; }
   .entry-layout .card { padding: 20px; }
   .host-card > .button { margin-top: 0; }
-  .clues { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 10px; }
+  .clues { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 10px; margin-bottom: 8px; }
   .clue-card { padding: 10px; }
   .clue-topline > span { font-size: .625rem; }
   .clue-topline svg { width: 16px; height: 16px; }
   .clue-art { max-height: 64px; margin: 4px 0 6px; }
   .clue-art > svg { max-width: 64px; max-height: 64px; }
   .clue-initials { font-size: .9rem; }
-  .clue-caption strong { font-size: .8rem; line-height: 1.3; }
-  .clue-caption > span { font-size: .7rem; line-height: 1.35; margin-top: 3px; }
-  .round-heading h1 { font-size: 1.4rem; }
-  .countdown { font-size: 2rem; }
-  .round-card .card-topline { margin-bottom: 8px; }
-  .time-track { margin: 10px 0; }
-  .round-card > .muted { font-size: .75rem; }
-  .guess-form { margin-top: 10px; padding-top: 10px; }
+  .clue-caption strong { font-size: .85rem; line-height: 1.3; }
+  .clue-caption > span { font-size: .82rem; line-height: 1.35; margin-top: 3px; }
+  .round-heading h1 { font-size: 1.55rem; }
+  .countdown { font-size: 1.65rem; }
+  .masthead { gap: 10px; }
+  .brand { font-size: 21px; }
+  .masthead-status { gap: 10px; }
+  .round-dots { gap: 5px; }
+  .result-indicator { width: 14px; height: 14px; font-size: .55rem; }
+  .guess-dots { gap: 5px; }
+  .result-indicator.is-current, .result-indicator.is-remaining { box-shadow: inset 0 0 0 2px #fff; }
+  .masthead-score { padding: 3px 8px; }
+  .masthead-score strong { font-size: 1.3rem; }
+  .leave-button { padding: 5px 9px; font-size: .75rem; }
+  .guess-form { margin-top: 10px; padding-top: 10px; grid-template-columns: minmax(0, 1fr) auto; }
+  .guess-form > .button { grid-column: 1 / -1; }
   .guess-form input { padding-inline: 10px; }
   .guess-form > .button { padding-inline: 12px; font-size: .8rem; }
   .guess-status p { font-size: .8rem; }
@@ -360,11 +393,11 @@ main { min-height: 0; flex: 1; padding: 16px 0; display: flex; flex-direction: c
   .lobby-layout { gap: 6px; }
   .lobby-layout .card { padding: 10px; }
   .round-card .card-topline { margin-bottom: 6px; }
-  .round-heading h1 { font-size: 1.2rem; }
+  .round-heading h1 { font-size: 1.3rem; }
   .countdown { font-size: 1.8rem; }
   .time-track { margin-block: 8px; }
-  .round-card > .muted { font-size: .7rem; line-height: 1.4; }
-  .clues { min-height: 200px; margin-top: 8px; }
+  .round-prompt { padding: 6px 10px; font-size: .8rem; line-height: 1.35; }
+  .clues { min-height: 200px; margin-top: 8px; margin-bottom: 0; }
   .clue-card { padding: 8px; }
   .clue-art, .clue-topline svg { display: none; }
   .clue-caption { margin-top: auto; }
@@ -388,7 +421,10 @@ main { min-height: 0; flex: 1; padding: 16px 0; display: flex; flex-direction: c
   .replay-controls > p:not([role]), .replay-controls .round-count-picker .fine-print { display: none; }
 }
 .round-resolution > p { flex: 1 1 0; min-width: 0; }
-.round-answer { flex: 1 1 0; }
+.round-answer { flex: 1 1 0; width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.round-answer-copy { flex: 1; min-width: 0; }
+.round-answer > .next-round { flex-shrink: 0; }
+.round-answer > .muted { flex: 0 1 auto; margin: 0; font-size: .8rem; }
 .mode-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; max-width: 850px; }
 .mode-option { position: relative; display: flex; flex-direction: column; align-items: flex-start; text-align: left; padding: 28px; border-radius: 18px; border: 1px solid var(--line); background: #fff; color: #18273f; transition: border-color .15s, background .15s; }
 .mode-option:hover { border-color: #9bbaf0; background: #fbfdff; }
@@ -399,7 +435,7 @@ main { min-height: 0; flex: 1; padding: 16px 0; display: flex; flex-direction: c
 .back-to-modes { margin-bottom: 12px; }
 .solo-setup { width: 100%; max-width: 460px; }
 .solo-setup > .button { width: 100%; }
-.solo-layout { grid-template-columns: minmax(0, 1fr); max-width: 1000px; margin-inline: auto; grid-template-rows: minmax(0, 1fr) auto; }
+.solo-layout { grid-template-columns: minmax(0, 1fr); width: 100%; max-width: none; margin-inline: auto; grid-template-rows: minmax(0, 1fr); }
 .solo-results { flex: 1; min-height: 100px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 12px 0; text-align: center; }
 .solo-results > p { margin: 8px 0; color: var(--muted); font-size: .9rem; }
 .solo-results > strong { color: var(--blue); font-size: clamp(3rem, 10dvh, 6rem); font-variant-numeric: tabular-nums; line-height: 1.1; }
